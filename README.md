@@ -1,5 +1,4 @@
-#**Real-Time Alerting for Tamper-Evident Audit Logging**
-
+# **Real-Time Alerting for Tamper-Evident Audit Logging**
 
 Master's thesis — University of Luxembourg
 Student: Muhammed Waseem Villan | Supervisor: Domeninco Bianculli
