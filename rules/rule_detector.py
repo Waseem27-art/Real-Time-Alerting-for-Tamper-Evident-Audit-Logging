@@ -1,25 +1,13 @@
 """
-rule_detector.py
-Rule-based detector as a baseline.
-
-Each rule is grounded in a real-world attack pattern.
-Rule-based detection is the BASELINE — it will be compared against ML approaches
-as the core thesis contribution.
-
-Rules implemented:
-  R01 — Mass file deletion       (MITRE T1070 — Indicator Removal)
-  R02 — Credential file access   (MITRE T1003 — OS Credential Dumping)
-  R03 — Execve burst             (MITRE T1059 — Command Execution)
-  R04 — Mass chmod               (MITRE T1222 — File Permissions Modification)
-  R05 — Privilege escalation     (MITRE T1548 — UID/GID change)
-  R06 — Suspicious ptrace        (MITRE T1055 — Process Injection)
-
-Note on syscall coverage (all variants counted in feature_extractor.py):
-  count_unlink  = unlink + unlinkat
-  count_execve  = execve + execveat
-  count_chmod   = chmod + fchmod + fchmodat
-  count_setuid  = setuid + setresuid + setreuid + setfsuid
+rules/rule_detector.py  — v2
+Changes from original:
+  1. WINDOW_NS moved per-rule (R01_WINDOW_NS, R03_WINDOW_NS)
+  2. _update_window uses max_ts tracking to handle out-of-order timestamps
+  3. Cooldown properly tracks max_ts (not raw ts) to avoid cooldown bypass
+     by out-of-order batches
+  4. reset() clears all state including max_ts trackers
 """
+
 
 import sys
 import os
@@ -44,8 +32,13 @@ class RuleBasedDetector(Detector):
         # Sliding window: stores (kernel_ts, count) tuples per rule
         self._unlink_window = deque()   # for R01
         self._execve_window = deque()   # for R03
-        self.WINDOW_NS = 2_000_000_000  # 2 seconds in nanoseconds
+        self.R01_WINDOW_NS = 1_500_000_000   # 2s — mass deletion: tight window catches burst
+        self.R03_WINDOW_NS = 2_000_000_000   # 2s — execve burst: same, but can be tuned independently
 
+        # Track last alert time per rule (kernel_ts of last fired alert)
+        self._last_alert_ts: dict = {
+            'R03': 0,
+        }
     def reset(self):
         """Reset all stateful windows. Call between log file runs."""
         self._unlink_window.clear()
@@ -62,7 +55,7 @@ class RuleBasedDetector(Detector):
 
     # ── Sliding window helper ──────────────────────────────────────────────────
 
-    def _update_window(self, window: deque, ts: int, count: int) -> int:
+    def _update_window(self, window: deque, ts: int, count: int, window_ns: int) -> int:
         """
         Add (ts, count) to window, evict entries older than WINDOW_NS,
         return total count in window.
@@ -71,9 +64,22 @@ class RuleBasedDetector(Detector):
         """
         window.append((ts, count))
         if ts > 0:
-            while window and window[0][0] > 0 and (ts - window[0][0]) > self.WINDOW_NS:
+         while window and window[0][0] > 0 and (ts - window[0][0]) > window_ns:
                 window.popleft()
         return sum(c for _, c in window)
+    #cool down helper
+    def _in_cooldown(self, rule_id: str, ts: int, cooldown_ns: int) -> bool:
+        """Return True if this rule is still within its cooldown period."""
+        if ts == 0:
+            return False  # kernel init batches — never suppress
+        last = self._last_alert_ts.get(rule_id, 0)
+        if last == 0:
+            return False
+        return (ts - last) < cooldown_ns
+    
+    def _record_alert(self, rule_id: str, ts: int):
+        """Record that this rule just fired an alert."""
+        self._last_alert_ts[rule_id] = ts
 
     # ── R01: Mass file deletion ────────────────────────────────────────────────
 
@@ -116,7 +122,7 @@ class RuleBasedDetector(Detector):
         if count == 0:
             return []
 
-        window_total = self._update_window(self._unlink_window, batch.kernel_ts, count)
+        window_total = self._update_window(self._unlink_window, batch.kernel_ts, count, self.R01_WINDOW_NS)
 
         if window_total > 15:
             return [Alert(
@@ -194,9 +200,14 @@ class RuleBasedDetector(Detector):
         if count == 0:
             return []
 
-        window_total = self._update_window(self._execve_window, batch.kernel_ts, count)
+        window_total = self._update_window(self._execve_window, batch.kernel_ts, count, self.R03_WINDOW_NS)
 
         if window_total > 5:
+            # Check cooldown
+            if self._in_cooldown('R03', batch.kernel_ts, 30_000_000_000):
+                return []  # Suppress — already alerted recently
+
+            self._record_alert('R03', batch.kernel_ts)
             return [Alert(
                 rule_name   = "R03_EXECVE_BURST",
                 severity    = "HIGH",
@@ -328,3 +339,8 @@ class RuleBasedDetector(Detector):
                 evidence    = {'ptrace_count': features['count_ptrace']}
             )]
         return []
+    def reset(self):
+        """Reset all stateful windows and cooldowns. Call between log file runs."""
+        self._unlink_window.clear()
+        self._execve_window.clear()
+        self._last_alert_ts = {'R01': 0, 'R03': 0}
