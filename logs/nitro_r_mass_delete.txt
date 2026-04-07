@@ -1,0 +1,5532 @@
+LOG_MESSAGE kernel_ts_time: 0, size: 155, syscall_num: 1, crypt_enc: 0x2fcca7f5c8d0ab4a
+        SYSCALL: (mmap)
+                PID : (17677)
+                ADDR: (0)
+                FD: (4294967295)
+                FLAG&PROT: (146028888071)
+        LOG_MESSAGE kernel_ts_time: 0, size: 60, syscall_num: 1, crypt_enc: 0x1292370a5410decf
+        SYSCALL: (read)
+        PID : (730)
+        FD: (8)
+        LOG_MESSAGE kernel_ts_time: 448324503259154, size: 96, syscall_num: 1, crypt_enc: 0xd2a4f8b59bbad8c1
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/proc/meminfo')
+        ARG: (
+)
+        LOG_MESSAGE kernel_ts_time: 448324753268570, size: 292, syscall_num: 2, crypt_enc: 0x146ee34acd987a4f
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/mem')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-128.slice/user@128.service/memor')
+        ARG: (
+)
+        
+
+LOG_MESSAGE kernel_ts_time: 448325503285977, size: 156, syscall_num: 2, crypt_enc: 0x2494e9c03d84e665
+        SYSCALL: (read)
+        PID : (730)
+        FD: (8)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/proc/meminfo')
+        ARG: (
+)
+        LOG_MESSAGE kernel_ts_time: 448325753366202, size: 292, syscall_num: 2, crypt_enc: 0x7bcce629b148d339
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/mem')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-128.slice/user@128.service/memor')
+        ARG: (
+)
+        
+
+LOG_MESSAGE kernel_ts_time: 448326503236588, size: 60, syscall_num: 1, crypt_enc: 0xa6761af66ea7fdf0
+        SYSCALL: (read)
+        PID : (730)
+        FD: (7)
+        LOG_MESSAGE kernel_ts_time: 448326753230522, size: 96, syscall_num: 1, crypt_enc: 0x9952710bb288b75a
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/proc/meminfo')
+        ARG: (
+)
+        LOG_MESSAGE kernel_ts_time: 448327003232011, size: 292, syscall_num: 2, crypt_enc: 0x9b29e0b567d2c1c7
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/mem')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-128.slice/user@128.service/memor')
+        ARG: (
+)
+        
+
+
+LOG_MESSAGE kernel_ts_time: 448327753315552, size: 156, syscall_num: 2, crypt_enc: 0x82dbd39a4fdef59
+        SYSCALL: (read)
+        PID : (730)
+        FD: (8)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/proc/meminfo')
+        ARG: (
+)
+        LOG_MESSAGE kernel_ts_time: 448328003260833, size: 292, syscall_num: 2, crypt_enc: 0x503c624fc6d04991
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/mem')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-128.slice/user@128.service/memor')
+        ARG: (
+)
+        
+
+LOG_MESSAGE kernel_ts_time: 448328753278413, size: 60, syscall_num: 1, crypt_enc: 0xafd715f37e23a204
+        SYSCALL: (read)
+        PID : (730)
+        FD: (7)
+        LOG_MESSAGE kernel_ts_time: 0, size: 99, syscall_num: 1, crypt_enc: 0x2b781a769298cfd1
+        SYSCALL: (openat)
+        PID : (825)
+        PATH: (b'/proc/interrupts')
+        ARG: (
+)
+        LOG_MESSAGE kernel_ts_time: 448329003233065, size: 96, syscall_num: 1, crypt_enc: 0x4782489258d5a7b8
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/proc/meminfo')
+        ARG: (
+)
+        LOG_MESSAGE kernel_ts_time: 448329253323299, size: 292, syscall_num: 2, crypt_enc: 0x6cbaaa9d5b9679f0
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/mem')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-128.slice/user@128.service/memor')
+        ARG: (
+)
+        
+LOG_MESSAGE kernel_ts_time: 448329753428637, size: 60, syscall_num: 1, crypt_enc: 0x9287543ba06ddd13
+        SYSCALL: (read)
+        PID : (730)
+        FD: (8)
+        LOG_MESSAGE kernel_ts_time: 448330003381501, size: 96, syscall_num: 1, crypt_enc: 0x1340a0405fa13f27
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/proc/meminfo')
+        ARG: (
+)
+        LOG_MESSAGE kernel_ts_time: 448330253425355, size: 292, syscall_num: 2, crypt_enc: 0x90d09d3e63cdf4f1
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/mem')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-128.slice/user@128.service/memor')
+        ARG: (
+)
+        
+
+LOG_MESSAGE kernel_ts_time: 448331003235527, size: 60, syscall_num: 1, crypt_enc: 0x6b353ee0dcb0998f
+        SYSCALL: (read)
+        PID : (730)
+        FD: (8)
+        LOG_MESSAGE kernel_ts_time: 448331253228969, size: 96, syscall_num: 1, crypt_enc: 0x632535856cf97c0d
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/proc/meminfo')
+        ARG: (
+)
+        LOG_MESSAGE kernel_ts_time: 448331503357402, size: 292, syscall_num: 2, crypt_enc: 0x6607842b589a0453
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/mem')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-128.slice/user@128.service/memor')
+        ARG: (
+)
+        
+LOG_MESSAGE kernel_ts_time: 448332003277289, size: 60, syscall_num: 1, crypt_enc: 0xc1e6ebc9ed05310b
+        SYSCALL: (read)
+        PID : (730)
+        FD: (8)
+        LOG_MESSAGE kernel_ts_time: 448332253391765, size: 96, syscall_num: 1, crypt_enc: 0x727bf756530e8620
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/proc/meminfo')
+        ARG: (
+)
+        
+LOG_MESSAGE kernel_ts_time: 0, size: 101, syscall_num: 1, crypt_enc: 0x24dc244c648847dc
+        SYSCALL: (tgkill)
+                PID : (16879)
+                KILLED_PID: (72417443594731)
+        LOG_MESSAGE kernel_ts_time: 0, size: 101, syscall_num: 1, crypt_enc: 0xc4ec907ccd081fe2
+        SYSCALL: (tgkill)
+                PID : (16881)
+                KILLED_PID: (72417443594735)
+        LOG_MESSAGE kernel_ts_time: 448332753282914, size: 292, syscall_num: 2, crypt_enc: 0x5aff098bf8663c8d
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/mem')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-128.slice/user@128.service/memor')
+        ARG: (
+)
+        LOG_MESSAGE kernel_ts_time: 448333003280512, size: 60, syscall_num: 1, crypt_enc: 0xa0047cb747990cb7
+        SYSCALL: (read)
+        PID : (730)
+        FD: (8)
+        
+LOG_MESSAGE kernel_ts_time: 448333503240807, size: 96, syscall_num: 1, crypt_enc: 0x454f7b14f83e5cdc
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/proc/meminfo')
+        ARG: (
+)
+        
+LOG_MESSAGE kernel_ts_time: 448334003269491, size: 352, syscall_num: 3, crypt_enc: 0x9155d620b89e3e85
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/mem')
+        ARG: (
+)
+        SYSCALL: (read)
+        PID : (730)
+        FD: (7)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-128.slice/user@128.service/memor')
+        ARG: (
+)
+        
+LOG_MESSAGE kernel_ts_time: 448334503272562, size: 96, syscall_num: 1, crypt_enc: 0xf80703d14f8cd504
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/proc/meminfo')
+        ARG: (
+)
+        
+
+LOG_MESSAGE kernel_ts_time: 448335253288782, size: 352, syscall_num: 3, crypt_enc: 0xe5d56dc12b5dcddb
+        SYSCALL: (read)
+        PID : (730)
+        FD: (8)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/mem')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-128.slice/user@128.service/memor')
+        ARG: (
+)
+        LOG_MESSAGE kernel_ts_time: 448335503275105, size: 96, syscall_num: 1, crypt_enc: 0x2ba77001d1feeae
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/proc/meminfo')
+        ARG: (
+)
+        LOG_MESSAGE kernel_ts_time: 0, size: 62, syscall_num: 1, crypt_enc: 0x4ba6c900a32071f4
+        SYSCALL: (write)
+        PID : (1040)
+        FD: (5)
+        LOG_MESSAGE kernel_ts_time: 0, size: 61, syscall_num: 1, crypt_enc: 0xef06e0c5c940a2e3
+        SYSCALL: (read)
+        PID : (1041)
+        FD: (5)
+        
+
+
+LOG_MESSAGE kernel_ts_time: 448336503343205, size: 448, syscall_num: 4, crypt_enc: 0x3f5afb057a5995ba
+        SYSCALL: (read)
+        PID : (730)
+        FD: (8)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/mem')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-128.slice/user@128.service/memor')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/proc/meminfo')
+        ARG: (
+)
+        
+
+
+LOG_MESSAGE kernel_ts_time: 448337503314452, size: 60, syscall_num: 1, crypt_enc: 0xeb8120eabcbae9d5
+        SYSCALL: (read)
+        PID : (730)
+        FD: (7)
+        LOG_MESSAGE kernel_ts_time: 448337753259216, size: 388, syscall_num: 3, crypt_enc: 0x67ee4f6ff18f1b84
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/mem')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-128.slice/user@128.service/memor')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/proc/meminfo')
+        ARG: (
+)
+        
+
+
+LOG_MESSAGE kernel_ts_time: 448338753260808, size: 352, syscall_num: 3, crypt_enc: 0x4fd7fec26f4efe14
+        SYSCALL: (read)
+        PID : (730)
+        FD: (8)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/mem')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-128.slice/user@128.service/memor')
+        ARG: (
+)
+        LOG_MESSAGE kernel_ts_time: 448329010888297, size: 261, syscall_num: 3, crypt_enc: 0x2272841d4846a634
+        SYSCALL: (read)
+        PID : (825)
+        FD: (6)
+        SYSCALL: (openat)
+        PID : (825)
+        PATH: (b'/proc/stat')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (825)
+        PATH: (b'/proc/irq/52/smp_affinity')
+        ARG: (
+)
+        LOG_MESSAGE kernel_ts_time: 448339003224456, size: 96, syscall_num: 1, crypt_enc: 0xabf545df135b75a
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/proc/meminfo')
+        ARG: (
+)
+        
+
+LOG_MESSAGE kernel_ts_time: 448339753278097, size: 60, syscall_num: 1, crypt_enc: 0xfdc0ab351f022731
+        SYSCALL: (read)
+        PID : (730)
+        FD: (8)
+        LOG_MESSAGE kernel_ts_time: 448340003260679, size: 388, syscall_num: 3, crypt_enc: 0x90994bb9ea5059e4
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/mem')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-128.slice/user@128.service/memor')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/proc/meminfo')
+        ARG: (
+)
+        
+
+LOG_MESSAGE kernel_ts_time: 448340753265481, size: 60, syscall_num: 1, crypt_enc: 0x7f64322a15678e9c
+        SYSCALL: (read)
+        PID : (730)
+        FD: (7)
+        LOG_MESSAGE kernel_ts_time: 448341003321943, size: 292, syscall_num: 2, crypt_enc: 0x2f0b162d6b694a7c
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/mem')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-128.slice/user@128.service/memor')
+        ARG: (
+)
+        LOG_MESSAGE kernel_ts_time: 448341253278185, size: 96, syscall_num: 1, crypt_enc: 0x8e309c7a44c9d31a
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/proc/meminfo')
+        ARG: (
+)
+        
+LOG_MESSAGE kernel_ts_time: 448335987710724, size: 62, syscall_num: 1, crypt_enc: 0x3159766f5cdae644
+        SYSCALL: (write)
+        PID : (1040)
+        FD: (5)
+        LOG_MESSAGE kernel_ts_time: 448335987793900, size: 61, syscall_num: 1, crypt_enc: 0x10f2bf31fead19a8
+        SYSCALL: (read)
+        PID : (1041)
+        FD: (5)
+        LOG_MESSAGE kernel_ts_time: 448341753341746, size: 60, syscall_num: 1, crypt_enc: 0x39cb6f24bb32ff68
+        SYSCALL: (read)
+        PID : (730)
+        FD: (8)
+        
+LOG_MESSAGE kernel_ts_time: 448342253300487, size: 388, syscall_num: 3, crypt_enc: 0x85bb5f4abf6ced07
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/mem')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-128.slice/user@128.service/memor')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/proc/meminfo')
+        ARG: (
+)
+        
+LOG_MESSAGE kernel_ts_time: 448342753342574, size: 60, syscall_num: 1, crypt_enc: 0x6a448cb400917e89
+        SYSCALL: (read)
+        PID : (730)
+        FD: (8)
+        
+LOG_MESSAGE kernel_ts_time: 448343253351885, size: 292, syscall_num: 2, crypt_enc: 0x68f91313f22976fd
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/mem')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-128.slice/user@128.service/memor')
+        ARG: (
+)
+        LOG_MESSAGE kernel_ts_time: 448343503264164, size: 96, syscall_num: 1, crypt_enc: 0xa78c0d5f8011b23
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/proc/meminfo')
+        ARG: (
+)
+        LOG_MESSAGE kernel_ts_time: 448343753367766, size: 60, syscall_num: 1, crypt_enc: 0xb08e6f2a2ffaf39c
+        SYSCALL: (read)
+        PID : (730)
+        FD: (8)
+        
+
+LOG_MESSAGE kernel_ts_time: 448344503328511, size: 388, syscall_num: 3, crypt_enc: 0x83afb6fc90fc4eed
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/mem')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-128.slice/user@128.service/memor')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/proc/meminfo')
+        ARG: (
+)
+        LOG_MESSAGE kernel_ts_time: 448344753397061, size: 60, syscall_num: 1, crypt_enc: 0xfc5c4d475bb3721f
+        SYSCALL: (read)
+        PID : (730)
+        FD: (8)
+        
+
+
+LOG_MESSAGE kernel_ts_time: 448345753229665, size: 448, syscall_num: 4, crypt_enc: 0x440f2b3cb785dfed
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/mem')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-128.slice/user@128.service/memor')
+        ARG: (
+)
+        SYSCALL: (read)
+        PID : (730)
+        FD: (7)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/proc/meminfo')
+        ARG: (
+)
+        
+
+
+LOG_MESSAGE kernel_ts_time: 448346753360788, size: 352, syscall_num: 3, crypt_enc: 0x21e0913728e50632
+        SYSCALL: (read)
+        PID : (730)
+        FD: (7)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/mem')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-128.slice/user@128.service/memor')
+        ARG: (
+)
+        LOG_MESSAGE kernel_ts_time: 448347003191942, size: 96, syscall_num: 1, crypt_enc: 0x12fccd5908de0868
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/proc/meminfo')
+        ARG: (
+)
+        
+
+
+LOG_MESSAGE kernel_ts_time: 448348003385727, size: 448, syscall_num: 4, crypt_enc: 0x2f4be86bd0538697
+        SYSCALL: (read)
+        PID : (730)
+        FD: (8)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/mem')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-128.slice/user@128.service/memor')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/proc/meminfo')
+        ARG: (
+)
+        LOG_MESSAGE kernel_ts_time: 448341874140231, size: 62, syscall_num: 1, crypt_enc: 0xc2a4d5f9a33462da
+        SYSCALL: (write)
+        PID : (1040)
+        FD: (5)
+        LOG_MESSAGE kernel_ts_time: 448341874177600, size: 61, syscall_num: 1, crypt_enc: 0xed0d20cf21582637
+        SYSCALL: (read)
+        PID : (1041)
+        FD: (5)
+        
+
+
+LOG_MESSAGE kernel_ts_time: 448339010514369, size: 360, syscall_num: 4, crypt_enc: 0x6f0bae6d448cb412
+        SYSCALL: (openat)
+        PID : (825)
+        PATH: (b'/proc/interrupts')
+        ARG: (
+)
+        SYSCALL: (read)
+        PID : (825)
+        FD: (6)
+        SYSCALL: (openat)
+        PID : (825)
+        PATH: (b'/proc/stat')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (825)
+        PATH: (b'/proc/irq/52/smp_affinity')
+        ARG: (
+)
+        
+LOG_MESSAGE kernel_ts_time: 448349253338821, size: 448, syscall_num: 4, crypt_enc: 0x5e3c9681fa40a36a
+        SYSCALL: (read)
+        PID : (730)
+        FD: (8)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/mem')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-128.slice/user@128.service/memor')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/proc/meminfo')
+        ARG: (
+)
+        
+
+
+LOG_MESSAGE kernel_ts_time: 448350253352157, size: 352, syscall_num: 3, crypt_enc: 0xb5606cf8a387d811
+        SYSCALL: (read)
+        PID : (730)
+        FD: (8)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/mem')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-128.slice/user@128.service/memor')
+        ARG: (
+)
+        LOG_MESSAGE kernel_ts_time: 448350503257852, size: 96, syscall_num: 1, crypt_enc: 0x9b3e52c58ab2ed93
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/proc/meminfo')
+        ARG: (
+)
+        
+
+
+LOG_MESSAGE kernel_ts_time: 448351503398722, size: 448, syscall_num: 4, crypt_enc: 0xa25050fc96f1c576
+        SYSCALL: (read)
+        PID : (730)
+        FD: (8)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/mem')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-128.slice/user@128.service/memor')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/proc/meminfo')
+        ARG: (
+)
+        
+
+
+
+LOG_MESSAGE kernel_ts_time: 448352753284846, size: 448, syscall_num: 4, crypt_enc: 0xa02821e079e60b4a
+        SYSCALL: (read)
+        PID : (730)
+        FD: (8)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/mem')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-128.slice/user@128.service/memor')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/proc/meminfo')
+        ARG: (
+)
+        
+
+LOG_MESSAGE kernel_ts_time: 448327458912647, size: 185, syscall_num: 3, crypt_enc: 0x9c2d7665f50e21ac
+        SYSCALL: (recvmsg)
+        PID : (814)
+        FD: (13)
+        SYSCALL: (write)
+        PID : (814)
+        FD: (7)
+        SYSCALL: (read)
+        PID : (814)
+        FD: (6)
+        LOG_MESSAGE kernel_ts_time: 448348487615285, size: 62, syscall_num: 1, crypt_enc: 0x3f58081647cf9ef6
+        SYSCALL: (write)
+        PID : (1040)
+        FD: (5)
+        LOG_MESSAGE kernel_ts_time: 448348487707960, size: 61, syscall_num: 1, crypt_enc: 0x3a77df207f77410d
+        SYSCALL: (read)
+        PID : (1041)
+        FD: (5)
+        
+LOG_MESSAGE kernel_ts_time: 448353753338125, size: 206, syscall_num: 2, crypt_enc: 0x8ee182ae92719126
+        SYSCALL: (read)
+        PID : (730)
+        FD: (8)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/mem')
+        ARG: (
+)
+        LOG_MESSAGE kernel_ts_time: 448354003319589, size: 96, syscall_num: 1, crypt_enc: 0xd3290d0773be815a
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/proc/meminfo')
+        ARG: (
+)
+        
+
+LOG_MESSAGE kernel_ts_time: 448354753388158, size: 60, syscall_num: 1, crypt_enc: 0x24d666fbc5493f7b
+        SYSCALL: (read)
+        PID : (730)
+        FD: (8)
+        LOG_MESSAGE kernel_ts_time: 448355003348048, size: 388, syscall_num: 3, crypt_enc: 0xef4a0ede2e223166
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/mem')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-128.slice/user@128.service/memor')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/proc/meminfo')
+        ARG: (
+)
+        
+
+
+LOG_MESSAGE kernel_ts_time: 448356003223920, size: 60, syscall_num: 1, crypt_enc: 0x90d03a2b6191223c
+        SYSCALL: (read)
+        PID : (730)
+        FD: (8)
+        
+LOG_MESSAGE kernel_ts_time: 448356253218110, size: 594, syscall_num: 5, crypt_enc: 0xa171e982d34cc631
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/mem')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-128.slice/user@128.service/memor')
+        ARG: (
+)
+        SYSCALL: (socket)
+                PID : (730)
+                FAMILY: (1)
+                TYPE: (524290)
+                PROTOCOL: (0)
+        SYSCALL: (sendmsg)
+        PID : (730)
+        FD: (7)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/proc/meminfo')
+        ARG: (
+)
+        
+
+LOG_MESSAGE kernel_ts_time: 448357003261957, size: 60, syscall_num: 1, crypt_enc: 0x5e86b3790cafd9bd
+        SYSCALL: (read)
+        PID : (730)
+        FD: (8)
+        
+LOG_MESSAGE kernel_ts_time: 448357503211062, size: 388, syscall_num: 3, crypt_enc: 0xcd065e69096b5bfc
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/mem')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-128.slice/user@128.service/memor')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/proc/meminfo')
+        ARG: (
+)
+        
+LOG_MESSAGE kernel_ts_time: 448358003254952, size: 60, syscall_num: 1, crypt_enc: 0x2fd8ad16fe3425ea
+        SYSCALL: (read)
+        PID : (730)
+        FD: (7)
+        
+LOG_MESSAGE kernel_ts_time: 448353563037660, size: 62, syscall_num: 1, crypt_enc: 0xc827f7eff852342f
+        SYSCALL: (write)
+        PID : (1040)
+        FD: (5)
+        LOG_MESSAGE kernel_ts_time: 0, size: 62, syscall_num: 1, crypt_enc: 0x648be15a4818355e
+        SYSCALL: (write)
+        PID : (1222)
+        FD: (5)
+        LOG_MESSAGE kernel_ts_time: 448358503379648, size: 388, syscall_num: 3, crypt_enc: 0x6e6a3820376190bb
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/proc/meminfo')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/mem')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-128.slice/user@128.service/memor')
+        ARG: (
+)
+        LOG_MESSAGE kernel_ts_time: 0, size: 104, syscall_num: 1, crypt_enc: 0x7132a26f0a71db51
+        SYSCALL: (openat)
+        PID : (1250)
+        PATH: (b'/proc/self/mountinfo')
+        ARG: (
+)
+        
+LOG_MESSAGE kernel_ts_time: 448349011027801, size: 360, syscall_num: 4, crypt_enc: 0xf50597b8be6c7d63
+        SYSCALL: (openat)
+        PID : (825)
+        PATH: (b'/proc/interrupts')
+        ARG: (
+)
+        SYSCALL: (read)
+        PID : (825)
+        FD: (6)
+        SYSCALL: (openat)
+        PID : (825)
+        PATH: (b'/proc/stat')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (825)
+        PATH: (b'/proc/irq/52/smp_affinity')
+        ARG: (
+)
+        LOG_MESSAGE kernel_ts_time: 0, size: 104, syscall_num: 1, crypt_enc: 0xaabe4bbf0ed0d3e2
+        SYSCALL: (openat)
+        PID : (6626)
+        PATH: (b'/proc/self/mountinfo')
+        ARG: (
+)
+        LOG_MESSAGE kernel_ts_time: 448359003274358, size: 60, syscall_num: 1, crypt_enc: 0xd8c4e62ce496002f
+        SYSCALL: (read)
+        PID : (730)
+        FD: (7)
+        
+
+LOG_MESSAGE kernel_ts_time: 448359753233725, size: 388, syscall_num: 3, crypt_enc: 0xbda915f6c999d405
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/mem')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-128.slice/user@128.service/memor')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/proc/meminfo')
+        ARG: (
+)
+        LOG_MESSAGE kernel_ts_time: 448360003283667, size: 60, syscall_num: 1, crypt_enc: 0x40c7eb1c1ff422ac
+        SYSCALL: (read)
+        PID : (730)
+        FD: (7)
+        
+LOG_MESSAGE kernel_ts_time: 448358659643481, size: 123, syscall_num: 2, crypt_enc: 0x2237fe6d787e0cf1
+        SYSCALL: (write)
+        PID : (6591)
+        FD: (5)
+        SYSCALL: (read)
+        PID : (6591)
+        FD: (5)
+        LOG_MESSAGE kernel_ts_time: 448353563130612, size: 61, syscall_num: 1, crypt_enc: 0x45c9209ba18796d0
+        SYSCALL: (read)
+        PID : (1041)
+        FD: (5)
+        
+
+LOG_MESSAGE kernel_ts_time: 448361003237158, size: 448, syscall_num: 4, crypt_enc: 0xa01f601d8838c7df
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/mem')
+        ARG: (
+)
+        SYSCALL: (read)
+        PID : (730)
+        FD: (7)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-128.slice/user@128.service/memor')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/proc/meminfo')
+        ARG: (
+)
+        
+
+
+LOG_MESSAGE kernel_ts_time: 448362003250234, size: 352, syscall_num: 3, crypt_enc: 0x484bb8eec2a07778
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/mem')
+        ARG: (
+)
+        SYSCALL: (read)
+        PID : (730)
+        FD: (7)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-128.slice/user@128.service/memor')
+        ARG: (
+)
+        LOG_MESSAGE kernel_ts_time: 448362253360491, size: 96, syscall_num: 1, crypt_enc: 0x2560d7b32528f6f9
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/proc/meminfo')
+        ARG: (
+)
+        LOG_MESSAGE kernel_ts_time: 0, size: 62, syscall_num: 1, crypt_enc: 0x8f96467029704a10
+        SYSCALL: (write)
+        PID : (1071)
+        FD: (4)
+        LOG_MESSAGE kernel_ts_time: 0, size: 62, syscall_num: 1, crypt_enc: 0x266310100873954a
+        SYSCALL: (write)
+        PID : (6503)
+        FD: (4)
+        
+
+
+LOG_MESSAGE kernel_ts_time: 448363253229836, size: 448, syscall_num: 4, crypt_enc: 0xb0cd1390985ff794
+        SYSCALL: (read)
+        PID : (730)
+        FD: (8)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/mem')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-128.slice/user@128.service/memor')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/proc/meminfo')
+        ARG: (
+)
+        
+
+LOG_MESSAGE kernel_ts_time: 448358659766568, size: 61, syscall_num: 1, crypt_enc: 0x9b771cf5316797c4
+        SYSCALL: (read)
+        PID : (1222)
+        FD: (5)
+        LOG_MESSAGE kernel_ts_time: 448359010636518, size: 360, syscall_num: 4, crypt_enc: 0x2d42e5471b8d467b
+        SYSCALL: (openat)
+        PID : (825)
+        PATH: (b'/proc/interrupts')
+        ARG: (
+)
+        SYSCALL: (read)
+        PID : (825)
+        FD: (6)
+        SYSCALL: (openat)
+        PID : (825)
+        PATH: (b'/proc/stat')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (825)
+        PATH: (b'/proc/irq/52/smp_affinity')
+        ARG: (
+)
+        LOG_MESSAGE kernel_ts_time: 448356253542064, size: 218, syscall_num: 3, crypt_enc: 0x91e2a7ed2492c836
+        SYSCALL: (recvmsg)
+        PID : (1)
+        FD: (51)
+        SYSCALL: (openat)
+        PID : (1)
+        PATH: (b'/proc/730/cgroup')
+        ARG: (
+)
+        SYSCALL: (read)
+        PID : (1)
+        FD: (18)
+        LOG_MESSAGE kernel_ts_time: 448359077666711, size: 161, syscall_num: 2, crypt_enc: 0x27fce108deb26991
+        SYSCALL: (read)
+        PID : (6626)
+        FD: (10)
+        SYSCALL: (openat)
+        PID : (6626)
+        PATH: (b'/run/mount/utab')
+        ARG: (
+)
+        
+LOG_MESSAGE kernel_ts_time: 448364065250364, size: 2371, syscall_num: 25, crypt_enc: 0xe9fcc0249c915f5c
+        SYSCALL: (recvmsg)
+        PID : (464)
+        FD: (6)
+        SYSCALL: (kill)
+                PID : (464)
+                KILLED_PID: (3500398347055)
+        SYSCALL: (openat)
+        PID : (464)
+        PATH: (b'/proc/17679/comm')
+        ARG: (
+)
+        SYSCALL: (read)
+        PID : (464)
+        FD: (33)
+        SYSCALL: (openat)
+        PID : (464)
+        PATH: (b'/proc/17679/cmdline')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (464)
+        PATH: (b'/proc/17679/status')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (464)
+        PATH: (b'/proc/17679/attr/current')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (464)
+        PATH: (b'/proc/17679/sessionid')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (464)
+        PATH: (b'/proc/17679/loginuid')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (464)
+        PATH: (b'/proc/17679/cgroup')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (464)
+        PATH: (b'/run/systemd/units/log-extra-fields:cron.service')
+        ARG: (
+)
+        SYSCALL: (sendmsg)
+        PID : (464)
+        FD: (6)
+        SYSCALL: (recvmsg)
+        PID : (856)
+        FD: (3)
+        SYSCALL: (openat)
+        PID : (464)
+        PATH: (b'/var/log/journal/1280690e7c05485b88cb2d96e1761b76')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (464)
+        PATH: (b'/run/log/journal/1280690e7c05485b88cb2d96e1761b76/system.journa')
+        ARG: (
+)
+        SYSCALL: (write)
+        PID : (858)
+        FD: (8)
+        SYSCALL: (write)
+        PID : (860)
+        FD: (4)
+        SYSCALL: (read)
+        PID : (860)
+        FD: (7)
+        SYSCALL: (openat)
+        PID : (464)
+        PATH: (b'/proc/17680/comm')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (464)
+        PATH: (b'/proc/17680/cmdline')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (464)
+        PATH: (b'/proc/17680/status')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (464)
+        PATH: (b'/proc/17680/attr/current')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (464)
+        PATH: (b'/proc/17680/sessionid')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (464)
+        PATH: (b'/proc/17680/loginuid')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (464)
+        PATH: (b'/proc/17680/cgroup')
+        ARG: (
+)
+        
+LOG_MESSAGE kernel_ts_time: 448364253291147, size: 352, syscall_num: 3, crypt_enc: 0x6b5027e2ec40a8ad
+        SYSCALL: (read)
+        PID : (730)
+        FD: (8)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/mem')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-128.slice/user@128.service/memor')
+        ARG: (
+)
+        LOG_MESSAGE kernel_ts_time: 448364503329820, size: 96, syscall_num: 1, crypt_enc: 0x4967cd475ec855df
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/proc/meminfo')
+        ARG: (
+)
+        
+
+
+LOG_MESSAGE kernel_ts_time: 448365503369051, size: 448, syscall_num: 4, crypt_enc: 0x7320a71d769ea8dd
+        SYSCALL: (read)
+        PID : (730)
+        FD: (8)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/mem')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-128.slice/user@128.service/memor')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/proc/meminfo')
+        ARG: (
+)
+        
+
+
+
+LOG_MESSAGE kernel_ts_time: 448366753270521, size: 448, syscall_num: 4, crypt_enc: 0x136ec44cb985badd
+        SYSCALL: (read)
+        PID : (730)
+        FD: (8)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/mem')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-128.slice/user@128.service/memor')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/proc/meminfo')
+        ARG: (
+)
+        
+
+
+LOG_MESSAGE kernel_ts_time: 448367753337680, size: 352, syscall_num: 3, crypt_enc: 0xc7b5890b2be0512a
+        SYSCALL: (read)
+        PID : (730)
+        FD: (8)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/mem')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-128.slice/user@128.service/memor')
+        ARG: (
+)
+        LOG_MESSAGE kernel_ts_time: 448360682204820, size: 62, syscall_num: 1, crypt_enc: 0xe9cd8dbb9719a8ac
+        SYSCALL: (write)
+        PID : (1040)
+        FD: (5)
+        LOG_MESSAGE kernel_ts_time: 448360682267805, size: 61, syscall_num: 1, crypt_enc: 0x2210df2416510ac3
+        SYSCALL: (read)
+        PID : (1041)
+        FD: (5)
+        LOG_MESSAGE kernel_ts_time: 448368003307611, size: 96, syscall_num: 1, crypt_enc: 0xd4eafb17f3ad317d
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/proc/meminfo')
+        ARG: (
+)
+        
+
+LOG_MESSAGE kernel_ts_time: 448368753392888, size: 60, syscall_num: 1, crypt_enc: 0xafd514ebd47a7515
+        SYSCALL: (read)
+        PID : (730)
+        FD: (8)
+        LOG_MESSAGE kernel_ts_time: 448364061873100, size: 7201, syscall_num: 63, crypt_enc: 0x16bdc6d583a0b556
+        SYSCALL: (pipe2)
+            PID : (17679)
+            FDS: (140732319216472)
+        SYSCALL: (openat)
+        PID : (17679)
+        PATH: (b'')
+        ARG: (
+)
+        SYSCALL: (fcntl)
+        PID : (17679)
+        FD: (6)
+        SYSCALL: (openat)
+        PID : (17679)
+        PATH: (b'/etc/pam.d/cron')
+        ARG: (
+)
+        SYSCALL: (read)
+        PID : (17679)
+        FD: (7)
+        SYSCALL: (openat)
+        PID : (17679)
+        PATH: (b'/etc/pam.d/common-auth')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17679)
+        PATH: (b'/lib/x86_64-linux-gnu/security/pam_unix.so')
+        ARG: (
+)
+        SYSCALL: (mmap)
+                PID : (17679)
+                ADDR: (0)
+                FD: (9)
+                FLAG&PROT: (8804682956804)
+        SYSCALL: (openat)
+        PID : (17679)
+        PATH: (b'/etc/ld.so.cache')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17679)
+        PATH: (b'/lib/x86_64-linux-gnu/libcrypt.so.1')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17679)
+        PATH: (b'/lib/x86_64-linux-gnu/libnsl.so.2')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17679)
+        PATH: (b'/lib/x86_64-linux-gnu/libtirpc.so.3')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17679)
+        PATH: (b'/lib/x86_64-linux-gnu/libgssapi_krb5.so.2')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17679)
+        PATH: (b'/lib/x86_64-linux-gnu/libkrb5.so.3')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17679)
+        PATH: (b'/lib/x86_64-linux-gnu/libk5crypto.so.3')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17679)
+        PATH: (b'/lib/x86_64-linux-gnu/libcom_err.so.2')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17679)
+        PATH: (b'/lib/x86_64-linux-gnu/libkrb5support.so.0')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17679)
+        PATH: (b'/lib/x86_64-linux-gnu/libkeyutils.so.1')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17679)
+        PATH: (b'/lib/x86_64-linux-gnu/libresolv.so.2')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17679)
+        PATH: (b'/lib/x86_64-linux-gnu/security/pam_sss.so')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17679)
+        PATH: (b'/lib/x86_64-linux-gnu/security/pam_deny.so')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17679)
+        PATH: (b'/lib/x86_64-linux-gnu/security/pam_permit.so')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17679)
+        PATH: (b'/lib/x86_64-linux-gnu/security/pam_cap.so')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17679)
+        PATH: (b'/lib/x86_64-linux-gnu/libcap.so.2')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17679)
+        PATH: (b'/lib/x86_64-linux-gnu/security/pam_loginuid.so')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17679)
+        PATH: (b'/lib/x86_64-linux-gnu/security/pam_env.so')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17679)
+        PATH: (b'/etc/pam.d/common-account')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17679)
+        PATH: (b'/lib/x86_64-linux-gnu/security/pam_localuser.so')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17679)
+        PATH: (b'/etc/pam.d/common-session-noninteractive')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17679)
+        PATH: (b'/lib/x86_64-linux-gnu/security/pam_umask.so')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17679)
+        PATH: (b'/lib/x86_64-linux-gnu/security/pam_limits.so')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17679)
+        PATH: (b'/etc/pam.d/other')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17679)
+        PATH: (b'/etc/pam.d/common-password')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17679)
+        PATH: (b'/lib/x86_64-linux-gnu/security/pam_pwquality.so')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17679)
+        PATH: (b'/lib/x86_64-linux-gnu/libpwquality.so.1')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17679)
+        PATH: (b'/lib/x86_64-linux-gnu/libcrack.so.2')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17679)
+        PATH: (b'/lib/x86_64-linux-gnu/security/pam_gnome_keyring.so')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17679)
+        PATH: (b'/etc/pam.d/common-session')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17679)
+        PATH: (b'/lib/x86_64-linux-gnu/security/pam_systemd.so')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17679)
+        PATH: (b'/lib/x86_64-linux-gnu/libpam_misc.so.0')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17679)
+        PATH: (b'/etc/passwd')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17679)
+        PATH: (b'/etc/shadow')
+        ARG: (
+)
+        SYSCALL: (socket)
+                PID : (17679)
+                FAMILY: (16)
+                TYPE: (3)
+                PROTOCOL: (9)
+        SYSCALL: (sendto)
+                PID : (17679)
+                U_SOCKADDR: (140732319188700)
+                U_ADDRLEN: (12)
+                FD: (7)
+        SYSCALL: (recvfrom)
+                PID : (17679)
+                U_SOCKADDR: (140732319188588)
+                U_ADDRLEN: (140732319188584)
+                FD: (7)
+        SYSCALL: (openat)
+        PID : (17679)
+        PATH: (b'/etc/login.defs')
+        ARG: (
+)
+        SYSCALL: (connect)
+                PID : (17679)
+                U_SOCKADDR: (140732318948624)
+                U_ADDRLEN: (110)
+                FD: (7)
+        SYSCALL: (openat)
+        PID : (17679)
+        PATH: (b'/etc/group')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17679)
+        PATH: (b'/lib/x86_64-linux-gnu/libnss_systemd.so.2')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17679)
+        PATH: (b'/etc/security/capability.conf')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17679)
+        PATH: (b'/proc/self/loginuid')
+        ARG: (
+)
+        SYSCALL: (ftruncate)
+        PID : (17679)
+        PATH: (b'/etc/security/pam_env.conf')
+        ARG: (
+)
+        SYSCALL: (write)
+        PID : (17679)
+        FD: (7)
+        SYSCALL: (openat)
+        PID : (17679)
+        PATH: (b'/etc/environment')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17679)
+        PATH: (b'/etc/default/locale')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17679)
+        PATH: (b'/var/run/utmp')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17679)
+        PATH: (b'/proc/1/limits')
+        ARG: (
+)
+        SYSCALL: (pread64)
+        PID : (17679)
+        FD: (7)
+        SYSCALL: (openat)
+        PID : (17679)
+        PATH: (b'/etc/security/limits.conf')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17679)
+        PATH: (b'/etc/security/limits.d')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17679)
+        PATH: (b'/etc/security/limits.d')
+        ARG: (
+)
+        SYSCALL: (clone)
+                PID : (17679)
+                FLAG: (18874385)
+        SYSCALL: (exit_group)
+                PID : (17679)
+                ERROR_CODE: (0)
+        LOG_MESSAGE kernel_ts_time: 448369003395620, size: 388, syscall_num: 3, crypt_enc: 0xb9d64db9909209d8
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/mem')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-128.slice/user@128.service/memor')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/proc/meminfo')
+        ARG: (
+)
+        
+
+LOG_MESSAGE kernel_ts_time: 448369753365580, size: 60, syscall_num: 1, crypt_enc: 0x66eee24e3f7b78a2
+        SYSCALL: (read)
+        PID : (730)
+        FD: (7)
+        
+LOG_MESSAGE kernel_ts_time: 448370253278100, size: 388, syscall_num: 3, crypt_enc: 0xcb635f354d1a01ce
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/mem')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-128.slice/user@128.service/memor')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/proc/meminfo')
+        ARG: (
+)
+        
+
+LOG_MESSAGE kernel_ts_time: 448371003255591, size: 60, syscall_num: 1, crypt_enc: 0x3dcca4deb3a5f7e8
+        SYSCALL: (read)
+        PID : (730)
+        FD: (8)
+        LOG_MESSAGE kernel_ts_time: 448371253293244, size: 292, syscall_num: 2, crypt_enc: 0xf949fef7d0c2097d
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/mem')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-128.slice/user@128.service/memor')
+        ARG: (
+)
+        LOG_MESSAGE kernel_ts_time: 448371503267728, size: 96, syscall_num: 1, crypt_enc: 0xb3ab641820a7863e
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/proc/meminfo')
+        ARG: (
+)
+        
+LOG_MESSAGE kernel_ts_time: 448372003267441, size: 60, syscall_num: 1, crypt_enc: 0x4d548746da5c6819
+        SYSCALL: (read)
+        PID : (730)
+        FD: (8)
+        
+LOG_MESSAGE kernel_ts_time: 448372503312219, size: 388, syscall_num: 3, crypt_enc: 0x992558a0943d3590
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/mem')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-128.slice/user@128.service/memor')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/proc/meminfo')
+        ARG: (
+)
+        LOG_MESSAGE kernel_ts_time: 448362659705638, size: 126, syscall_num: 2, crypt_enc: 0x311060217b2801d4
+        SYSCALL: (recvmsg)
+        PID : (1071)
+        FD: (68)
+        SYSCALL: (read)
+        PID : (1071)
+        FD: (4)
+        
+LOG_MESSAGE kernel_ts_time: 448362659766765, size: 126, syscall_num: 2, crypt_enc: 0x193825d01cf3e88d
+        SYSCALL: (recvmsg)
+        PID : (6503)
+        FD: (68)
+        SYSCALL: (read)
+        PID : (6503)
+        FD: (4)
+        LOG_MESSAGE kernel_ts_time: 448373003249718, size: 60, syscall_num: 1, crypt_enc: 0xafdea55fcb87974c
+        SYSCALL: (read)
+        PID : (730)
+        FD: (7)
+        
+LOG_MESSAGE kernel_ts_time: 448373503350547, size: 292, syscall_num: 2, crypt_enc: 0x4dc44167ae453978
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/mem')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-128.slice/user@128.service/memor')
+        ARG: (
+)
+        LOG_MESSAGE kernel_ts_time: 448373753273811, size: 96, syscall_num: 1, crypt_enc: 0x53539b0442fced1b
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/proc/meminfo')
+        ARG: (
+)
+        LOG_MESSAGE kernel_ts_time: 448353562715604, size: 186, syscall_num: 3, crypt_enc: 0x28146d785bd9b4c6
+        SYSCALL: (write)
+        PID : (819)
+        FD: (3)
+        SYSCALL: (recvmmsg)
+        PID : (819)
+        FD: (23)
+        SYSCALL: (read)
+        PID : (819)
+        FD: (3)
+        LOG_MESSAGE kernel_ts_time: 448368182214234, size: 62, syscall_num: 1, crypt_enc: 0x9ede6020f8c2405a
+        SYSCALL: (write)
+        PID : (1040)
+        FD: (5)
+        LOG_MESSAGE kernel_ts_time: 448368182299526, size: 61, syscall_num: 1, crypt_enc: 0xdda46cdb61ee5455
+        SYSCALL: (read)
+        PID : (1041)
+        FD: (5)
+        LOG_MESSAGE kernel_ts_time: 448374003357697, size: 60, syscall_num: 1, crypt_enc: 0x248b28d38d97c708
+        SYSCALL: (read)
+        PID : (730)
+        FD: (8)
+        
+
+LOG_MESSAGE kernel_ts_time: 448374753253099, size: 388, syscall_num: 3, crypt_enc: 0x2619a17b58df4e9c
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/mem')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-128.slice/user@128.service/memor')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/proc/meminfo')
+        ARG: (
+)
+        
+LOG_MESSAGE kernel_ts_time: 448375253334052, size: 60, syscall_num: 1, crypt_enc: 0xddd41644a7f57975
+        SYSCALL: (read)
+        PID : (730)
+        FD: (8)
+        
+LOG_MESSAGE kernel_ts_time: 448375753289173, size: 292, syscall_num: 2, crypt_enc: 0xd104b71da387a714
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/mem')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-128.slice/user@128.service/memor')
+        ARG: (
+)
+        LOG_MESSAGE kernel_ts_time: 448376003230267, size: 96, syscall_num: 1, crypt_enc: 0x42289f127ae733b7
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/proc/meminfo')
+        ARG: (
+)
+        
+LOG_MESSAGE kernel_ts_time: 448376503342741, size: 60, syscall_num: 1, crypt_enc: 0x758579f505c9bc00
+        SYSCALL: (read)
+        PID : (730)
+        FD: (8)
+        
+LOG_MESSAGE kernel_ts_time: 448377003245484, size: 388, syscall_num: 3, crypt_enc: 0xad5673943876b6f0
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/mem')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-128.slice/user@128.service/memor')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/proc/meminfo')
+        ARG: (
+)
+        
+
+LOG_MESSAGE kernel_ts_time: 448377753438719, size: 60, syscall_num: 1, crypt_enc: 0x12e98e23cfea2540
+        SYSCALL: (read)
+        PID : (730)
+        FD: (8)
+        LOG_MESSAGE kernel_ts_time: 448378003285554, size: 292, syscall_num: 2, crypt_enc: 0xbe8ae397ba075d84
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/mem')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-128.slice/user@128.service/memor')
+        ARG: (
+)
+        LOG_MESSAGE kernel_ts_time: 448378253284586, size: 96, syscall_num: 1, crypt_enc: 0x4b85d80e852315b
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/proc/meminfo')
+        ARG: (
+)
+        
+
+LOG_MESSAGE kernel_ts_time: 448369010225849, size: 360, syscall_num: 4, crypt_enc: 0xcd3e87d353ce8f87
+        SYSCALL: (openat)
+        PID : (825)
+        PATH: (b'/proc/interrupts')
+        ARG: (
+)
+        SYSCALL: (read)
+        PID : (825)
+        FD: (6)
+        SYSCALL: (openat)
+        PID : (825)
+        PATH: (b'/proc/stat')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (825)
+        PATH: (b'/proc/irq/52/smp_affinity')
+        ARG: (
+)
+        LOG_MESSAGE kernel_ts_time: 448379003254274, size: 60, syscall_num: 1, crypt_enc: 0xeb45e0d81b2ada8e
+        SYSCALL: (read)
+        PID : (730)
+        FD: (8)
+        LOG_MESSAGE kernel_ts_time: 448379253437474, size: 388, syscall_num: 3, crypt_enc: 0xd63bc4c1bd8c701a
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/mem')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-128.slice/user@128.service/memor')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/proc/meminfo')
+        ARG: (
+)
+        
+
+LOG_MESSAGE kernel_ts_time: 448380003252752, size: 60, syscall_num: 1, crypt_enc: 0x3dd40fb773fa3364
+        SYSCALL: (read)
+        PID : (730)
+        FD: (7)
+        LOG_MESSAGE kernel_ts_time: 448374187060396, size: 62, syscall_num: 1, crypt_enc: 0x613833d7170d15b7
+        SYSCALL: (write)
+        PID : (1040)
+        FD: (5)
+        LOG_MESSAGE kernel_ts_time: 448374187149801, size: 61, syscall_num: 1, crypt_enc: 0xb60eb365b81a23f9
+        SYSCALL: (read)
+        PID : (1041)
+        FD: (5)
+        
+LOG_MESSAGE kernel_ts_time: 448380503217498, size: 388, syscall_num: 3, crypt_enc: 0x126485979f0d0f95
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/mem')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-128.slice/user@128.service/memor')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/proc/meminfo')
+        ARG: (
+)
+        
+LOG_MESSAGE kernel_ts_time: 448381003344037, size: 60, syscall_num: 1, crypt_enc: 0x691a926c10fcd53e
+        SYSCALL: (read)
+        PID : (730)
+        FD: (8)
+        
+LOG_MESSAGE kernel_ts_time: 448381503279017, size: 292, syscall_num: 2, crypt_enc: 0xbe39b1af0bdf5da8
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/mem')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-128.slice/user@128.service/memor')
+        ARG: (
+)
+        LOG_MESSAGE kernel_ts_time: 448381753287277, size: 96, syscall_num: 1, crypt_enc: 0x380d9228a3f91f27
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/proc/meminfo')
+        ARG: (
+)
+        LOG_MESSAGE kernel_ts_time: 448382003341404, size: 60, syscall_num: 1, crypt_enc: 0xe5747ef77c4209a9
+        SYSCALL: (read)
+        PID : (730)
+        FD: (7)
+        
+
+LOG_MESSAGE kernel_ts_time: 448382753278120, size: 388, syscall_num: 3, crypt_enc: 0xb34098666272acdc
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/mem')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-128.slice/user@128.service/memor')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/proc/meminfo')
+        ARG: (
+)
+        
+LOG_MESSAGE kernel_ts_time: 448383253370286, size: 60, syscall_num: 1, crypt_enc: 0xcbf57990d490dc6
+        SYSCALL: (read)
+        PID : (730)
+        FD: (8)
+        
+
+LOG_MESSAGE kernel_ts_time: 448384003297552, size: 388, syscall_num: 3, crypt_enc: 0xed7e5fd75168d4b8
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/mem')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-128.slice/user@128.service/memor')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/proc/meminfo')
+        ARG: (
+)
+        
+LOG_MESSAGE kernel_ts_time: 448384503319882, size: 60, syscall_num: 1, crypt_enc: 0x241a0a82b974c4c
+        SYSCALL: (read)
+        PID : (730)
+        FD: (8)
+        
+LOG_MESSAGE kernel_ts_time: 448385003355837, size: 292, syscall_num: 2, crypt_enc: 0x472eed6b6d085423
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/mem')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-128.slice/user@128.service/memor')
+        ARG: (
+)
+        LOG_MESSAGE kernel_ts_time: 448385253260879, size: 96, syscall_num: 1, crypt_enc: 0xff947e5c2a659588
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/proc/meminfo')
+        ARG: (
+)
+        LOG_MESSAGE kernel_ts_time: 448385503314563, size: 60, syscall_num: 1, crypt_enc: 0x6f93a4d5922f56
+        SYSCALL: (read)
+        PID : (730)
+        FD: (7)
+        
+
+LOG_MESSAGE kernel_ts_time: 448386253266809, size: 388, syscall_num: 3, crypt_enc: 0x8dbfdeccc87a692a
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/mem')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-128.slice/user@128.service/memor')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/proc/meminfo')
+        ARG: (
+)
+        
+LOG_MESSAGE kernel_ts_time: 448386753319835, size: 60, syscall_num: 1, crypt_enc: 0x62b06121b1a4aabf
+        SYSCALL: (read)
+        PID : (730)
+        FD: (8)
+        
+
+LOG_MESSAGE kernel_ts_time: 448387503220933, size: 388, syscall_num: 3, crypt_enc: 0x8973489d601d158
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/mem')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-128.slice/user@128.service/memor')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/proc/meminfo')
+        ARG: (
+)
+        LOG_MESSAGE kernel_ts_time: 448380487511295, size: 62, syscall_num: 1, crypt_enc: 0xbe871d78c4f4de0e
+        SYSCALL: (write)
+        PID : (1040)
+        FD: (5)
+        LOG_MESSAGE kernel_ts_time: 448380487653428, size: 61, syscall_num: 1, crypt_enc: 0x8e0c4fa85d8f9a6
+        SYSCALL: (read)
+        PID : (1041)
+        FD: (5)
+        LOG_MESSAGE kernel_ts_time: 448387753432401, size: 60, syscall_num: 1, crypt_enc: 0xff79d9736d3a5bc5
+        SYSCALL: (read)
+        PID : (730)
+        FD: (8)
+        
+
+LOG_MESSAGE kernel_ts_time: 448388503268906, size: 292, syscall_num: 2, crypt_enc: 0x51b3500a6332f660
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/mem')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-128.slice/user@128.service/memor')
+        ARG: (
+)
+        LOG_MESSAGE kernel_ts_time: 448388753286990, size: 96, syscall_num: 1, crypt_enc: 0xf55f92d25a8b73f4
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/proc/meminfo')
+        ARG: (
+)
+        LOG_MESSAGE kernel_ts_time: 448379010815022, size: 360, syscall_num: 4, crypt_enc: 0xf3b269dd2a6dc156
+        SYSCALL: (openat)
+        PID : (825)
+        PATH: (b'/proc/interrupts')
+        ARG: (
+)
+        SYSCALL: (read)
+        PID : (825)
+        FD: (6)
+        SYSCALL: (openat)
+        PID : (825)
+        PATH: (b'/proc/stat')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (825)
+        PATH: (b'/proc/irq/52/smp_affinity')
+        ARG: (
+)
+        LOG_MESSAGE kernel_ts_time: 448389003369521, size: 60, syscall_num: 1, crypt_enc: 0x5a016cfda170dc59
+        SYSCALL: (read)
+        PID : (730)
+        FD: (8)
+        
+
+LOG_MESSAGE kernel_ts_time: 448389753254511, size: 388, syscall_num: 3, crypt_enc: 0xdcb2d93956207814
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/mem')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-128.slice/user@128.service/memor')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/proc/meminfo')
+        ARG: (
+)
+        
+LOG_MESSAGE kernel_ts_time: 448390253341277, size: 60, syscall_num: 1, crypt_enc: 0x636d26d6a9cda982
+        SYSCALL: (read)
+        PID : (730)
+        FD: (8)
+        
+LOG_MESSAGE kernel_ts_time: 448390753352112, size: 292, syscall_num: 2, crypt_enc: 0xaec6893394829768
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/mem')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-128.slice/user@128.service/memor')
+        ARG: (
+)
+        LOG_MESSAGE kernel_ts_time: 448391003255806, size: 96, syscall_num: 1, crypt_enc: 0x490eedff07f4499f
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/proc/meminfo')
+        ARG: (
+)
+        LOG_MESSAGE kernel_ts_time: 448391253542286, size: 60, syscall_num: 1, crypt_enc: 0x66d11617b20f0ca4
+        SYSCALL: (read)
+        PID : (730)
+        FD: (8)
+        
+
+LOG_MESSAGE kernel_ts_time: 448392003314609, size: 388, syscall_num: 3, crypt_enc: 0xbccda38d20a6ce76
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/mem')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-128.slice/user@128.service/memor')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/proc/meminfo')
+        ARG: (
+)
+        
+LOG_MESSAGE kernel_ts_time: 448392503314703, size: 60, syscall_num: 1, crypt_enc: 0xd2721df21ff36cbf
+        SYSCALL: (read)
+        PID : (730)
+        FD: (8)
+        
+LOG_MESSAGE kernel_ts_time: 448393003336650, size: 292, syscall_num: 2, crypt_enc: 0x66305b8bf69739e4
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/mem')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-128.slice/user@128.service/memor')
+        ARG: (
+)
+        LOG_MESSAGE kernel_ts_time: 448393253258366, size: 96, syscall_num: 1, crypt_enc: 0x9869cdd196af5f51
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/proc/meminfo')
+        ARG: (
+)
+        LOG_MESSAGE kernel_ts_time: 448393503393312, size: 60, syscall_num: 1, crypt_enc: 0x4d9f32666112e7d3
+        SYSCALL: (read)
+        PID : (730)
+        FD: (8)
+        
+
+LOG_MESSAGE kernel_ts_time: 448394253262887, size: 388, syscall_num: 3, crypt_enc: 0xf6cbf8c8d121c514
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/mem')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-128.slice/user@128.service/memor')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/proc/meminfo')
+        ARG: (
+)
+        LOG_MESSAGE kernel_ts_time: 448394503363277, size: 60, syscall_num: 1, crypt_enc: 0x8d340f370e8e3ddc
+        SYSCALL: (read)
+        PID : (730)
+        FD: (7)
+        
+
+LOG_MESSAGE kernel_ts_time: 448387987696927, size: 62, syscall_num: 1, crypt_enc: 0x338c2dd194928f4
+        SYSCALL: (write)
+        PID : (1040)
+        FD: (5)
+        LOG_MESSAGE kernel_ts_time: 448387987806767, size: 61, syscall_num: 1, crypt_enc: 0xe7ab3b0e3a2f7a47
+        SYSCALL: (read)
+        PID : (1041)
+        FD: (5)
+        LOG_MESSAGE kernel_ts_time: 448395253416351, size: 388, syscall_num: 3, crypt_enc: 0x485b637c4a557b27
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/proc/meminfo')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/mem')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-128.slice/user@128.service/memor')
+        ARG: (
+)
+        
+LOG_MESSAGE kernel_ts_time: 448395753226421, size: 60, syscall_num: 1, crypt_enc: 0xbbb68e82b1a26e8b
+        SYSCALL: (read)
+        PID : (730)
+        FD: (8)
+        
+
+LOG_MESSAGE kernel_ts_time: 448396503368845, size: 388, syscall_num: 3, crypt_enc: 0x7a7969db0b0c1da7
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/mem')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-128.slice/user@128.service/memor')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/proc/meminfo')
+        ARG: (
+)
+        LOG_MESSAGE kernel_ts_time: 448396753373909, size: 60, syscall_num: 1, crypt_enc: 0x2d84c74054fc167f
+        SYSCALL: (read)
+        PID : (730)
+        FD: (8)
+        
+LOG_MESSAGE kernel_ts_time: 448364065593071, size: 1506, syscall_num: 14, crypt_enc: 0x73c205abd678a735
+        SYSCALL: (sendto)
+                PID : (17680)
+                U_SOCKADDR: (0)
+                U_ADDRLEN: (0)
+                FD: (4)
+        SYSCALL: (dup2)
+                PID : (17680)
+                OFD: (3)
+        SYSCALL: (setgid)
+                PID : (17680)
+                RGID: (-1)
+                EGID: (0)
+                SGID: (-1)
+        SYSCALL: (openat)
+        PID : (17680)
+        PATH: (b'/proc/sys/kernel/ngroups_max')
+        ARG: (
+)
+        SYSCALL: (read)
+        PID : (17680)
+        FD: (3)
+        SYSCALL: (openat)
+        PID : (17680)
+        PATH: (b'/etc/group')
+        ARG: (
+)
+        SYSCALL: (setuid)
+                PID : (17680)
+                RUID: (-1)
+                EUID: (0)
+                SUID: (-1)
+        SYSCALL: (chdir)
+        PID : (17680)
+        PATH: (b'/root')
+        ARG: (
+)
+        SYSCALL: (execve)
+        PID : (17680)
+        PATH: (b'/bin/sh')
+        ARG: (
+/bin/sh
+-c
+[ -x /etc/init.d/anacron ] && i
+)
+        SYSCALL: (openat)
+        PID : (17680)
+        PATH: (b'/etc/ld.so.cache')
+        ARG: (
+)
+        SYSCALL: (mmap)
+                PID : (17680)
+                ADDR: (0)
+                FD: (3)
+                FLAG&PROT: (8589934596)
+        SYSCALL: (openat)
+        PID : (17680)
+        PATH: (b'/lib/x86_64-linux-gnu/libc.so.6')
+        ARG: (
+)
+        SYSCALL: (pread64)
+        PID : (17680)
+        FD: (3)
+        SYSCALL: (exit_group)
+                PID : (17680)
+                ERROR_CODE: (0)
+        LOG_MESSAGE kernel_ts_time: 0, size: 61, syscall_num: 1, crypt_enc: 0x5936202c86012d83
+        SYSCALL: (read)
+        PID : (4010)
+        FD: (0)
+        
+
+LOG_MESSAGE kernel_ts_time: 448397753408731, size: 448, syscall_num: 4, crypt_enc: 0xc688ddbac7d007a2
+        SYSCALL: (read)
+        PID : (730)
+        FD: (8)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/mem')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-128.slice/user@128.service/memor')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/proc/meminfo')
+        ARG: (
+)
+        
+
+
+
+LOG_MESSAGE kernel_ts_time: 448389010461550, size: 360, syscall_num: 4, crypt_enc: 0xf710faba875b9989
+        SYSCALL: (openat)
+        PID : (825)
+        PATH: (b'/proc/interrupts')
+        ARG: (
+)
+        SYSCALL: (read)
+        PID : (825)
+        FD: (6)
+        SYSCALL: (openat)
+        PID : (825)
+        PATH: (b'/proc/stat')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (825)
+        PATH: (b'/proc/irq/52/smp_affinity')
+        ARG: (
+)
+        LOG_MESSAGE kernel_ts_time: 448399003304147, size: 448, syscall_num: 4, crypt_enc: 0x814667585ec27d9d
+        SYSCALL: (read)
+        PID : (730)
+        FD: (8)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/mem')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-128.slice/user@128.service/memor')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/proc/meminfo')
+        ARG: (
+)
+        
+
+LOG_MESSAGE kernel_ts_time: 448397408164377, size: 123, syscall_num: 2, crypt_enc: 0x698845ae04347f21
+        SYSCALL: (read)
+        PID : (4009)
+        FD: (4)
+        SYSCALL: (write)
+        PID : (4009)
+        FD: (7)
+        LOG_MESSAGE kernel_ts_time: 448397408325499, size: 62, syscall_num: 1, crypt_enc: 0x86d836d619712b9b
+        SYSCALL: (write)
+        PID : (4010)
+        FD: (2)
+        LOG_MESSAGE kernel_ts_time: 0, size: 62, syscall_num: 1, crypt_enc: 0x837cc33d43147fec
+        SYSCALL: (read)
+        PID : (17682)
+        FD: (3)
+        
+LOG_MESSAGE kernel_ts_time: 448400003329280, size: 352, syscall_num: 3, crypt_enc: 0x5e0779d5f1b68eb9
+        SYSCALL: (read)
+        PID : (730)
+        FD: (8)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/mem')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-128.slice/user@128.service/memor')
+        ARG: (
+)
+        LOG_MESSAGE kernel_ts_time: 448400253361337, size: 96, syscall_num: 1, crypt_enc: 0x4129320d86420d5f
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/proc/meminfo')
+        ARG: (
+)
+        
+
+LOG_MESSAGE kernel_ts_time: 448401003331758, size: 60, syscall_num: 1, crypt_enc: 0x7e52e12a39bc101c
+        SYSCALL: (read)
+        PID : (730)
+        FD: (8)
+        LOG_MESSAGE kernel_ts_time: 448401253264874, size: 812, syscall_num: 8, crypt_enc: 0xf6c963847ca346c6
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/mem')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-128.slice/user@128.service/memor')
+        ARG: (
+)
+        SYSCALL: (socket)
+                PID : (730)
+                FAMILY: (1)
+                TYPE: (524290)
+                PROTOCOL: (0)
+        SYSCALL: (sendmsg)
+        PID : (730)
+        FD: (7)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/proc/meminfo')
+        ARG: (
+)
+        SYSCALL: (recvmsg)
+        PID : (1)
+        FD: (51)
+        SYSCALL: (openat)
+        PID : (1)
+        PATH: (b'/proc/730/cgroup')
+        ARG: (
+)
+        SYSCALL: (read)
+        PID : (1)
+        FD: (18)
+        
+LOG_MESSAGE kernel_ts_time: 448395487831266, size: 62, syscall_num: 1, crypt_enc: 0xc4c13f32cae4147b
+        SYSCALL: (write)
+        PID : (1040)
+        FD: (5)
+        LOG_MESSAGE kernel_ts_time: 448395487922379, size: 61, syscall_num: 1, crypt_enc: 0x1df0ce51c19a42e8
+        SYSCALL: (read)
+        PID : (1041)
+        FD: (5)
+        
+LOG_MESSAGE kernel_ts_time: 448402003374747, size: 60, syscall_num: 1, crypt_enc: 0x28077c19835e64a2
+        SYSCALL: (read)
+        PID : (730)
+        FD: (8)
+        LOG_MESSAGE kernel_ts_time: 448402253349267, size: 292, syscall_num: 2, crypt_enc: 0x97cd8cc72ee1bf4b
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/mem')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-128.slice/user@128.service/memor')
+        ARG: (
+)
+        LOG_MESSAGE kernel_ts_time: 448399902078803, size: 123, syscall_num: 2, crypt_enc: 0xf10079ed1e79b944
+        SYSCALL: (read)
+        PID : (4009)
+        FD: (4)
+        SYSCALL: (write)
+        PID : (4009)
+        FD: (7)
+        LOG_MESSAGE kernel_ts_time: 448399902304719, size: 356, syscall_num: 5, crypt_enc: 0xe82506a11b7f8ac6
+        SYSCALL: (read)
+        PID : (4010)
+        FD: (0)
+        SYSCALL: (write)
+        PID : (4010)
+        FD: (2)
+        SYSCALL: (pipe2)
+            PID : (4010)
+            FDS: (98719936658376)
+        SYSCALL: (clone)
+                PID : (4010)
+                FLAG: (18874385)
+        SYSCALL: (fcntl)
+        PID : (4010)
+        FD: (0)
+        LOG_MESSAGE kernel_ts_time: 448402503328610, size: 96, syscall_num: 1, crypt_enc: 0xb10da9d09d2ef125
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/proc/meminfo')
+        ARG: (
+)
+        
+LOG_MESSAGE kernel_ts_time: 448403003330253, size: 60, syscall_num: 1, crypt_enc: 0xce73f6ef62d5279f
+        SYSCALL: (read)
+        PID : (730)
+        FD: (7)
+        
+LOG_MESSAGE kernel_ts_time: 448403503314007, size: 388, syscall_num: 3, crypt_enc: 0x7b46339ac7762d24
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/mem')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-128.slice/user@128.service/memor')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/proc/meminfo')
+        ARG: (
+)
+        
+LOG_MESSAGE kernel_ts_time: 448404003315650, size: 60, syscall_num: 1, crypt_enc: 0xe0be5c147a899242
+        SYSCALL: (read)
+        PID : (730)
+        FD: (7)
+        
+
+LOG_MESSAGE kernel_ts_time: 448404753248853, size: 388, syscall_num: 3, crypt_enc: 0xda35b673f940858a
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/mem')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-128.slice/user@128.service/memor')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/proc/meminfo')
+        ARG: (
+)
+        
+LOG_MESSAGE kernel_ts_time: 448405253298059, size: 60, syscall_num: 1, crypt_enc: 0x58a50bc27b7a505
+        SYSCALL: (read)
+        PID : (730)
+        FD: (8)
+        
+LOG_MESSAGE kernel_ts_time: 448402527897965, size: 123, syscall_num: 2, crypt_enc: 0x56217be56e586de0
+        SYSCALL: (read)
+        PID : (4009)
+        FD: (4)
+        SYSCALL: (write)
+        PID : (4009)
+        FD: (7)
+        LOG_MESSAGE kernel_ts_time: 448402528114000, size: 123, syscall_num: 2, crypt_enc: 0xde90146c177bfc1d
+        SYSCALL: (read)
+        PID : (4010)
+        FD: (0)
+        SYSCALL: (write)
+        PID : (4010)
+        FD: (2)
+        LOG_MESSAGE kernel_ts_time: 448399903073339, size: 19550, syscall_num: 163, crypt_enc: 0x37a81bf9f8d2c816
+        SYSCALL: (execve)
+        PID : (17682)
+        PATH: (b'/usr/bin/python3')
+        ARG: (
+python3
+-c
+
+import os, pathlib
+pathlib.Pat
+)
+        SYSCALL: (openat)
+        PID : (17682)
+        PATH: (b'/etc/ld.so.cache')
+        ARG: (
+)
+        SYSCALL: (mmap)
+                PID : (17682)
+                ADDR: (0)
+                FD: (3)
+                FLAG&PROT: (8589934596)
+        SYSCALL: (openat)
+        PID : (17682)
+        PATH: (b'/lib/x86_64-linux-gnu/libm.so.6')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17682)
+        PATH: (b'/lib/x86_64-linux-gnu/libexpat.so.1')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17682)
+        PATH: (b'/lib/x86_64-linux-gnu/libz.so.1')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17682)
+        PATH: (b'/lib/x86_64-linux-gnu/libc.so.6')
+        ARG: (
+)
+        SYSCALL: (pread64)
+        PID : (17682)
+        FD: (3)
+        SYSCALL: (openat)
+        PID : (17682)
+        PATH: (b'')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17682)
+        PATH: (b'/usr/lib/x86_64-linux-gnu/gconv/gconv-modules.cache')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17682)
+        PATH: (b'/usr/bin/pyvenv.cfg')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17682)
+        PATH: (b'/usr/pyvenv.cfg')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17682)
+        PATH: (b'/usr/bin/pybuilddir.txt')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17682)
+        PATH: (b'/etc/localtime')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17682)
+        PATH: (b'/usr/lib/python3.10')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17682)
+        PATH: (b'/usr/lib/python3.10/encodings/__pycache__/__init__.cpython-310.')
+        ARG: (
+)
+        SYSCALL: (fcntl)
+        PID : (17682)
+        FD: (3)
+        SYSCALL: (openat)
+        PID : (17682)
+        PATH: (b'/usr/lib/python3.10/__pycache__/codecs.cpython-310.pyc')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17682)
+        PATH: (b'/usr/lib/python3.10/encodings')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17682)
+        PATH: (b'/usr/lib/python3.10/encodings/__pycache__/aliases.cpython-310.p')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17682)
+        PATH: (b'/usr/lib/python3.10/encodings/__pycache__/utf_8.cpython-310.pyc')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17682)
+        PATH: (b'/usr/lib/python3.10/__pycache__/io.cpython-310.pyc')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17682)
+        PATH: (b'/usr/lib/python3.10/__pycache__/abc.cpython-310.pyc')
+        ARG: (
+)
+        SYSCALL: (dup)
+            PID : (17682)
+            FDS: (0)
+        SYSCALL: (openat)
+        PID : (17682)
+        PATH: (b'/usr/lib/python3.10/__pycache__/site.cpython-310.pyc')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17682)
+        PATH: (b'/usr/lib/python3.10/__pycache__/os.cpython-310.pyc')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17682)
+        PATH: (b'/usr/lib/python3.10/__pycache__/stat.cpython-310.pyc')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17682)
+        PATH: (b'/usr/lib/python3.10/__pycache__/_collections_abc.cpython-310.py')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17682)
+        PATH: (b'/usr/lib/python3.10/__pycache__/posixpath.cpython-310.pyc')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17682)
+        PATH: (b'/usr/lib/python3.10/__pycache__/genericpath.cpython-310.pyc')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17682)
+        PATH: (b'/usr/lib/python3.10/__pycache__/_sitebuiltins.cpython-310.pyc')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17682)
+        PATH: (b'/home/nitro/.local/lib/python3.10/site-packages')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17682)
+        PATH: (b'/usr/local/lib/python3.10/dist-packages')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17682)
+        PATH: (b'/usr/lib/python3/dist-packages')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17682)
+        PATH: (b'/usr/lib/python3/dist-packages/easy-install.pth')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17682)
+        PATH: (b'/usr/lib/python3.10/__pycache__/sitecustomize.cpython-310.pyc')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17682)
+        PATH: (b'/usr/lib/python3.10/lib-dynload')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17682)
+        PATH: (b'/usr/lib/python3/dist-packages/__pycache__/apport_python_hook.c')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17682)
+        PATH: (b'/usr/lib/python3/dist-packages/bcc-0.36.1-py3.10.egg')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17682)
+        PATH: (b'/home/nitro/nitro_detector')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17682)
+        PATH: (b'/usr/lib/python3.10/__pycache__/pathlib.cpython-310.pyc')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17682)
+        PATH: (b'/usr/lib/python3.10/__pycache__/fnmatch.cpython-310.pyc')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17682)
+        PATH: (b'/usr/lib/python3.10/__pycache__/re.cpython-310.pyc')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17682)
+        PATH: (b'/usr/lib/python3.10/__pycache__/enum.cpython-310.pyc')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17682)
+        PATH: (b'/usr/lib/python3.10/__pycache__/types.cpython-310.pyc')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17682)
+        PATH: (b'/usr/lib/python3.10/__pycache__/sre_compile.cpython-310.pyc')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17682)
+        PATH: (b'/usr/lib/python3.10/__pycache__/sre_parse.cpython-310.pyc')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17682)
+        PATH: (b'/usr/lib/python3.10/__pycache__/sre_constants.cpython-310.pyc')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17682)
+        PATH: (b'/usr/lib/python3.10/__pycache__/functools.cpython-310.pyc')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17682)
+        PATH: (b'/usr/lib/python3.10/collections/__pycache__/__init__.cpython-31')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17682)
+        PATH: (b'/usr/lib/python3.10/__pycache__/keyword.cpython-310.pyc')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17682)
+        PATH: (b'/usr/lib/python3.10/__pycache__/operator.cpython-310.pyc')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17682)
+        PATH: (b'/usr/lib/python3.10/__pycache__/reprlib.cpython-310.pyc')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17682)
+        PATH: (b'/usr/lib/python3.10/__pycache__/copyreg.cpython-310.pyc')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17682)
+        PATH: (b'/usr/lib/python3.10/__pycache__/ntpath.cpython-310.pyc')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17682)
+        PATH: (b'/usr/lib/python3.10/__pycache__/warnings.cpython-310.pyc')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17682)
+        PATH: (b'/usr/lib/python3.10/urllib/__pycache__/__init__.cpython-310.pyc')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17682)
+        PATH: (b'/usr/lib/python3.10/urllib')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17682)
+        PATH: (b'/usr/lib/python3.10/urllib/__pycache__/parse.cpython-310.pyc')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17682)
+        PATH: (b'/usr/lib/python3.10/__pycache__/ipaddress.cpython-310.pyc')
+        ARG: (
+)
+        SYSCALL: (mkdir)
+        PID : (17682)
+        PATH: (b'/home/nitro/attack_test')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17682)
+        PATH: (b'/home/nitro/attack_test/file_0')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17682)
+        PATH: (b'/home/nitro/attack_test/file_1')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17682)
+        PATH: (b'/home/nitro/attack_test/file_2')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17682)
+        PATH: (b'/home/nitro/attack_test/file_3')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17682)
+        PATH: (b'/home/nitro/attack_test/file_4')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17682)
+        PATH: (b'/home/nitro/attack_test/file_5')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17682)
+        PATH: (b'/home/nitro/attack_test/file_6')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17682)
+        PATH: (b'/home/nitro/attack_test/file_7')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17682)
+        PATH: (b'/home/nitro/attack_test/file_8')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17682)
+        PATH: (b'/home/nitro/attack_test/file_9')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17682)
+        PATH: (b'/home/nitro/attack_test/file_10')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17682)
+        PATH: (b'/home/nitro/attack_test/file_11')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17682)
+        PATH: (b'/home/nitro/attack_test/file_12')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17682)
+        PATH: (b'/home/nitro/attack_test/file_13')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17682)
+        PATH: (b'/home/nitro/attack_test/file_14')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17682)
+        PATH: (b'/home/nitro/attack_test/file_15')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17682)
+        PATH: (b'/home/nitro/attack_test/file_16')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17682)
+        PATH: (b'/home/nitro/attack_test/file_17')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17682)
+        PATH: (b'/home/nitro/attack_test/file_18')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17682)
+        PATH: (b'/home/nitro/attack_test/file_19')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17682)
+        PATH: (b'/home/nitro/attack_test/file_20')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17682)
+        PATH: (b'/home/nitro/attack_test/file_21')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17682)
+        PATH: (b'/home/nitro/attack_test/file_22')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17682)
+        PATH: (b'/home/nitro/attack_test/file_23')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17682)
+        PATH: (b'/home/nitro/attack_test/file_24')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17682)
+        PATH: (b'/home/nitro/attack_test/file_25')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17682)
+        PATH: (b'/home/nitro/attack_test/file_26')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17682)
+        PATH: (b'/home/nitro/attack_test/file_27')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17682)
+        PATH: (b'/home/nitro/attack_test/file_28')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17682)
+        PATH: (b'/home/nitro/attack_test/file_29')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17682)
+        PATH: (b'/home/nitro/attack_test/file_30')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17682)
+        PATH: (b'/home/nitro/attack_test/file_31')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17682)
+        PATH: (b'/home/nitro/attack_test/file_32')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17682)
+        PATH: (b'/home/nitro/attack_test/file_33')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17682)
+        PATH: (b'/home/nitro/attack_test/file_34')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17682)
+        PATH: (b'/home/nitro/attack_test/file_35')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17682)
+        PATH: (b'/home/nitro/attack_test/file_36')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17682)
+        PATH: (b'/home/nitro/attack_test/file_37')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17682)
+        PATH: (b'/home/nitro/attack_test/file_38')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17682)
+        PATH: (b'/home/nitro/attack_test/file_39')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17682)
+        PATH: (b'/home/nitro/attack_test/file_40')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17682)
+        PATH: (b'/home/nitro/attack_test/file_41')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17682)
+        PATH: (b'/home/nitro/attack_test/file_42')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17682)
+        PATH: (b'/home/nitro/attack_test/file_43')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17682)
+        PATH: (b'/home/nitro/attack_test/file_44')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17682)
+        PATH: (b'/home/nitro/attack_test/file_45')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17682)
+        PATH: (b'/home/nitro/attack_test/file_46')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17682)
+        PATH: (b'/home/nitro/attack_test/file_47')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17682)
+        PATH: (b'/home/nitro/attack_test/file_48')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17682)
+        PATH: (b'/home/nitro/attack_test/file_49')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17682)
+        PATH: (b'/home/nitro/attack_test/file_0')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17682)
+        PATH: (b'/home/nitro/attack_test/file_1')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17682)
+        PATH: (b'/home/nitro/attack_test/file_2')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17682)
+        PATH: (b'/home/nitro/attack_test/file_3')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17682)
+        PATH: (b'/home/nitro/attack_test/file_4')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17682)
+        PATH: (b'/home/nitro/attack_test/file_5')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17682)
+        PATH: (b'/home/nitro/attack_test/file_6')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17682)
+        PATH: (b'/home/nitro/attack_test/file_7')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17682)
+        PATH: (b'/home/nitro/attack_test/file_8')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17682)
+        PATH: (b'/home/nitro/attack_test/file_9')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17682)
+        PATH: (b'/home/nitro/attack_test/file_10')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17682)
+        PATH: (b'/home/nitro/attack_test/file_11')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17682)
+        PATH: (b'/home/nitro/attack_test/file_12')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17682)
+        PATH: (b'/home/nitro/attack_test/file_13')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17682)
+        PATH: (b'/home/nitro/attack_test/file_14')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17682)
+        PATH: (b'/home/nitro/attack_test/file_15')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17682)
+        PATH: (b'/home/nitro/attack_test/file_16')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17682)
+        PATH: (b'/home/nitro/attack_test/file_17')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17682)
+        PATH: (b'/home/nitro/attack_test/file_18')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17682)
+        PATH: (b'/home/nitro/attack_test/file_19')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17682)
+        PATH: (b'/home/nitro/attack_test/file_20')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17682)
+        PATH: (b'/home/nitro/attack_test/file_21')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17682)
+        PATH: (b'/home/nitro/attack_test/file_22')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17682)
+        PATH: (b'/home/nitro/attack_test/file_23')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17682)
+        PATH: (b'/home/nitro/attack_test/file_24')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17682)
+        PATH: (b'/home/nitro/attack_test/file_25')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17682)
+        PATH: (b'/home/nitro/attack_test/file_26')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17682)
+        PATH: (b'/home/nitro/attack_test/file_27')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17682)
+        PATH: (b'/home/nitro/attack_test/file_28')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17682)
+        PATH: (b'/home/nitro/attack_test/file_29')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17682)
+        PATH: (b'/home/nitro/attack_test/file_30')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17682)
+        PATH: (b'/home/nitro/attack_test/file_31')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17682)
+        PATH: (b'/home/nitro/attack_test/file_32')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17682)
+        PATH: (b'/home/nitro/attack_test/file_33')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17682)
+        PATH: (b'/home/nitro/attack_test/file_34')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17682)
+        PATH: (b'/home/nitro/attack_test/file_35')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17682)
+        PATH: (b'/home/nitro/attack_test/file_36')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17682)
+        PATH: (b'/home/nitro/attack_test/file_37')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17682)
+        PATH: (b'/home/nitro/attack_test/file_38')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17682)
+        PATH: (b'/home/nitro/attack_test/file_39')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17682)
+        PATH: (b'/home/nitro/attack_test/file_40')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17682)
+        PATH: (b'/home/nitro/attack_test/file_41')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17682)
+        PATH: (b'/home/nitro/attack_test/file_42')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17682)
+        PATH: (b'/home/nitro/attack_test/file_43')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17682)
+        PATH: (b'/home/nitro/attack_test/file_44')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17682)
+        PATH: (b'/home/nitro/attack_test/file_45')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17682)
+        PATH: (b'/home/nitro/attack_test/file_46')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17682)
+        PATH: (b'/home/nitro/attack_test/file_47')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17682)
+        PATH: (b'/home/nitro/attack_test/file_48')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17682)
+        PATH: (b'/home/nitro/attack_test/file_49')
+        ARG: (
+)
+        SYSCALL: (write)
+        PID : (17682)
+        FD: (1)
+        SYSCALL: (exit_group)
+                PID : (17682)
+                ERROR_CODE: (0)
+        
+LOG_MESSAGE kernel_ts_time: 448406003258175, size: 388, syscall_num: 3, crypt_enc: 0x4a66bab6514e4329
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/mem')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-128.slice/user@128.service/memor')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/proc/meminfo')
+        ARG: (
+)
+        LOG_MESSAGE kernel_ts_time: 448406253346736, size: 60, syscall_num: 1, crypt_enc: 0x351555992f81ccb4
+        SYSCALL: (read)
+        PID : (730)
+        FD: (8)
+        LOG_MESSAGE kernel_ts_time: 448405803700987, size: 123, syscall_num: 2, crypt_enc: 0x6ee5ab9abf5ce3cf
+        SYSCALL: (read)
+        PID : (4009)
+        FD: (4)
+        SYSCALL: (write)
+        PID : (4009)
+        FD: (7)
+        LOG_MESSAGE kernel_ts_time: 448405803908309, size: 356, syscall_num: 5, crypt_enc: 0x2e22f957d15c67f4
+        SYSCALL: (read)
+        PID : (4010)
+        FD: (0)
+        SYSCALL: (write)
+        PID : (4010)
+        FD: (2)
+        SYSCALL: (pipe2)
+            PID : (4010)
+            FDS: (98719936658376)
+        SYSCALL: (clone)
+                PID : (4010)
+                FLAG: (18874385)
+        SYSCALL: (fcntl)
+        PID : (4010)
+        FD: (0)
+        
+
+
+
+
+LOG_MESSAGE kernel_ts_time: 448405804279084, size: 19612, syscall_num: 164, crypt_enc: 0xd4d4d4af12908c1a
+        SYSCALL: (read)
+        PID : (17683)
+        FD: (3)
+        SYSCALL: (execve)
+        PID : (17683)
+        PATH: (b'/usr/bin/python3')
+        ARG: (
+python3
+-c
+
+import os, pathlib
+pathlib.Pat
+)
+        SYSCALL: (openat)
+        PID : (17683)
+        PATH: (b'/etc/ld.so.cache')
+        ARG: (
+)
+        SYSCALL: (mmap)
+                PID : (17683)
+                ADDR: (0)
+                FD: (3)
+                FLAG&PROT: (8589934596)
+        SYSCALL: (openat)
+        PID : (17683)
+        PATH: (b'/lib/x86_64-linux-gnu/libm.so.6')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17683)
+        PATH: (b'/lib/x86_64-linux-gnu/libexpat.so.1')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17683)
+        PATH: (b'/lib/x86_64-linux-gnu/libz.so.1')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17683)
+        PATH: (b'/lib/x86_64-linux-gnu/libc.so.6')
+        ARG: (
+)
+        SYSCALL: (pread64)
+        PID : (17683)
+        FD: (3)
+        SYSCALL: (openat)
+        PID : (17683)
+        PATH: (b'')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17683)
+        PATH: (b'/usr/lib/x86_64-linux-gnu/gconv/gconv-modules.cache')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17683)
+        PATH: (b'/usr/bin/pyvenv.cfg')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17683)
+        PATH: (b'/usr/pyvenv.cfg')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17683)
+        PATH: (b'/usr/bin/pybuilddir.txt')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17683)
+        PATH: (b'/etc/localtime')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17683)
+        PATH: (b'/usr/lib/python3.10')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17683)
+        PATH: (b'/usr/lib/python3.10/encodings/__pycache__/__init__.cpython-310.')
+        ARG: (
+)
+        SYSCALL: (fcntl)
+        PID : (17683)
+        FD: (3)
+        SYSCALL: (openat)
+        PID : (17683)
+        PATH: (b'/usr/lib/python3.10/__pycache__/codecs.cpython-310.pyc')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17683)
+        PATH: (b'/usr/lib/python3.10/encodings')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17683)
+        PATH: (b'/usr/lib/python3.10/encodings/__pycache__/aliases.cpython-310.p')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17683)
+        PATH: (b'/usr/lib/python3.10/encodings/__pycache__/utf_8.cpython-310.pyc')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17683)
+        PATH: (b'/usr/lib/python3.10/__pycache__/io.cpython-310.pyc')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17683)
+        PATH: (b'/usr/lib/python3.10/__pycache__/abc.cpython-310.pyc')
+        ARG: (
+)
+        SYSCALL: (dup)
+            PID : (17683)
+            FDS: (0)
+        SYSCALL: (openat)
+        PID : (17683)
+        PATH: (b'/usr/lib/python3.10/__pycache__/site.cpython-310.pyc')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17683)
+        PATH: (b'/usr/lib/python3.10/__pycache__/os.cpython-310.pyc')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17683)
+        PATH: (b'/usr/lib/python3.10/__pycache__/stat.cpython-310.pyc')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17683)
+        PATH: (b'/usr/lib/python3.10/__pycache__/_collections_abc.cpython-310.py')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17683)
+        PATH: (b'/usr/lib/python3.10/__pycache__/posixpath.cpython-310.pyc')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17683)
+        PATH: (b'/usr/lib/python3.10/__pycache__/genericpath.cpython-310.pyc')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17683)
+        PATH: (b'/usr/lib/python3.10/__pycache__/_sitebuiltins.cpython-310.pyc')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17683)
+        PATH: (b'/home/nitro/.local/lib/python3.10/site-packages')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17683)
+        PATH: (b'/usr/local/lib/python3.10/dist-packages')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17683)
+        PATH: (b'/usr/lib/python3/dist-packages')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17683)
+        PATH: (b'/usr/lib/python3/dist-packages/easy-install.pth')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17683)
+        PATH: (b'/usr/lib/python3.10/__pycache__/sitecustomize.cpython-310.pyc')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17683)
+        PATH: (b'/usr/lib/python3.10/lib-dynload')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17683)
+        PATH: (b'/usr/lib/python3/dist-packages/__pycache__/apport_python_hook.c')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17683)
+        PATH: (b'/usr/lib/python3/dist-packages/bcc-0.36.1-py3.10.egg')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17683)
+        PATH: (b'/home/nitro/nitro_detector')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17683)
+        PATH: (b'/usr/lib/python3.10/__pycache__/pathlib.cpython-310.pyc')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17683)
+        PATH: (b'/usr/lib/python3.10/__pycache__/fnmatch.cpython-310.pyc')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17683)
+        PATH: (b'/usr/lib/python3.10/__pycache__/re.cpython-310.pyc')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17683)
+        PATH: (b'/usr/lib/python3.10/__pycache__/enum.cpython-310.pyc')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17683)
+        PATH: (b'/usr/lib/python3.10/__pycache__/types.cpython-310.pyc')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17683)
+        PATH: (b'/usr/lib/python3.10/__pycache__/sre_compile.cpython-310.pyc')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17683)
+        PATH: (b'/usr/lib/python3.10/__pycache__/sre_parse.cpython-310.pyc')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17683)
+        PATH: (b'/usr/lib/python3.10/__pycache__/sre_constants.cpython-310.pyc')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17683)
+        PATH: (b'/usr/lib/python3.10/__pycache__/functools.cpython-310.pyc')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17683)
+        PATH: (b'/usr/lib/python3.10/collections/__pycache__/__init__.cpython-31')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17683)
+        PATH: (b'/usr/lib/python3.10/__pycache__/keyword.cpython-310.pyc')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17683)
+        PATH: (b'/usr/lib/python3.10/__pycache__/operator.cpython-310.pyc')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17683)
+        PATH: (b'/usr/lib/python3.10/__pycache__/reprlib.cpython-310.pyc')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17683)
+        PATH: (b'/usr/lib/python3.10/__pycache__/copyreg.cpython-310.pyc')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17683)
+        PATH: (b'/usr/lib/python3.10/__pycache__/ntpath.cpython-310.pyc')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17683)
+        PATH: (b'/usr/lib/python3.10/__pycache__/warnings.cpython-310.pyc')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17683)
+        PATH: (b'/usr/lib/python3.10/urllib/__pycache__/__init__.cpython-310.pyc')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17683)
+        PATH: (b'/usr/lib/python3.10/urllib')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17683)
+        PATH: (b'/usr/lib/python3.10/urllib/__pycache__/parse.cpython-310.pyc')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17683)
+        PATH: (b'/usr/lib/python3.10/__pycache__/ipaddress.cpython-310.pyc')
+        ARG: (
+)
+        SYSCALL: (mkdir)
+        PID : (17683)
+        PATH: (b'/home/nitro/attack_test')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17683)
+        PATH: (b'/home/nitro/attack_test/file_0')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17683)
+        PATH: (b'/home/nitro/attack_test/file_1')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17683)
+        PATH: (b'/home/nitro/attack_test/file_2')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17683)
+        PATH: (b'/home/nitro/attack_test/file_3')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17683)
+        PATH: (b'/home/nitro/attack_test/file_4')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17683)
+        PATH: (b'/home/nitro/attack_test/file_5')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17683)
+        PATH: (b'/home/nitro/attack_test/file_6')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17683)
+        PATH: (b'/home/nitro/attack_test/file_7')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17683)
+        PATH: (b'/home/nitro/attack_test/file_8')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17683)
+        PATH: (b'/home/nitro/attack_test/file_9')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17683)
+        PATH: (b'/home/nitro/attack_test/file_10')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17683)
+        PATH: (b'/home/nitro/attack_test/file_11')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17683)
+        PATH: (b'/home/nitro/attack_test/file_12')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17683)
+        PATH: (b'/home/nitro/attack_test/file_13')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17683)
+        PATH: (b'/home/nitro/attack_test/file_14')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17683)
+        PATH: (b'/home/nitro/attack_test/file_15')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17683)
+        PATH: (b'/home/nitro/attack_test/file_16')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17683)
+        PATH: (b'/home/nitro/attack_test/file_17')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17683)
+        PATH: (b'/home/nitro/attack_test/file_18')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17683)
+        PATH: (b'/home/nitro/attack_test/file_19')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17683)
+        PATH: (b'/home/nitro/attack_test/file_20')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17683)
+        PATH: (b'/home/nitro/attack_test/file_21')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17683)
+        PATH: (b'/home/nitro/attack_test/file_22')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17683)
+        PATH: (b'/home/nitro/attack_test/file_23')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17683)
+        PATH: (b'/home/nitro/attack_test/file_24')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17683)
+        PATH: (b'/home/nitro/attack_test/file_25')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17683)
+        PATH: (b'/home/nitro/attack_test/file_26')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17683)
+        PATH: (b'/home/nitro/attack_test/file_27')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17683)
+        PATH: (b'/home/nitro/attack_test/file_28')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17683)
+        PATH: (b'/home/nitro/attack_test/file_29')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17683)
+        PATH: (b'/home/nitro/attack_test/file_30')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17683)
+        PATH: (b'/home/nitro/attack_test/file_31')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17683)
+        PATH: (b'/home/nitro/attack_test/file_32')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17683)
+        PATH: (b'/home/nitro/attack_test/file_33')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17683)
+        PATH: (b'/home/nitro/attack_test/file_34')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17683)
+        PATH: (b'/home/nitro/attack_test/file_35')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17683)
+        PATH: (b'/home/nitro/attack_test/file_36')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17683)
+        PATH: (b'/home/nitro/attack_test/file_37')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17683)
+        PATH: (b'/home/nitro/attack_test/file_38')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17683)
+        PATH: (b'/home/nitro/attack_test/file_39')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17683)
+        PATH: (b'/home/nitro/attack_test/file_40')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17683)
+        PATH: (b'/home/nitro/attack_test/file_41')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17683)
+        PATH: (b'/home/nitro/attack_test/file_42')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17683)
+        PATH: (b'/home/nitro/attack_test/file_43')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17683)
+        PATH: (b'/home/nitro/attack_test/file_44')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17683)
+        PATH: (b'/home/nitro/attack_test/file_45')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17683)
+        PATH: (b'/home/nitro/attack_test/file_46')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17683)
+        PATH: (b'/home/nitro/attack_test/file_47')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17683)
+        PATH: (b'/home/nitro/attack_test/file_48')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17683)
+        PATH: (b'/home/nitro/attack_test/file_49')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17683)
+        PATH: (b'/home/nitro/attack_test/file_0')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17683)
+        PATH: (b'/home/nitro/attack_test/file_1')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17683)
+        PATH: (b'/home/nitro/attack_test/file_2')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17683)
+        PATH: (b'/home/nitro/attack_test/file_3')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17683)
+        PATH: (b'/home/nitro/attack_test/file_4')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17683)
+        PATH: (b'/home/nitro/attack_test/file_5')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17683)
+        PATH: (b'/home/nitro/attack_test/file_6')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17683)
+        PATH: (b'/home/nitro/attack_test/file_7')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17683)
+        PATH: (b'/home/nitro/attack_test/file_8')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17683)
+        PATH: (b'/home/nitro/attack_test/file_9')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17683)
+        PATH: (b'/home/nitro/attack_test/file_10')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17683)
+        PATH: (b'/home/nitro/attack_test/file_11')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17683)
+        PATH: (b'/home/nitro/attack_test/file_12')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17683)
+        PATH: (b'/home/nitro/attack_test/file_13')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17683)
+        PATH: (b'/home/nitro/attack_test/file_14')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17683)
+        PATH: (b'/home/nitro/attack_test/file_15')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17683)
+        PATH: (b'/home/nitro/attack_test/file_16')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17683)
+        PATH: (b'/home/nitro/attack_test/file_17')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17683)
+        PATH: (b'/home/nitro/attack_test/file_18')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17683)
+        PATH: (b'/home/nitro/attack_test/file_19')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17683)
+        PATH: (b'/home/nitro/attack_test/file_20')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17683)
+        PATH: (b'/home/nitro/attack_test/file_21')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17683)
+        PATH: (b'/home/nitro/attack_test/file_22')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17683)
+        PATH: (b'/home/nitro/attack_test/file_23')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17683)
+        PATH: (b'/home/nitro/attack_test/file_24')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17683)
+        PATH: (b'/home/nitro/attack_test/file_25')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17683)
+        PATH: (b'/home/nitro/attack_test/file_26')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17683)
+        PATH: (b'/home/nitro/attack_test/file_27')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17683)
+        PATH: (b'/home/nitro/attack_test/file_28')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17683)
+        PATH: (b'/home/nitro/attack_test/file_29')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17683)
+        PATH: (b'/home/nitro/attack_test/file_30')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17683)
+        PATH: (b'/home/nitro/attack_test/file_31')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17683)
+        PATH: (b'/home/nitro/attack_test/file_32')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17683)
+        PATH: (b'/home/nitro/attack_test/file_33')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17683)
+        PATH: (b'/home/nitro/attack_test/file_34')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17683)
+        PATH: (b'/home/nitro/attack_test/file_35')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17683)
+        PATH: (b'/home/nitro/attack_test/file_36')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17683)
+        PATH: (b'/home/nitro/attack_test/file_37')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17683)
+        PATH: (b'/home/nitro/attack_test/file_38')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17683)
+        PATH: (b'/home/nitro/attack_test/file_39')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17683)
+        PATH: (b'/home/nitro/attack_test/file_40')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17683)
+        PATH: (b'/home/nitro/attack_test/file_41')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17683)
+        PATH: (b'/home/nitro/attack_test/file_42')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17683)
+        PATH: (b'/home/nitro/attack_test/file_43')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17683)
+        PATH: (b'/home/nitro/attack_test/file_44')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17683)
+        PATH: (b'/home/nitro/attack_test/file_45')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17683)
+        PATH: (b'/home/nitro/attack_test/file_46')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17683)
+        PATH: (b'/home/nitro/attack_test/file_47')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17683)
+        PATH: (b'/home/nitro/attack_test/file_48')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17683)
+        PATH: (b'/home/nitro/attack_test/file_49')
+        ARG: (
+)
+        SYSCALL: (write)
+        PID : (17683)
+        FD: (1)
+        SYSCALL: (exit_group)
+                PID : (17683)
+                ERROR_CODE: (0)
+        LOG_MESSAGE kernel_ts_time: 448407253251550, size: 448, syscall_num: 4, crypt_enc: 0xf1ea0a050e4f3eb3
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/mem')
+        ARG: (
+)
+        SYSCALL: (read)
+        PID : (730)
+        FD: (7)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-128.slice/user@128.service/memor')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/proc/meminfo')
+        ARG: (
+)
+        
+LOG_MESSAGE kernel_ts_time: 448407424559685, size: 123, syscall_num: 2, crypt_enc: 0x6c14b145b1713747
+        SYSCALL: (read)
+        PID : (4009)
+        FD: (4)
+        SYSCALL: (write)
+        PID : (4009)
+        FD: (7)
+        LOG_MESSAGE kernel_ts_time: 448407424813601, size: 356, syscall_num: 5, crypt_enc: 0x7bbb3fe97404697b
+        SYSCALL: (read)
+        PID : (4010)
+        FD: (0)
+        SYSCALL: (write)
+        PID : (4010)
+        FD: (2)
+        SYSCALL: (pipe2)
+            PID : (4010)
+            FDS: (98719936658376)
+        SYSCALL: (clone)
+                PID : (4010)
+                FLAG: (18874385)
+        SYSCALL: (fcntl)
+        PID : (4010)
+        FD: (0)
+        
+
+
+
+LOG_MESSAGE kernel_ts_time: 448407425467096, size: 19612, syscall_num: 164, crypt_enc: 0xb7b5be17f148d0f8
+        SYSCALL: (read)
+        PID : (17684)
+        FD: (3)
+        SYSCALL: (execve)
+        PID : (17684)
+        PATH: (b'/usr/bin/python3')
+        ARG: (
+python3
+-c
+
+import os, pathlib
+pathlib.Pat
+)
+        SYSCALL: (openat)
+        PID : (17684)
+        PATH: (b'/etc/ld.so.cache')
+        ARG: (
+)
+        SYSCALL: (mmap)
+                PID : (17684)
+                ADDR: (0)
+                FD: (3)
+                FLAG&PROT: (8589934596)
+        SYSCALL: (openat)
+        PID : (17684)
+        PATH: (b'/lib/x86_64-linux-gnu/libm.so.6')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17684)
+        PATH: (b'/lib/x86_64-linux-gnu/libexpat.so.1')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17684)
+        PATH: (b'/lib/x86_64-linux-gnu/libz.so.1')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17684)
+        PATH: (b'/lib/x86_64-linux-gnu/libc.so.6')
+        ARG: (
+)
+        SYSCALL: (pread64)
+        PID : (17684)
+        FD: (3)
+        SYSCALL: (openat)
+        PID : (17684)
+        PATH: (b'')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17684)
+        PATH: (b'/usr/lib/x86_64-linux-gnu/gconv/gconv-modules.cache')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17684)
+        PATH: (b'/usr/bin/pyvenv.cfg')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17684)
+        PATH: (b'/usr/pyvenv.cfg')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17684)
+        PATH: (b'/usr/bin/pybuilddir.txt')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17684)
+        PATH: (b'/etc/localtime')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17684)
+        PATH: (b'/usr/lib/python3.10')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17684)
+        PATH: (b'/usr/lib/python3.10/encodings/__pycache__/__init__.cpython-310.')
+        ARG: (
+)
+        SYSCALL: (fcntl)
+        PID : (17684)
+        FD: (3)
+        SYSCALL: (openat)
+        PID : (17684)
+        PATH: (b'/usr/lib/python3.10/__pycache__/codecs.cpython-310.pyc')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17684)
+        PATH: (b'/usr/lib/python3.10/encodings')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17684)
+        PATH: (b'/usr/lib/python3.10/encodings/__pycache__/aliases.cpython-310.p')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17684)
+        PATH: (b'/usr/lib/python3.10/encodings/__pycache__/utf_8.cpython-310.pyc')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17684)
+        PATH: (b'/usr/lib/python3.10/__pycache__/io.cpython-310.pyc')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17684)
+        PATH: (b'/usr/lib/python3.10/__pycache__/abc.cpython-310.pyc')
+        ARG: (
+)
+        SYSCALL: (dup)
+            PID : (17684)
+            FDS: (0)
+        SYSCALL: (openat)
+        PID : (17684)
+        PATH: (b'/usr/lib/python3.10/__pycache__/site.cpython-310.pyc')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17684)
+        PATH: (b'/usr/lib/python3.10/__pycache__/os.cpython-310.pyc')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17684)
+        PATH: (b'/usr/lib/python3.10/__pycache__/stat.cpython-310.pyc')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17684)
+        PATH: (b'/usr/lib/python3.10/__pycache__/_collections_abc.cpython-310.py')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17684)
+        PATH: (b'/usr/lib/python3.10/__pycache__/posixpath.cpython-310.pyc')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17684)
+        PATH: (b'/usr/lib/python3.10/__pycache__/genericpath.cpython-310.pyc')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17684)
+        PATH: (b'/usr/lib/python3.10/__pycache__/_sitebuiltins.cpython-310.pyc')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17684)
+        PATH: (b'/home/nitro/.local/lib/python3.10/site-packages')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17684)
+        PATH: (b'/usr/local/lib/python3.10/dist-packages')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17684)
+        PATH: (b'/usr/lib/python3/dist-packages')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17684)
+        PATH: (b'/usr/lib/python3/dist-packages/easy-install.pth')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17684)
+        PATH: (b'/usr/lib/python3.10/__pycache__/sitecustomize.cpython-310.pyc')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17684)
+        PATH: (b'/usr/lib/python3.10/lib-dynload')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17684)
+        PATH: (b'/usr/lib/python3/dist-packages/__pycache__/apport_python_hook.c')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17684)
+        PATH: (b'/usr/lib/python3/dist-packages/bcc-0.36.1-py3.10.egg')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17684)
+        PATH: (b'/home/nitro/nitro_detector')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17684)
+        PATH: (b'/usr/lib/python3.10/__pycache__/pathlib.cpython-310.pyc')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17684)
+        PATH: (b'/usr/lib/python3.10/__pycache__/fnmatch.cpython-310.pyc')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17684)
+        PATH: (b'/usr/lib/python3.10/__pycache__/re.cpython-310.pyc')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17684)
+        PATH: (b'/usr/lib/python3.10/__pycache__/enum.cpython-310.pyc')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17684)
+        PATH: (b'/usr/lib/python3.10/__pycache__/types.cpython-310.pyc')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17684)
+        PATH: (b'/usr/lib/python3.10/__pycache__/sre_compile.cpython-310.pyc')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17684)
+        PATH: (b'/usr/lib/python3.10/__pycache__/sre_parse.cpython-310.pyc')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17684)
+        PATH: (b'/usr/lib/python3.10/__pycache__/sre_constants.cpython-310.pyc')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17684)
+        PATH: (b'/usr/lib/python3.10/__pycache__/functools.cpython-310.pyc')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17684)
+        PATH: (b'/usr/lib/python3.10/collections/__pycache__/__init__.cpython-31')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17684)
+        PATH: (b'/usr/lib/python3.10/__pycache__/keyword.cpython-310.pyc')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17684)
+        PATH: (b'/usr/lib/python3.10/__pycache__/operator.cpython-310.pyc')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17684)
+        PATH: (b'/usr/lib/python3.10/__pycache__/reprlib.cpython-310.pyc')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17684)
+        PATH: (b'/usr/lib/python3.10/__pycache__/copyreg.cpython-310.pyc')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17684)
+        PATH: (b'/usr/lib/python3.10/__pycache__/ntpath.cpython-310.pyc')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17684)
+        PATH: (b'/usr/lib/python3.10/__pycache__/warnings.cpython-310.pyc')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17684)
+        PATH: (b'/usr/lib/python3.10/urllib/__pycache__/__init__.cpython-310.pyc')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17684)
+        PATH: (b'/usr/lib/python3.10/urllib')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17684)
+        PATH: (b'/usr/lib/python3.10/urllib/__pycache__/parse.cpython-310.pyc')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17684)
+        PATH: (b'/usr/lib/python3.10/__pycache__/ipaddress.cpython-310.pyc')
+        ARG: (
+)
+        SYSCALL: (mkdir)
+        PID : (17684)
+        PATH: (b'/home/nitro/attack_test')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17684)
+        PATH: (b'/home/nitro/attack_test/file_0')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17684)
+        PATH: (b'/home/nitro/attack_test/file_1')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17684)
+        PATH: (b'/home/nitro/attack_test/file_2')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17684)
+        PATH: (b'/home/nitro/attack_test/file_3')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17684)
+        PATH: (b'/home/nitro/attack_test/file_4')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17684)
+        PATH: (b'/home/nitro/attack_test/file_5')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17684)
+        PATH: (b'/home/nitro/attack_test/file_6')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17684)
+        PATH: (b'/home/nitro/attack_test/file_7')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17684)
+        PATH: (b'/home/nitro/attack_test/file_8')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17684)
+        PATH: (b'/home/nitro/attack_test/file_9')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17684)
+        PATH: (b'/home/nitro/attack_test/file_10')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17684)
+        PATH: (b'/home/nitro/attack_test/file_11')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17684)
+        PATH: (b'/home/nitro/attack_test/file_12')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17684)
+        PATH: (b'/home/nitro/attack_test/file_13')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17684)
+        PATH: (b'/home/nitro/attack_test/file_14')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17684)
+        PATH: (b'/home/nitro/attack_test/file_15')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17684)
+        PATH: (b'/home/nitro/attack_test/file_16')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17684)
+        PATH: (b'/home/nitro/attack_test/file_17')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17684)
+        PATH: (b'/home/nitro/attack_test/file_18')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17684)
+        PATH: (b'/home/nitro/attack_test/file_19')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17684)
+        PATH: (b'/home/nitro/attack_test/file_20')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17684)
+        PATH: (b'/home/nitro/attack_test/file_21')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17684)
+        PATH: (b'/home/nitro/attack_test/file_22')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17684)
+        PATH: (b'/home/nitro/attack_test/file_23')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17684)
+        PATH: (b'/home/nitro/attack_test/file_24')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17684)
+        PATH: (b'/home/nitro/attack_test/file_25')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17684)
+        PATH: (b'/home/nitro/attack_test/file_26')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17684)
+        PATH: (b'/home/nitro/attack_test/file_27')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17684)
+        PATH: (b'/home/nitro/attack_test/file_28')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17684)
+        PATH: (b'/home/nitro/attack_test/file_29')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17684)
+        PATH: (b'/home/nitro/attack_test/file_30')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17684)
+        PATH: (b'/home/nitro/attack_test/file_31')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17684)
+        PATH: (b'/home/nitro/attack_test/file_32')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17684)
+        PATH: (b'/home/nitro/attack_test/file_33')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17684)
+        PATH: (b'/home/nitro/attack_test/file_34')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17684)
+        PATH: (b'/home/nitro/attack_test/file_35')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17684)
+        PATH: (b'/home/nitro/attack_test/file_36')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17684)
+        PATH: (b'/home/nitro/attack_test/file_37')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17684)
+        PATH: (b'/home/nitro/attack_test/file_38')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17684)
+        PATH: (b'/home/nitro/attack_test/file_39')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17684)
+        PATH: (b'/home/nitro/attack_test/file_40')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17684)
+        PATH: (b'/home/nitro/attack_test/file_41')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17684)
+        PATH: (b'/home/nitro/attack_test/file_42')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17684)
+        PATH: (b'/home/nitro/attack_test/file_43')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17684)
+        PATH: (b'/home/nitro/attack_test/file_44')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17684)
+        PATH: (b'/home/nitro/attack_test/file_45')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17684)
+        PATH: (b'/home/nitro/attack_test/file_46')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17684)
+        PATH: (b'/home/nitro/attack_test/file_47')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17684)
+        PATH: (b'/home/nitro/attack_test/file_48')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (17684)
+        PATH: (b'/home/nitro/attack_test/file_49')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17684)
+        PATH: (b'/home/nitro/attack_test/file_0')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17684)
+        PATH: (b'/home/nitro/attack_test/file_1')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17684)
+        PATH: (b'/home/nitro/attack_test/file_2')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17684)
+        PATH: (b'/home/nitro/attack_test/file_3')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17684)
+        PATH: (b'/home/nitro/attack_test/file_4')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17684)
+        PATH: (b'/home/nitro/attack_test/file_5')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17684)
+        PATH: (b'/home/nitro/attack_test/file_6')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17684)
+        PATH: (b'/home/nitro/attack_test/file_7')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17684)
+        PATH: (b'/home/nitro/attack_test/file_8')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17684)
+        PATH: (b'/home/nitro/attack_test/file_9')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17684)
+        PATH: (b'/home/nitro/attack_test/file_10')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17684)
+        PATH: (b'/home/nitro/attack_test/file_11')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17684)
+        PATH: (b'/home/nitro/attack_test/file_12')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17684)
+        PATH: (b'/home/nitro/attack_test/file_13')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17684)
+        PATH: (b'/home/nitro/attack_test/file_14')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17684)
+        PATH: (b'/home/nitro/attack_test/file_15')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17684)
+        PATH: (b'/home/nitro/attack_test/file_16')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17684)
+        PATH: (b'/home/nitro/attack_test/file_17')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17684)
+        PATH: (b'/home/nitro/attack_test/file_18')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17684)
+        PATH: (b'/home/nitro/attack_test/file_19')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17684)
+        PATH: (b'/home/nitro/attack_test/file_20')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17684)
+        PATH: (b'/home/nitro/attack_test/file_21')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17684)
+        PATH: (b'/home/nitro/attack_test/file_22')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17684)
+        PATH: (b'/home/nitro/attack_test/file_23')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17684)
+        PATH: (b'/home/nitro/attack_test/file_24')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17684)
+        PATH: (b'/home/nitro/attack_test/file_25')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17684)
+        PATH: (b'/home/nitro/attack_test/file_26')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17684)
+        PATH: (b'/home/nitro/attack_test/file_27')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17684)
+        PATH: (b'/home/nitro/attack_test/file_28')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17684)
+        PATH: (b'/home/nitro/attack_test/file_29')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17684)
+        PATH: (b'/home/nitro/attack_test/file_30')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17684)
+        PATH: (b'/home/nitro/attack_test/file_31')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17684)
+        PATH: (b'/home/nitro/attack_test/file_32')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17684)
+        PATH: (b'/home/nitro/attack_test/file_33')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17684)
+        PATH: (b'/home/nitro/attack_test/file_34')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17684)
+        PATH: (b'/home/nitro/attack_test/file_35')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17684)
+        PATH: (b'/home/nitro/attack_test/file_36')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17684)
+        PATH: (b'/home/nitro/attack_test/file_37')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17684)
+        PATH: (b'/home/nitro/attack_test/file_38')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17684)
+        PATH: (b'/home/nitro/attack_test/file_39')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17684)
+        PATH: (b'/home/nitro/attack_test/file_40')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17684)
+        PATH: (b'/home/nitro/attack_test/file_41')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17684)
+        PATH: (b'/home/nitro/attack_test/file_42')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17684)
+        PATH: (b'/home/nitro/attack_test/file_43')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17684)
+        PATH: (b'/home/nitro/attack_test/file_44')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17684)
+        PATH: (b'/home/nitro/attack_test/file_45')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17684)
+        PATH: (b'/home/nitro/attack_test/file_46')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17684)
+        PATH: (b'/home/nitro/attack_test/file_47')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17684)
+        PATH: (b'/home/nitro/attack_test/file_48')
+        ARG: (
+)
+        SYSCALL: (unlink)
+        PID : (17684)
+        PATH: (b'/home/nitro/attack_test/file_49')
+        ARG: (
+)
+        SYSCALL: (write)
+        PID : (17684)
+        FD: (1)
+        SYSCALL: (exit_group)
+                PID : (17684)
+                ERROR_CODE: (0)
+        LOG_MESSAGE kernel_ts_time: 448401874212259, size: 62, syscall_num: 1, crypt_enc: 0x1f3fe296350ba09a
+        SYSCALL: (write)
+        PID : (1040)
+        FD: (5)
+        LOG_MESSAGE kernel_ts_time: 448401874264796, size: 61, syscall_num: 1, crypt_enc: 0xa22b39ba1f26bb42
+        SYSCALL: (read)
+        PID : (1041)
+        FD: (5)
+        LOG_MESSAGE kernel_ts_time: 448408253380689, size: 352, syscall_num: 3, crypt_enc: 0x879d8438f7f225fe
+        SYSCALL: (read)
+        PID : (730)
+        FD: (8)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/mem')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-128.slice/user@128.service/memor')
+        ARG: (
+)
+        LOG_MESSAGE kernel_ts_time: 448408503326659, size: 96, syscall_num: 1, crypt_enc: 0x7279dfbbd5859092
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/proc/meminfo')
+        ARG: (
+)
+        
+LOG_MESSAGE kernel_ts_time: 448399010214131, size: 360, syscall_num: 4, crypt_enc: 0x8c9b3c88330aa95b
+        SYSCALL: (openat)
+        PID : (825)
+        PATH: (b'/proc/interrupts')
+        ARG: (
+)
+        SYSCALL: (read)
+        PID : (825)
+        FD: (6)
+        SYSCALL: (openat)
+        PID : (825)
+        PATH: (b'/proc/stat')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (825)
+        PATH: (b'/proc/irq/52/smp_affinity')
+        ARG: (
+)
+        
+
+LOG_MESSAGE kernel_ts_time: 448409503312216, size: 448, syscall_num: 4, crypt_enc: 0x9b2618b101e971af
+        SYSCALL: (read)
+        PID : (730)
+        FD: (8)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/mem')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-128.slice/user@128.service/memor')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/proc/meminfo')
+        ARG: (
+)
+        
+
+
+LOG_MESSAGE kernel_ts_time: 448410503326277, size: 352, syscall_num: 3, crypt_enc: 0xf74cf1f57c637c2
+        SYSCALL: (read)
+        PID : (730)
+        FD: (8)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/mem')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-128.slice/user@128.service/memor')
+        ARG: (
+)
+        LOG_MESSAGE kernel_ts_time: 448410753374568, size: 96, syscall_num: 1, crypt_enc: 0xd4ba321e80f96be0
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/proc/meminfo')
+        ARG: (
+)
+        
+
+
+LOG_MESSAGE kernel_ts_time: 448411753339174, size: 448, syscall_num: 4, crypt_enc: 0xb776afd8cb053a23
+        SYSCALL: (read)
+        PID : (730)
+        FD: (8)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/mem')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-128.slice/user@128.service/memor')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/proc/meminfo')
+        ARG: (
+)
+        
+
+
+LOG_MESSAGE kernel_ts_time: 448412753361344, size: 352, syscall_num: 3, crypt_enc: 0x6a05f7adc090cd05
+        SYSCALL: (read)
+        PID : (730)
+        FD: (8)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/mem')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-128.slice/user@128.service/memor')
+        ARG: (
+)
+        LOG_MESSAGE kernel_ts_time: 448413003309673, size: 96, syscall_num: 1, crypt_enc: 0x86cd0e073b09ac5b
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/proc/meminfo')
+        ARG: (
+)
+        
+
+LOG_MESSAGE kernel_ts_time: 448413753332442, size: 60, syscall_num: 1, crypt_enc: 0x5816d7d0e5d676c4
+        SYSCALL: (read)
+        PID : (730)
+        FD: (7)
+        LOG_MESSAGE kernel_ts_time: 448414003323144, size: 388, syscall_num: 3, crypt_enc: 0x12710564297271f0
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/mem')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-128.slice/user@128.service/memor')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/proc/meminfo')
+        ARG: (
+)
+        
+
+LOG_MESSAGE kernel_ts_time: 448414753361141, size: 60, syscall_num: 1, crypt_enc: 0xe9ede9b349debfc
+        SYSCALL: (read)
+        PID : (730)
+        FD: (7)
+        
+LOG_MESSAGE kernel_ts_time: 448415253384653, size: 388, syscall_num: 3, crypt_enc: 0x814e0859b06f27d8
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/mem')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-128.slice/user@128.service/memor')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/proc/meminfo')
+        ARG: (
+)
+        
+LOG_MESSAGE kernel_ts_time: 448408487566954, size: 62, syscall_num: 1, crypt_enc: 0x28c104e5ca20191a
+        SYSCALL: (write)
+        PID : (1040)
+        FD: (5)
+        LOG_MESSAGE kernel_ts_time: 448408487821636, size: 61, syscall_num: 1, crypt_enc: 0x59d81207e09870b6
+        SYSCALL: (read)
+        PID : (1041)
+        FD: (5)
+        LOG_MESSAGE kernel_ts_time: 448415753377319, size: 60, syscall_num: 1, crypt_enc: 0x7a31f6b055923680
+        SYSCALL: (read)
+        PID : (730)
+        FD: (7)
+        
+
+LOG_MESSAGE kernel_ts_time: 448416503353140, size: 388, syscall_num: 3, crypt_enc: 0xe6ed4f5f6c3d095c
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/mem')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-128.slice/user@128.service/memor')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/proc/meminfo')
+        ARG: (
+)
+        
+LOG_MESSAGE kernel_ts_time: 448417003352771, size: 60, syscall_num: 1, crypt_enc: 0x1952202a87c2419d
+        SYSCALL: (read)
+        PID : (730)
+        FD: (8)
+        
+LOG_MESSAGE kernel_ts_time: 448417503397651, size: 292, syscall_num: 2, crypt_enc: 0xc071dae4be1a63ea
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/mem')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-128.slice/user@128.service/memor')
+        ARG: (
+)
+        LOG_MESSAGE kernel_ts_time: 448417753246269, size: 96, syscall_num: 1, crypt_enc: 0x8d80f60177a5697e
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/proc/meminfo')
+        ARG: (
+)
+        LOG_MESSAGE kernel_ts_time: 448418003342895, size: 60, syscall_num: 1, crypt_enc: 0x607b19de84da61e5
+        SYSCALL: (read)
+        PID : (730)
+        FD: (7)
+        
+LOG_MESSAGE kernel_ts_time: 448364061492118, size: 86, syscall_num: 1, crypt_enc: 0xa4a86302ce8247a1
+        SYSCALL: (clone)
+                PID : (815)
+                FLAG: (18874385)
+        LOG_MESSAGE kernel_ts_time: 448415987753897, size: 62, syscall_num: 1, crypt_enc: 0x573efb1e35cd3b05
+        SYSCALL: (write)
+        PID : (1040)
+        FD: (5)
+        
+LOG_MESSAGE kernel_ts_time: 448358999379287, size: 161, syscall_num: 2, crypt_enc: 0x59e3e03569cfaec9
+        SYSCALL: (read)
+        PID : (1250)
+        FD: (10)
+        SYSCALL: (openat)
+        PID : (1250)
+        PATH: (b'/run/mount/utab')
+        ARG: (
+)
+        LOG_MESSAGE kernel_ts_time: 448418753397281, size: 388, syscall_num: 3, crypt_enc: 0x5b22210432225265
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/mem')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-128.slice/user@128.service/memor')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/proc/meminfo')
+        ARG: (
+)
+        LOG_MESSAGE kernel_ts_time: 448409010710772, size: 360, syscall_num: 4, crypt_enc: 0x7e39da7a5333c637
+        SYSCALL: (openat)
+        PID : (825)
+        PATH: (b'/proc/interrupts')
+        ARG: (
+)
+        SYSCALL: (read)
+        PID : (825)
+        FD: (6)
+        SYSCALL: (openat)
+        PID : (825)
+        PATH: (b'/proc/stat')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (825)
+        PATH: (b'/proc/irq/52/smp_affinity')
+        ARG: (
+)
+        LOG_MESSAGE kernel_ts_time: 448408449579344, size: 123, syscall_num: 2, crypt_enc: 0xe890f544d5d2510d
+        SYSCALL: (read)
+        PID : (4009)
+        FD: (4)
+        SYSCALL: (write)
+        PID : (4009)
+        FD: (7)
+        
+LOG_MESSAGE kernel_ts_time: 448419253433898, size: 60, syscall_num: 1, crypt_enc: 0xf4ddfaf9dd4a191b
+        SYSCALL: (read)
+        PID : (730)
+        FD: (8)
+        
+LOG_MESSAGE kernel_ts_time: 448419753410619, size: 292, syscall_num: 2, crypt_enc: 0x969a326d58e70633
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/mem')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-128.slice/user@128.service/memor')
+        ARG: (
+)
+        LOG_MESSAGE kernel_ts_time: 448420003237855, size: 96, syscall_num: 1, crypt_enc: 0x401b57507bff1d2b
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/proc/meminfo')
+        ARG: (
+)
+        LOG_MESSAGE kernel_ts_time: 448420253428882, size: 60, syscall_num: 1, crypt_enc: 0x9fa492848e088431
+        SYSCALL: (read)
+        PID : (730)
+        FD: (7)
+        
+
+LOG_MESSAGE kernel_ts_time: 448421003396353, size: 388, syscall_num: 3, crypt_enc: 0xae2166bddffbb392
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/mem')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-128.slice/user@128.service/memor')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/proc/meminfo')
+        ARG: (
+)
+        LOG_MESSAGE kernel_ts_time: 448418659786942, size: 123, syscall_num: 2, crypt_enc: 0xd55c7b0d3413865d
+        SYSCALL: (write)
+        PID : (6591)
+        FD: (5)
+        SYSCALL: (read)
+        PID : (6591)
+        FD: (5)
+        LOG_MESSAGE kernel_ts_time: 448415987978052, size: 61, syscall_num: 1, crypt_enc: 0xaf677bfa9974d660
+        SYSCALL: (read)
+        PID : (1041)
+        FD: (5)
+        LOG_MESSAGE kernel_ts_time: 448421253509406, size: 60, syscall_num: 1, crypt_enc: 0x51ced1dc2dc22f1c
+        SYSCALL: (read)
+        PID : (730)
+        FD: (8)
+        
+
+
+LOG_MESSAGE kernel_ts_time: 448422253260059, size: 388, syscall_num: 3, crypt_enc: 0x233696d52330f4a8
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/mem')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-128.slice/user@128.service/memor')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/proc/meminfo')
+        ARG: (
+)
+        LOG_MESSAGE kernel_ts_time: 448372955466985, size: 65, syscall_num: 1, crypt_enc: 0xcd369bdc649ef530
+        SYSCALL: (recvmsg)
+        PID : (1071)
+        FD: (68)
+        LOG_MESSAGE kernel_ts_time: 448373034185638, size: 65, syscall_num: 1, crypt_enc: 0xf2c5fab3670823e2
+        SYSCALL: (recvmsg)
+        PID : (6503)
+        FD: (68)
+        LOG_MESSAGE kernel_ts_time: 448422503336438, size: 60, syscall_num: 1, crypt_enc: 0xeee16d00dcaf98d4
+        SYSCALL: (read)
+        PID : (730)
+        FD: (8)
+        LOG_MESSAGE kernel_ts_time: 448422659640373, size: 188, syscall_num: 3, crypt_enc: 0x6d4c559bb68193d8
+        SYSCALL: (write)
+        PID : (1071)
+        FD: (4)
+        SYSCALL: (recvmsg)
+        PID : (1071)
+        FD: (68)
+        SYSCALL: (read)
+        PID : (1071)
+        FD: (4)
+        LOG_MESSAGE kernel_ts_time: 0, size: 101, syscall_num: 1, crypt_enc: 0xc3126693e2eaad1
+        SYSCALL: (tgkill)
+                PID : (16875)
+                KILLED_PID: (72417443594736)
+        
+LOG_MESSAGE kernel_ts_time: 448423253304558, size: 292, syscall_num: 2, crypt_enc: 0xef2fe190febf9b62
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/mem')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-128.slice/user@128.service/memor')
+        ARG: (
+)
+        LOG_MESSAGE kernel_ts_time: 448423503324094, size: 156, syscall_num: 2, crypt_enc: 0xdfdc943b8cdd0117
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/proc/meminfo')
+        ARG: (
+)
+        SYSCALL: (read)
+        PID : (730)
+        FD: (7)
+        
+
+LOG_MESSAGE kernel_ts_time: 448424253427231, size: 292, syscall_num: 2, crypt_enc: 0x564679f1d01d0180
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/mem')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-128.slice/user@128.service/memor')
+        ARG: (
+)
+        
+LOG_MESSAGE kernel_ts_time: 448424753430778, size: 156, syscall_num: 2, crypt_enc: 0x9574f9c95f16e558
+        SYSCALL: (read)
+        PID : (730)
+        FD: (8)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/proc/meminfo')
+        ARG: (
+)
+        LOG_MESSAGE kernel_ts_time: 0, size: 61, syscall_num: 1, crypt_enc: 0x258c078311009b0f
+        SYSCALL: (read)
+        PID : (9583)
+        FD: (4)
+        LOG_MESSAGE kernel_ts_time: 448421482031437, size: 62, syscall_num: 1, crypt_enc: 0x72e391b65bcc3744
+        SYSCALL: (write)
+        PID : (1040)
+        FD: (5)
+        LOG_MESSAGE kernel_ts_time: 448374186575768, size: 186, syscall_num: 3, crypt_enc: 0xc2d19c0a25fefd16
+        SYSCALL: (write)
+        PID : (819)
+        FD: (3)
+        SYSCALL: (recvmmsg)
+        PID : (819)
+        FD: (23)
+        SYSCALL: (read)
+        PID : (819)
+        FD: (3)
+        
+LOG_MESSAGE kernel_ts_time: 448425503255984, size: 292, syscall_num: 2, crypt_enc: 0x42bb7580f193be79
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/mem')
+        ARG: (
+)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/sys/fs/cgroup/user.slice/user-128.slice/user@128.service/memor')
+        ARG: (
+)
+        
+LOG_MESSAGE kernel_ts_time: 448426003351258, size: 156, syscall_num: 2, crypt_enc: 0xb19c9810983ade3
+        SYSCALL: (read)
+        PID : (730)
+        FD: (8)
+        SYSCALL: (openat)
+        PID : (730)
+        PATH: (b'/proc/meminfo')
+        ARG: (
+)
+        LOG_MESSAGE kernel_ts_time: 448425084528096, size: 62, syscall_num: 1, crypt_enc: 0x50e3b85cead4753b
+        SYSCALL: (write)
+        PID : (9583)
+        FD: (7)
+        LOG_MESSAGE kernel_ts_time: 448425084681392, size: 125, syscall_num: 2, crypt_enc: 0x7ae151bc09de7813
+        SYSCALL: (read)
+        PID : (17675)
+        FD: (8)
+        SYSCALL: (write)
+        PID : (17675)
+        FD: (9)
+        LOG_MESSAGE kernel_ts_time: 448425084875366, size: 65, syscall_num: 1, crypt_enc: 0xb46663f6da39c263
+        SYSCALL: (fcntl)
+        PID : (17677)
+        FD: (147)
+        
