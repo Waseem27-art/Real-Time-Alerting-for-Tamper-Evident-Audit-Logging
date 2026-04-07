@@ -1,0 +1,53 @@
+=================================================================
+DISTINGUISHABILITY SCORE ANALYSIS
+Based on Khan et al. 2024: distScore = 1 - shared/union
+=================================================================
+
+─────────────────────────────────────────────────────────────────
+  Scenario: Credential + Execve Burst
+─────────────────────────────────────────────────────────────────
+
+  [1] Standard (feature presence/absence):
+    distScore = 1 - 24/26 = 0.0769
+    Normal features  : 24
+    Attack features  : 26
+    Attack-exclusive : ['count_mprotect', 'sensitive_path_access']
+
+  [2] Threshold-binarised (features exceeding detection threshold):
+    distScore = 1 - 0/3 = 1.0000
+    Normal features  : 1
+    Attack features  : 2
+    Attack-exclusive : ['count_execve', 'sensitive_path_access']
+
+─────────────────────────────────────────────────────────────────
+  Scenario: Mass Deletion
+─────────────────────────────────────────────────────────────────
+
+  [1] Standard (feature presence/absence):
+    distScore = 1 - 20/24 = 0.1667
+    Normal features  : 24
+    Attack features  : 20
+    Attack-exclusive : none — signal is in counts, not presence
+
+  [2] Threshold-binarised (features exceeding detection threshold):
+    distScore = 1 - 0/2 = 1.0000
+    Normal features  : 1
+    Attack features  : 1
+    Attack-exclusive : ['count_unlink']
+
+=================================================================
+SUMMARY TABLE
+=================================================================
+Scenario                              Standard    Threshold
+─────────────────────────────────────────────────────────────────
+  Credential + Execve Burst             0.0769       1.0000
+  Mass Deletion                         0.1667       1.0000
+
+Interpretation:
+  Standard score is low because most syscall feature TYPES
+  appear in both logs — the attack signal is in the COUNT
+  (e.g. count_execve=233 vs 5), not in new syscall types.
+  Threshold-binarised score better reflects actual separability
+  by asking: does this feature EXCEED its detection threshold?
+  A score of 1.0 means no threshold-exceeding feature in the
+  attack log ever appears in the normal baseline — perfect signal.
