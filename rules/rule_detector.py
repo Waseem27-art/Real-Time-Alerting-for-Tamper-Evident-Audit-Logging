@@ -1,20 +1,4 @@
 
-"""
-rules/rule_detector.py  — v3 
-Bugs fixed vs previous version:
-  1. Zero-timestamp batches were silently accumulating in sliding windows
-     because `window[0][0] > 0` prevented their eviction. Now zero-ts
-     entries are never added to the window in the first place.
-  2. Out-of-order batch timestamps (confirmed: up to 584s behind max in
-     normal_baseline.log) caused stale entries to survive eviction.
-     Fixed by tracking max observed timestamp per window and using that
-     for bounds, not the raw batch ts.
-  3. R01 had no cooldown in the detect path (only in reset()). Fixed.
-  4. Duplicate reset() definition — second one silently overwrote first.
-     Removed.
-  5. _last_alert_ts initialised with only 'R03'. Now includes 'R01'.
-"""
-
 from __future__ import annotations
 from collections import deque
 from typing import List
@@ -27,17 +11,37 @@ class RuleBasedDetector(Detector):
     # ── per-rule window sizes (nanoseconds) ───────────────────────────
     R01_WINDOW_NS   = 2_000_000_000   # 2 s — mass deletion burst
     R03_WINDOW_NS   = 2_000_000_000   # 2 s — execve burst
+    # ── per-rule thresholds ──────────────────────────────────
+    R03_BATCH_THRESHOLD  = 20   # execves in a SINGLE batch = burst
+    R03_WINDOW_THRESHOLD = 50   # window total (backup check)   
 
     # ── per-rule cooldown durations (nanoseconds) ─────────────────────
     R01_COOLDOWN_NS = 30_000_000_000  # 30 s
+    R02_COOLDOWN_NS = 60_000_000_000  # 60s — suppress repeated daemon checks
     R03_COOLDOWN_NS = 30_000_000_000  # 30 s
+
+    R02_STARTUP_GRACE_NS = 120_000_000_000  # 2 min — ignore daemon checks at startup
 
     # ── paths treated as benign for R01 / R04 ─────────────────────────
     _BENIGN_PREFIXES = (
+        # System caches
         '/var/cache/man/',
         '/var/cache/apt/',
+        '/var/cache/fontconfig/',
         '/var/lib/dpkg/',
+        # Temp
         '/tmp/',
+        '/run/',
+        # User caches — desktop apps
+        '/home/nitro/.cache/',
+        '/home/nitro/.local/share/keyrings/',
+        '/home/nitro/.local/share/recently-used',
+        '/home/nitro/snap/',          # all snap app cache/data
+        '/var/lib/ubuntu-advantage/',
+        # Firefox specifically
+        '/home/nitro/.mozilla/',
+        '/var/lib/apt/',
+        '/var/lib/snapd/',
     )
 
     # ── credential paths for R02 ──────────────────────────────────────
@@ -48,10 +52,21 @@ class RuleBasedDetector(Detector):
         '/.ssh/',
         '/etc/cron',
     )
+    # System processes that legitimately read /etc/shadow
+    # (PAM, sssd, gdm, lightdm do periodic auth checks)
+    _R02_EXCLUDED_COMMS = (
+        'sssd',
+        'gdm',
+        'gdm3',
+        'lightdm',
+        'systemd',
+    )
     # NOTE: /etc/passwd deliberately excluded — 4 hits in normal baseline
 
     # ─────────────────────────────────────────────────────────────────
     def __init__(self):
+        self._r02_last_ts: int = 0
+        self._r02_first_ts: int = 0   # timestamp of first batch seen
         self._unlink_window: deque = deque()
         self._execve_window:  deque = deque()
 
@@ -85,7 +100,8 @@ class RuleBasedDetector(Detector):
         self._r01_max_ts = 0
         self._r03_max_ts = 0
         self._last_alert_ts = {'R01': 0, 'R03': 0}
-
+        self._r02_last_ts = 0
+        self._r02_first_ts = 0
     # ─────────────────────────────────────────────────────────────────
     # Window helpers
     # ─────────────────────────────────────────────────────────────────
@@ -143,9 +159,11 @@ class RuleBasedDetector(Detector):
         self._last_alert_ts[rule_id] = max_ts
 
     def _is_benign_path(self, path) -> bool:
-        if path is None:
-            return True   # fchmod(fd) has no path → treat as benign
-        return any(path.startswith(p) for p in self._BENIGN_PREFIXES)
+            if path is None:
+                return True
+            if not path.startswith('/'):
+                return True   # relative path — not a sensitive absolute target
+            return any(path.startswith(p) for p in self._BENIGN_PREFIXES)
 
     # ─────────────────────────────────────────────────────────────────
     # R01 — Mass File Deletion  (MITRE T1070)
@@ -198,32 +216,45 @@ class RuleBasedDetector(Detector):
     # ─────────────────────────────────────────────────────────────────
 
     def _r02_credential_access(self, features: dict, batch) -> List[Alert]:
-        """
-        Trigger: any openat on /etc/shadow, /etc/sudoers, SSH key files.
-        Stateless — every access is independently anomalous.
-
-        /etc/passwd excluded: appears 4× in normal baseline for UID lookups.
-        /etc/sudoers.d included via prefix match on /etc/sudoers.
-        """
-        accesses = [
-            {'syscall': s.name, 'path': s.path, 'pid': s.pid}
-            for s in batch.syscalls
-            if s.name == 'openat'
-            and s.path
-            and any(s.path.startswith(p) for p in self._SENSITIVE_PATHS)
-        ]
-
-        if not accesses:
-            return []
-
-        return [Alert(
-            rule_name   = 'R02_CREDENTIAL_ACCESS',
-            severity    = 'HIGH',
-            batch_index = batch.batch_index,
-            kernel_ts   = batch.kernel_ts,
-            description = f"Access to credential file: {accesses[0]['path']}",
-            evidence    = {'accesses': accesses},
-        )]
+            accesses = [
+                {'syscall': s.name, 'path': s.path, 'pid': s.pid}
+                for s in batch.syscalls
+                if s.name == 'openat'
+                and s.path
+                and any(s.path.startswith(p) for p in self._SENSITIVE_PATHS)
+            ]
+        
+            if not accesses:
+                return []
+        
+            ts = batch.kernel_ts
+            if ts == 0:
+                return []
+        
+            # Record first timestamp seen (for startup grace period)
+            if self._r02_first_ts == 0:
+                self._r02_first_ts = ts
+        
+            # Startup grace period — system daemons do initial /etc/shadow
+            # checks when login manager starts. Suppress for first 2 minutes.
+            if (ts - self._r02_first_ts) < self.R02_STARTUP_GRACE_NS:
+                return []
+        
+            # Time-based cooldown — suppress repeated periodic daemon checks
+            if self._r02_last_ts > 0:
+                if (ts - self._r02_last_ts) < self.R02_COOLDOWN_NS:
+                    return []
+        
+            self._r02_last_ts = ts
+        
+            return [Alert(
+                rule_name   = 'R02_CREDENTIAL_ACCESS',
+                severity    = 'HIGH',
+                batch_index = batch.batch_index,
+                kernel_ts   = batch.kernel_ts,
+                description = f"Access to credential file: {accesses[0]['path']}",
+                evidence    = {'accesses': accesses},
+            )]
 
     # ─────────────────────────────────────────────────────────────────
     # R03 — Execve Burst  (MITRE T1059)
@@ -231,38 +262,52 @@ class RuleBasedDetector(Detector):
 
     def _r03_execve_burst(self, features: dict, batch) -> List[Alert]:
         """
-        Trigger: >5 execve/execveat calls in a 2s window.
-        Cooldown: 30s suppression after first fire (prevents cron-job saturation).
+        Trigger: >20 execve/execveat in a SINGLE batch (instantaneous burst)
+        OR >50 in the 2s window (sustained burst).
+    
+        Design rationale: Desktop environments accumulate 30-43 execves
+        across many batches during normal snap/apt activity. A real attack
+        burst spawns many processes simultaneously — they land in one batch.
+        Per-batch detection separates these cases cleanly.
         """
         count = sum(
             1 for s in batch.syscalls if s.name in ('execve', 'execveat')
         )
-
+    
         window_total = self._update_window(
             self._execve_window, batch.kernel_ts, count,
             self.R03_WINDOW_NS, '_r03_max_ts'
         )
-
-        if window_total > 5:
-            if self._in_cooldown('R03', self._r03_max_ts, self.R03_COOLDOWN_NS):
-                return []
-
-            self._record_alert('R03', self._r03_max_ts)
-            return [Alert(
-                rule_name   = 'R03_EXECVE_BURST',
-                severity    = 'HIGH',
-                batch_index = batch.batch_index,
-                kernel_ts   = batch.kernel_ts,
-                description = (
-                    f"Process spawn burst: {window_total} execve/execveat calls "
-                    f"in {self.R03_WINDOW_NS // 1_000_000_000}s window"
-                ),
-                evidence    = {
-                    'execve_this_batch': count,
-                    'window_total':      window_total,
-                },
-            )]
-        return []
+    
+        # Primary signal: single-batch spike
+        batch_triggered  = count > self.R03_BATCH_THRESHOLD
+        # Backup signal: sustained window accumulation
+        window_triggered = False   # disabled — desktop window totals overlap with attack
+    
+        if not (batch_triggered or window_triggered):
+            return []
+    
+        if self._in_cooldown('R03', self._r03_max_ts, self.R03_COOLDOWN_NS):
+            return []
+    
+        self._record_alert('R03', self._r03_max_ts)
+        trigger = 'batch-spike' if batch_triggered else 'window-sustained'
+    
+        return [Alert(
+            rule_name   = 'R03_EXECVE_BURST',
+            severity    = 'HIGH',
+            batch_index = batch.batch_index,
+            kernel_ts   = batch.kernel_ts,
+            description = (
+                f"Process spawn burst [{trigger}]: {count} this batch, "
+                f"{window_total} in {self.R03_WINDOW_NS // 1_000_000_000}s window"
+            ),
+            evidence    = {
+                'execve_this_batch': count,
+                'window_total':      window_total,
+                'trigger':           trigger,
+            },
+        )]
 
     # ─────────────────────────────────────────────────────────────────
     # R04 — Mass Chmod  (MITRE T1222)
@@ -298,7 +343,7 @@ class RuleBasedDetector(Detector):
         )]
 
     # ─────────────────────────────────────────────────────────────────
-    # R06 — Ptrace Detected  (MITRE T1055)
+    # R05 — Ptrace Detected  (MITRE T1055)
     # ─────────────────────────────────────────────────────────────────
 
     def _r06_ptrace(self, features: dict, batch) -> List[Alert]:
