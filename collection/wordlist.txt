@@ -1,0 +1,12 @@
+password
+123456
+admin
+root
+test
+letmein
+welcome
+Password1
+Password123!
+passw0rd
+qwerty
+abc123

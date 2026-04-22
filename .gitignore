@@ -27,3 +27,10 @@ Thumbs.db
 # Outputs from evaluation runs
 *.csv
 *.json
+
+# Attack training dataset (7.3GB — stored externally at /mnt/host_storage)
+logs/attack_data/
+logs/verify_*.txt
+logs/spot_check.txt
+logs/test_r*.txt
+logs/testt_*.txt
