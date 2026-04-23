@@ -1,6 +1,5 @@
 #!/bin/bash
 # ============================================================
-# NitroWatch Real Attack Data Collection — v2 (fixed)
 # Usage: bash collect.sh <attack_type> <num_runs>
 # ============================================================
 set -uo pipefail
@@ -73,7 +72,6 @@ cleanup_remote_logs() {
 }
 
 verify_disk_ok() {
-    # Abort if victim disk is > 80% full
     USED=$(vssh "df / --output=pcent | tail -1 | tr -d ' %'" || echo 0)
     if [ "${USED:-0}" -gt 80 ]; then
         echo "  ABORT: Victim disk ${USED}% full — stopping collection"
@@ -113,7 +111,6 @@ needs_grace() {
        "$ATTACK_TYPE" == "kill_chain" ]]
 }
 
-# ── Pre-flight ────────────────────────────────────────────────
 echo "============================================================"
 echo " NitroWatch Collection v2"
 echo " Attack  : $ATTACK_TYPE"
@@ -143,7 +140,6 @@ for i in $(seq 1 $NUM_RUNS); do
     LOCAL_LOG="$OUTPUT_DIR/run_${i}.txt"
     REMOTE_LOG="$REMOTE_LOG_DIR/${ATTACK_TYPE}_run${i}.txt"
 
-    # Skip if already collected and valid
     if [ -f "$LOCAL_LOG" ]; then
         B=$(grep -c "LOG_MESSAGE" "$LOCAL_LOG" 2>/dev/null || echo 0)
         if [ "$B" -ge "$MIN_BATCHES" ]; then
@@ -154,7 +150,6 @@ for i in $(seq 1 $NUM_RUNS); do
         rm -f "$LOCAL_LOG"
     fi
 
-    # Check disk on victim before continuing
     if ! verify_disk_ok; then
         break
     fi
@@ -185,7 +180,6 @@ for i in $(seq 1 $NUM_RUNS); do
         continue
     fi
     echo "  Nitro loaded"
-    # Also verify there is ONLY ONE Nitro
 
     # Wait for grace period if needed
     if needs_grace; then
