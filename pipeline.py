@@ -4,13 +4,20 @@ The main detection pipeline.
 
 parse_log(file) → extract_features(batches) → detector(features) → alert(result)
 
-The detector is pluggable — you can swap in rules, ML models, or anything else
-by implementing the Detector interface.
+Detection modes:
+  --mode tiered    Rules → CRITICAL/HIGH, ML → MEDIUM (option C, default)
+  --mode ensemble  Rules + ML in parallel, both at original severity (option B)
+  --mode ml-only   ML only, at HIGH (option A)
+  --mode rules     Rules only, original behaviour (baseline reference)
+
+Per professor's guidance (April 24): experiment with all options in order
+c → b → a so we can compare them empirically.
 """
 
 import sys
 import os
 import time
+import argparse
 from dataclasses import dataclass
 from typing import List, Dict, Any
 
@@ -77,6 +84,7 @@ class DetectionPipeline:
         """
         if verbose:
             print(f"\n[Pipeline] Reading: {log_filepath}")
+            print(f"[Pipeline] Detectors: {[d.name for d in self.detectors]}")
 
         t0 = time.time()
 
@@ -106,32 +114,109 @@ class DetectionPipeline:
     def _print_summary(self, filepath: str, elapsed: float):
         print(f"[Pipeline] Finished in {elapsed:.2f}s")
         print(f"[Pipeline] Total alerts: {len(self.alerts)}")
+
+        # Per-detector breakdown
+        by_detector = {}
+        for a in self.alerts:
+            # Group by source: ML alerts start with 'ML_', rules with 'R0'
+            source = 'ML' if a.rule_name.startswith('ML_') else 'Rules'
+            by_detector[source] = by_detector.get(source, 0) + 1
+        if by_detector:
+            print(f"[Pipeline] Breakdown: {by_detector}")
+
         if not self.alerts:
             print("[Pipeline] No alerts raised — log appears clean.\n")
             return
 
         print()
-        sev_order = {'CRITICAL': 0, 'HIGH': 1, 'MEDIUM': 2, 'LOW': 3}
-        sorted_alerts = sorted(self.alerts, key=lambda a: sev_order.get(a.severity, 9))
 
-        for a in sorted_alerts:
-            print(f"  [{a.severity}] {a.rule_name}")
-            print(f"    Batch {a.batch_index} | ts={a.kernel_ts}")
-            print(f"    {a.description}")
-            print(f"    Evidence: {a.evidence}")
-            print()
+        # Sort: CRITICAL first, then by severity, then by source (Rules before ML)
+        sev_order = {'CRITICAL': 0, 'HIGH': 1, 'MEDIUM': 2, 'LOW': 3}
+        sorted_alerts = sorted(
+            self.alerts,
+            key=lambda a: (sev_order.get(a.severity, 9),
+                          0 if not a.rule_name.startswith('ML_') else 1,
+                          a.batch_index)
+        )
+
+        # Limit ML alerts shown to top 10 (by score) to avoid spam
+        ml_alerts = [a for a in sorted_alerts if a.rule_name.startswith('ML_')]
+        rule_alerts = [a for a in sorted_alerts if not a.rule_name.startswith('ML_')]
+
+        # Show all rule alerts
+        for a in rule_alerts:
+            self._print_alert(a)
+
+        # Show top-N most anomalous ML alerts
+        if ml_alerts:
+            ml_alerts_sorted = sorted(
+                ml_alerts,
+                key=lambda x: x.evidence.get('anomaly_score', 0),
+                reverse=True
+            )
+            shown = 10
+            print(f"  [ML] Top {min(shown, len(ml_alerts_sorted))} most anomalous batches "
+                  f"(of {len(ml_alerts_sorted)} total ML alerts):")
+            for a in ml_alerts_sorted[:shown]:
+                self._print_alert(a)
+
+    def _print_alert(self, a: Alert):
+        print(f"  [{a.severity}] {a.rule_name}")
+        print(f"    Batch {a.batch_index} | ts={a.kernel_ts}")
+        print(f"    {a.description}")
+        print(f"    Evidence: {a.evidence}")
+        print()
+
+
+# ── Detector loading ────────────────────────────────────────────────────────
+
+def load_detectors(mode: str) -> List[Detector]:
+    """
+    Build the detector list based on the integration mode.
+
+    Modes:
+      tiered   : Rules (CRITICAL/HIGH) + ML (MEDIUM)   — option C, default
+      ensemble : Rules (original) + ML (HIGH)          — option B
+      ml-only  : ML only (HIGH)                        — option A
+      rules    : Rules only                            — baseline
+    """
+    detectors = []
+
+    if mode in ('tiered', 'ensemble', 'rules'):
+        sys.path.insert(0, os.path.join(os.path.dirname(__file__), 'rules'))
+        from rule_detector import RuleBasedDetector
+        detectors.append(RuleBasedDetector())
+
+    if mode in ('tiered', 'ensemble', 'ml-only'):
+        sys.path.insert(0, os.path.join(os.path.dirname(__file__), 'ml', 'detector'))
+        from ml_detector import MLDetector
+
+        # In tiered mode → MEDIUM (separates from rule alerts)
+        # In ensemble/ml-only → HIGH (treated as primary signal)
+        ml_severity = 'MEDIUM' if mode == 'tiered' else 'HIGH'
+        detectors.append(MLDetector(severity=ml_severity))
+
+    return detectors
 
 
 # ── Entry point ────────────────────────────────────────────────────────────────
 
+def main():
+    ap = argparse.ArgumentParser(description='NitroWatch detection pipeline')
+    ap.add_argument('logfile', help='Nitro log file to analyse')
+    ap.add_argument('--mode',
+                    choices=['tiered', 'ensemble', 'ml-only', 'rules'],
+                    default='tiered',
+                    help='Detection mode (default: tiered)')
+    ap.add_argument('--quiet', action='store_true',
+                    help='Suppress alert details, print summary only')
+    args = ap.parse_args()
+
+    detectors = load_detectors(args.mode)
+    pipeline = DetectionPipeline(detectors=detectors)
+    alerts = pipeline.run(args.logfile, verbose=not args.quiet)
+    print(f"\nSummary: {len(alerts)} alerts from {args.logfile} (mode={args.mode})")
+
+
 if __name__ == '__main__':
-    if len(sys.argv) < 2:
-        print("Usage: python3 pipeline.py <logfile>")
-        sys.exit(1)
-
-    sys.path.insert(0, os.path.join(os.path.dirname(__file__), 'rules'))
-    from rule_detector import RuleBasedDetector
-
-    pipeline = DetectionPipeline(detectors=[RuleBasedDetector()])
-    alerts = pipeline.run(sys.argv[1])
-    print(f"\nSummary: {len(alerts)} alerts from {sys.argv[1]}")
+    main()
