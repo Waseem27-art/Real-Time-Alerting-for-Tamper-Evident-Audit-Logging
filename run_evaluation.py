@@ -85,7 +85,7 @@ if __name__ == '__main__':
         'Normal Baseline'  : 'logs/normal_baseline.log',
         'execessive burst and credential access' : 'logs/live_attack.txt',
         'Mass Deletion'     : 'logs/attack_mass_delete3.txt',
-
+        'Normal Baseline Nitro-R' :  'logs/normal_baseline_nitro_r.log'
         # Add content-level attack logs as you generate them:
         # 'Mass Deletion'  : 'logs/attack_mass_delete.log',
         # 'Credential Dump': 'logs/attack_shadow_read.log',

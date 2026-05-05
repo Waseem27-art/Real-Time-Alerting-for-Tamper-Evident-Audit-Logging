@@ -34,3 +34,15 @@ logs/verify_*.txt
 logs/spot_check.txt
 logs/test_r*.txt
 logs/testt_*.txt
+
+# Large baseline files (kept locally, too big for GitHub)
+logs/normal_baseline_15min.txt
+logs/normal_baseline_nitro_r_15min.txt
+logs/normal_baseline.log
+logs/normal_baseline_nitro_r.log
+logs/attack_mass_delete*
+logs/attack_killchain.txt
+logs/attack_privesc.txt
+logs/attack_ptrace.txt
+logs/live_attack.txt
+debug_detector.py
