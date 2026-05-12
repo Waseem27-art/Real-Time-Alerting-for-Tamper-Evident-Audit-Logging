@@ -2,8 +2,27 @@
 ml_detector.py
 Isolation Forest-based anomaly detector implementing the Detector interface.
 
-Loads a pre-trained model and predicts on a per-batch basis.
-Emits MEDIUM severity alerts (in tiered mode) for anomalous batches.
+Two-stage detection:
+  1. Per-batch: model flags suspicious batches (binary anomaly prediction).
+  2. Windowed alert correlation: emit one Alert per 60s window where
+     >= N anomalous batches occur. Mirrors the rule-based detector's
+     windowed design (e.g. R01 unlink burst in a 2-second window).
+
+Default parameters (calibrated on May 5 meeting evaluation):
+  window_ns = 60 seconds
+  threshold_n = 10
+
+Alert correlation rationale:
+  Without correlation, a single attack producing 25 anomalous batches
+  in one minute would emit 25 distinct alerts, drowning the operator
+  in noise. With correlation, those 25 anomalies are collapsed into
+  one alert that reports "25 anomalies in 60s, threshold=10". 
+
+Batches with kernel_ts == 0 are placed in implicit window 0 (treated as
+the very start of the log). Some Nitro variants emit kernel_ts == 0 for
+batches captured before the kernel clock starts being reported; rather
+than drop these silently, we anchor them to the earliest window so any
+anomalies they contain are still counted toward alerting.
 
 Usage in pipeline:
     from ml.detector.ml_detector import MLDetector
@@ -15,9 +34,9 @@ import sys
 import json
 import joblib
 import numpy as np
+from collections import deque
 from typing import List, Dict, Any
 
-# Make pipeline.Alert importable
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, '..', '..'))
 from pipeline import Alert, Detector
@@ -27,25 +46,42 @@ DEFAULT_MODEL_PATH = os.path.join(HERE, '..', 'results', 'isolation_forest.jobli
 STRICT_MODEL_PATH  = os.path.join(HERE, '..', 'results', 'isolation_forest_strict.joblib')
 DEFAULT_META_PATH  = os.path.join(HERE, '..', 'results', 'model_metadata.json')
 
+DEFAULT_WINDOW_NS    = 60 * 1_000_000_000
+DEFAULT_THRESHOLD_N  = 10
+
 
 class MLDetector(Detector):
     """
-    Isolation Forest anomaly detector.
+    Isolation Forest anomaly detector with windowed alert correlation.
 
-    Severity policy:
-      - 'tiered'    : emit MEDIUM (default — for tier C architecture)
-      - 'ensemble'  : emit HIGH   (for tier B architecture)
-      - 'ml-only'   : emit HIGH   (for tier A architecture)
+    Per-batch step:
+      - Run model.predict() on every batch.
+      - Mark batch as anomaly or normal.
 
-    Alerts include the anomaly score so the user can rank/filter.
+    Window-level correlation:
+      - Maintain a sliding window of anomalous batches (window_ns long).
+      - When window count reaches threshold_n, emit ONE Alert summarising
+        the window.
+      - Subsequent anomalies in the same window do not re-fire (alert
+        correlation). New window keys start firing again.
+
+    ts == 0 handling:
+      - Batches with kernel_ts == 0 are placed in implicit window 0.
+      - The first non-zero ts seen becomes the anchor for subsequent windows.
+
+    Severity:
+      - 'MEDIUM' for tiered mode (rule alerts above, ML below)
+      - 'HIGH'   for ensemble or ml-only mode
     """
 
     name = "ML_AnomalyDetector"
 
     def __init__(self,
-                 model_path: str = STRICT_MODEL_PATH,  # use strict by default now
+                 model_path: str = STRICT_MODEL_PATH,
                  meta_path:  str = DEFAULT_META_PATH,
-                 severity:   str = 'MEDIUM'):
+                 severity:   str = 'MEDIUM',
+                 window_ns:  int = DEFAULT_WINDOW_NS,
+                 threshold_n: int = DEFAULT_THRESHOLD_N):
         if not os.path.exists(model_path):
             raise FileNotFoundError(
                 f"Model not found at {model_path}. "
@@ -60,49 +96,95 @@ class MLDetector(Detector):
         self.severity = severity
         self.model_path = model_path
 
+        self.window_ns   = window_ns
+        self.threshold_n = threshold_n
+        self._anomaly_window: deque = deque()
+        self._correlated_windows: set = set()
+        self._first_real_ts: int = 0  # anchor for ts==0 batches
+
     def _features_to_vector(self, features: Dict[str, Any]) -> np.ndarray:
-        """Extract numeric feature vector in the same order used at training."""
         vec = [int(features[f]) for f in self.feature_names]
         return np.array(vec, dtype=np.int64).reshape(1, -1)
 
-    def detect(self, features: Dict[str, Any], batch) -> List[Alert]:
-        """
-        Predict on a single batch.
-        Returns one alert if the model flags this batch as anomalous.
-        """
-        X = self._features_to_vector(features)
+    def _effective_ts(self, ts: int) -> int:
+        """Treat ts==0 as 'before the start of real time' anchored at 0."""
+        if ts == 0:
+            return 0
+        if self._first_real_ts == 0:
+            self._first_real_ts = ts
+        return ts
 
-        # IF returns -1 for anomaly, +1 for normal
+    def _prune_window(self, current_ts: int):
+        """Drop anomalies older than window_ns from the front of the deque."""
+        if current_ts == 0:
+            return  # cannot prune meaningfully without a real anchor
+        while self._anomaly_window and \
+              (current_ts - self._anomaly_window[0][0]) > self.window_ns:
+            self._anomaly_window.popleft()
+
+    def _window_key(self, ts: int) -> int:
+        """Stable identifier for the window that ts belongs to."""
+        if ts == 0:
+            return 0   # implicit window 0
+        return ts // self.window_ns
+
+    def detect(self, features: Dict[str, Any], batch) -> List[Alert]:
+        X = self._features_to_vector(features)
+        raw_ts = features['kernel_ts']
+        ts = self._effective_ts(raw_ts)
+        batch_idx = features['batch_index']
+
         prediction = self.model.predict(X)[0]
-        if prediction != -1:
+        is_anomaly = (prediction == -1)
+
+        if not is_anomaly:
+            self._prune_window(ts)
             return []
 
-        # Compute anomaly score (more negative = more anomalous)
         score = float(-self.model.score_samples(X)[0])
 
-        # Identify top contributing features for explainability
-        # (highest-value count features in this batch)
-        count_features = {
-            k: features[k] for k in self.feature_names
-            if k.startswith('count_') and features[k] > 0
-        }
-        top_counts = sorted(count_features.items(),
-                            key=lambda x: x[1], reverse=True)[:5]
+        self._anomaly_window.append((ts, batch_idx, score))
+        self._prune_window(ts)
+
+        if len(self._anomaly_window) < self.threshold_n:
+            return []
+
+        key = self._window_key(ts)
+        if key in self._correlated_windows:
+            return []
+        self._correlated_windows.add(key)
+
+        anomaly_count = len(self._anomaly_window)
+        window_scores = [a[2] for a in self._anomaly_window]
+        window_batch_indices = [a[1] for a in self._anomaly_window]
+        max_score = max(window_scores)
+        avg_score = sum(window_scores) / len(window_scores)
 
         return [Alert(
             rule_name='ML_ISOLATION_FOREST',
             severity=self.severity,
-            batch_index=features['batch_index'],
-            kernel_ts=features['kernel_ts'],
-            description=(f"Anomalous batch detected by Isolation Forest "
-                        f"(score={score:.3f}, threshold-based)"),
+            batch_index=batch_idx,
+            kernel_ts=raw_ts,
+            description=(f"Anomalous activity window: {anomaly_count} anomalies "
+                        f"in {self.window_ns / 1e9:.0f}s "
+                        f"(threshold={self.threshold_n}, "
+                        f"correlated to 1 alert)"),
             evidence={
-                'anomaly_score': round(score, 4),
+                'anomalies_in_window': anomaly_count,
+                'window_size_seconds': self.window_ns / 1e9,
+                'threshold': self.threshold_n,
+                'max_anomaly_score': round(max_score, 4),
+                'avg_anomaly_score': round(avg_score, 4),
+                'first_batch_idx': window_batch_indices[0],
+                'last_batch_idx': window_batch_indices[-1],
                 'unique_pids': features['unique_pids'],
-                'unique_paths': features['unique_paths'],
-                'total_syscalls': features['total_syscalls'],
-                'top_syscall_counts': dict(top_counts),
                 'sensitive_path_access': features['sensitive_path_access'],
                 'log_path_access': features['log_path_access'],
             },
         )]
+
+    def reset(self):
+        """Reset windowing state — call between independent logs in batch evaluation."""
+        self._anomaly_window.clear()
+        self._correlated_windows.clear()
+        self._first_real_ts = 0
