@@ -3,7 +3,7 @@ train_evaluate.py
 Trains an Isolation Forest on normal-only data, evaluates on all data.
 
 Approach: Unsupervised anomaly detection (per co-supervisor guidance).
-  1. Train on normal_baseline batches ONLY (no attack labels used)
+  1. Train on normal_dataset batches ONLY (no attack labels used)
   2. Predict on entire dataset
   3. Compare predictions to ground-truth labels
   4. Compute precision, recall, F1, and per-attack-type breakdown
@@ -131,7 +131,7 @@ def write_report(metrics, X_train_size, contamination, elapsed):
 
 ## Training
 - **Algorithm**: Isolation Forest (unsupervised)
-- **Training data**: {X_train_size:,} normal-baseline batches (label=0)
+- **Training data**: {X_train_size:,} normal-dataset batches (label=0)
 - **Test data**: All batches (normal + attack)
 - **Contamination parameter**: {contamination}
 - **Total evaluation time**: {elapsed:.1f}s
@@ -157,7 +157,7 @@ def write_report(metrics, X_train_size, contamination, elapsed):
 - **False Negatives** : {metrics['fn']:,}
 - **True Positives**  : {metrics['tp']:,}
 
-## False Positive Rate on Normal Baseline
+## False Positive Rate on Normal Dataset
 
 """
     normal_stats = pt.get('normal', {})
@@ -198,9 +198,9 @@ caught at the run level. See `compare_rule_vs_ml.py` for run-level analysis.
 
 ## Comparison to Rule-Based Detection
 
-The rule-based detector (v3) achieves 0 FP on the 27,549-batch desktop baseline.
+The rule-based detector (v3) achieves 0 FP on the 27,549-batch desktop dataset.
 Isolation Forest evaluation above reports FP rate on a combined 44,501 normal
-batches (both standard Nitro and Nitro-R baselines).
+batches (both standard Nitro and Nitro-R datasets).
 
 See `compare_rule_vs_ml.py` for a direct side-by-side comparison.
 """

@@ -31,7 +31,7 @@ Not committed to git due to size (7.3GB total).
 
 ## Labels
 All files in `<attack_type>/` subdirectories: ATTACK (label=1)
-Corresponding normal data: `logs/normal_baseline_15min.txt` (label=0)
+Corresponding normal data: `logs/normal_dataset_15min.txt` (label=0)
 
 ## Statistics
 

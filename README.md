@@ -41,7 +41,7 @@ nitro_detector/
 ## Usage
 ```bash
 # Run against a log file
-python3 pipeline.py logs/normal_baseline.log
+python3 pipeline.py logs/normal_dataset.log
 
 # Run full evaluation
 python3 run_evaluation.py
@@ -55,7 +55,7 @@ python3 daemon.py /tmp/nitro_live.txt
 - [x] Log parser (all 20+ Nitro field types)
 - [x] Feature extractor (syscall variant merging)
 - [x] 5 detection rules, MITRE ATT&CK mapped
-- [x] 0 false positives on 9,115-batch normal baseline
+- [x] 0 false positives on 9,115-batch normal dataset
 - [x] Real-time daemon tested live
 - [ ] ML phase (Isolation Forest, One-Class SVM) — Month 2
 - [ ] Deployment comparison (userspace vs in-kernel) — Month 3

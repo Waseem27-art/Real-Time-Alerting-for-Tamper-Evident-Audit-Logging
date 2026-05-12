@@ -17,8 +17,8 @@ Window size: 1 minute (60,000,000,000 ns)
 
 | Dataset | Windows | False Positives | FP Rate |
 |---|---|---|---|
-| normal_baseline_15min.txt | 17 | 4 | 23.5% |
-| normal_baseline_nitro_r_15min.txt | 24 | 0 | 0.0% |
+| normal_dataset_15min.txt | 17 | 4 | 23.5% |
+| normal_dataset_nitro_r_15min.txt | 24 | 0 | 0.0% |
 | **Total** | **41** | **4** | **9.8%** |
 
 ## Comparison to Attack Run-Level Detection

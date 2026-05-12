@@ -8,8 +8,8 @@ Your co-supervisor raised this exact question: "Can you see whether they
 are actually different?"
 
 Usage:
-    python3 feasibility_check.py logs/normal_baseline.log logs/attack_mass_delete.log
-    python3 feasibility_check.py logs/normal_baseline.log logs/a1.log logs/a2.log
+    python3 feasibility_check.py logs/normal_dataset.log logs/attack_mass_delete.log
+    python3 feasibility_check.py logs/normal_dataset.log logs/a1.log logs/a2.log
 """
 
 import sys
@@ -134,7 +134,7 @@ def print_comparison(summaries: list):
 def main():
     if len(sys.argv) < 3:
         print("Usage: python3 feasibility_check.py <normal_log> <attack_log1> [...]")
-        print("Example: python3 feasibility_check.py logs/normal_baseline.log "
+        print("Example: python3 feasibility_check.py logs/normal_dataset.log "
               "logs/attack_mass_delete.log")
         sys.exit(1)
 

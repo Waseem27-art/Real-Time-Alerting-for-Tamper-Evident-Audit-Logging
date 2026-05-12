@@ -39,8 +39,8 @@ NUMERIC_FEATURES = [
 ]
 
 NORMAL_DATASETS = [
-    'normal_baseline_15min.txt',
-    'normal_baseline_nitro_r_15min.txt',
+    'normal_dataset_15min.txt',
+    'normal_dataset_nitro_r_15min.txt',
 ]
 
 # 1-minute windows expressed in kernel timestamp nanoseconds

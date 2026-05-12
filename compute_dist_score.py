@@ -68,7 +68,7 @@ def compute_score(normal_path, attack_path, method='binary'):
 
 # ── Main ──────────────────────────────────────────────────────────────────────
 
-NORMAL = 'logs/normal_baseline.log'
+NORMAL = 'logs/normal_dataset.log'
 
 ATTACKS = [
     ('Credential + Execve Burst', 'logs/live_attack.txt'),
@@ -109,4 +109,4 @@ print(f"  (e.g. count_execve=233 vs 5), not in new syscall types.")
 print(f"  Threshold-binarised score better reflects actual separability")
 print(f"  by asking: does this feature EXCEED its detection threshold?")
 print(f"  A score of 1.0 means no threshold-exceeding feature in the")
-print(f"  attack log ever appears in the normal baseline — perfect signal.")
+print(f"  attack log ever appears in the normal dataset — perfect signal.")

@@ -21,7 +21,7 @@ from log_parser import Batch
 
 # Sensitive paths that should almost never appear in normal activity
 # NOTE: /etc/passwd intentionally omitted — UID→name resolution is common
-# in normal processes (ls, ps, syslog, etc.) and appeared 4x in our baseline.
+# in normal processes (ls, ps, syslog, etc.) and appeared 4x in our dataset.
 SENSITIVE_PATHS = [
     '/etc/shadow', '/etc/sudoers',
     '/root/', '/.ssh/', '/etc/cron',

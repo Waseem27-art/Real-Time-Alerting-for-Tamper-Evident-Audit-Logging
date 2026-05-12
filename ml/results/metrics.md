@@ -2,7 +2,7 @@
 
 ## Training
 - **Algorithm**: Isolation Forest (unsupervised)
-- **Training data**: 35,600 normal-baseline batches (label=0)
+- **Training data**: 35,600 normal-dataset batches (label=0)
 - **Test data**: All batches (normal + attack)
 - **Contamination parameter**: 0.01
 - **Total evaluation time**: 13.2s
@@ -28,7 +28,7 @@
 - **False Negatives** : 1,207,183
 - **True Positives**  : 68,633
 
-## False Positive Rate on Normal Baseline
+## False Positive Rate on Normal Dataset
 
 | Metric | Value |
 |---|---|
@@ -63,8 +63,8 @@ caught at the run level. See `compare_rule_vs_ml.py` for run-level analysis.
 
 ## Comparison to Rule-Based Detection
 
-The rule-based detector (v3) achieves 0 FP on the 27,549-batch desktop baseline.
+The rule-based detector (v3) achieves 0 FP on the 27,549-batch desktop dataset.
 Isolation Forest evaluation above reports FP rate on a combined 44,501 normal
-batches (both standard Nitro and Nitro-R baselines).
+batches (both standard Nitro and Nitro-R datasets).
 
 See `compare_rule_vs_ml.py` for a direct side-by-side comparison.

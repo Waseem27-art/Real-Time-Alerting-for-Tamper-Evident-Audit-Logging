@@ -50,4 +50,4 @@ Interpretation:
   Threshold-binarised score better reflects actual separability
   by asking: does this feature EXCEED its detection threshold?
   A score of 1.0 means no threshold-exceeding feature in the
-  attack log ever appears in the normal baseline — perfect signal.
+  attack log ever appears in the normal dataset — perfect signal.

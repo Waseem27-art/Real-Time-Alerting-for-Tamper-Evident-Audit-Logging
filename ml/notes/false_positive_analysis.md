@@ -8,11 +8,11 @@
 ## The Issue
 
 Initial ML detector configuration with `contamination=0.01` produces excessive
-batch-level false positives on normal baseline data:
+batch-level false positives on normal dataset data:
 
 | Test | Normal Batches | ML Alerts | FP Rate |
 |---|---|---|---|
-| `normal_baseline_15min.txt` | 27,549 | 452 | 1.64% |
+| `normal_dataset_15min.txt` | 27,549 | 452 | 1.64% |
 
 The slight excess over the configured 1% comes from the test data containing
 the 80% used for training plus the 20% held out.

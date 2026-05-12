@@ -21,7 +21,7 @@ from rule_detector import RuleBasedDetector
 def run_all(log_files: dict):
     """
     log_files: dict of {label: filepath}
-    e.g. {'Normal': 'logs/normal_baseline.log', 'Mass Delete': 'logs/attack_mass_delete.log'}
+    e.g. {'Normal': 'logs/normal_dataset.log', 'Mass Delete': 'logs/attack_mass_delete.log'}
     """
     results = {}
 
@@ -66,11 +66,11 @@ def run_all(log_files: dict):
     print()
 
     # Verdict
-    normal_key = next((k for k in results if 'normal' in k.lower() or 'baseline' in k.lower()), None)
+    normal_key = next((k for k in results if 'normal' in k.lower() or 'dataset' in k.lower()), None)
     if normal_key:
         normal_count = results[normal_key]['count']
         attack_results = {k: v for k, v in results.items() if k != normal_key}
-        print(f"Normal baseline alerts: {normal_count}")
+        print(f"Normal dataset alerts: {normal_count}")
         for label, r in attack_results.items():
             detection = "✓ DETECTED" if r['count'] > normal_count else "✗ NOT DETECTED"
             print(f"  {label}: {r['count']} alerts — {detection}")
@@ -82,10 +82,10 @@ def run_all(log_files: dict):
 if __name__ == '__main__':
     # Edit these paths to match your actual log files on the VM
     log_files = {
-        'Normal Baseline'  : 'logs/normal_baseline.log',
+        'Normal Dataset'  : 'logs/normal_dataset.log',
         'execessive burst and credential access' : 'logs/live_attack.txt',
         'Mass Deletion'     : 'logs/attack_mass_delete3.txt',
-        'Normal Baseline Nitro-R' :  'logs/normal_baseline_nitro_r.log'
+        'Normal Dataset Nitro-R' :  'logs/normal_dataset_nitro_r.log'
         # Add content-level attack logs as you generate them:
         # 'Mass Deletion'  : 'logs/attack_mass_delete.log',
         # 'Credential Dump': 'logs/attack_shadow_read.log',

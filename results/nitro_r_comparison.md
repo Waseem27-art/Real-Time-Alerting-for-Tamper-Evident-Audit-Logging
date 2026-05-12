@@ -3,7 +3,7 @@
 ## Batch Volume Reduction
 | Log | Nitro (standard) | Nitro-R | Reduction |
 |---|---|---|---|
-| Normal baseline | 9,115 batches | 2,434 batches | 73% |
+| Normal dataset | 9,115 batches | 2,434 batches | 73% |
 | Mass deletion | 1,916 batches | 274 batches | 86% |
 | Credential + burst | 1,516 batches | 427 batches | 72% |
 

@@ -92,7 +92,7 @@ def main():
         print(f"{atype:20s} {runs:>6d} {int(detected):>10d} "
               f"{int(missed):>8d} {rate:>7.2f}% {avg_flags:>11.1f}")
 
-    # ── Normal baselines: false positive runs ────────────────────
+    # ── Normal datasets: false positive runs ────────────────────
     # Since we don't have "run_id" for normal (it's just the file),
     # we already saw it in the summary above.
 

@@ -3,7 +3,7 @@ build_dataset.py
 Parses all collected logs into a single labelled feature matrix.
 
 Labels:
-  0 = normal (from normal_baseline_15min.txt)
+  0 = normal (from normal_dataset_15min.txt)
   1 = attack (all batches from logs/attack_data/<type>/*.txt)
 
 Output: ml/results/dataset.npz with arrays:
@@ -48,8 +48,8 @@ NUMERIC_FEATURES = [
 ]
 
 NORMAL_LOGS = [
-    'normal_baseline_15min.txt',
-    'normal_baseline_nitro_r_15min.txt',
+    'normal_dataset_15min.txt',
+    'normal_dataset_nitro_r_15min.txt',
 ]
 
 ATTACK_TYPES = [
@@ -87,7 +87,7 @@ def main():
 
     all_X, all_y, all_type, all_run = [], [], [], []
 
-    # ── Normal baselines ─────────────────────────────────────────
+    # ── Normal datasets ─────────────────────────────────────────
     for normal_log in NORMAL_LOGS:
         path = os.path.join(LOGS_DIR, normal_log)
         if not os.path.exists(path):

@@ -35,11 +35,11 @@ logs/spot_check.txt
 logs/test_r*.txt
 logs/testt_*.txt
 
-# Large baseline files (kept locally, too big for GitHub)
-logs/normal_baseline_15min.txt
-logs/normal_baseline_nitro_r_15min.txt
-logs/normal_baseline.log
-logs/normal_baseline_nitro_r.log
+# Large dataset files (kept locally, too big for GitHub)
+logs/normal_dataset_15min.txt
+logs/normal_dataset_nitro_r_15min.txt
+logs/normal_dataset.log
+logs/normal_dataset_nitro_r.log
 logs/attack_mass_delete*
 logs/attack_killchain.txt
 logs/attack_privesc.txt

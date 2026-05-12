@@ -34,7 +34,7 @@ ATTACK_TYPES = [
     'mass_delete', 'credential_dump', 'ssh_bruteforce',
     'sensitive_enum', 'reverse_shell', 'nmap_recon', 'kill_chain',
 ]
-NORMAL_LOGS = ['normal_baseline_15min.txt', 'normal_baseline_nitro_r_15min.txt']
+NORMAL_LOGS = ['normal_dataset_15min.txt', 'normal_dataset_nitro_r_15min.txt']
 MODES = ['rules', 'ml-only', 'ensemble', 'tiered']
 
 
@@ -64,7 +64,7 @@ def main():
     rows = []
     overall_start = time.time()
 
-    # ── Normal baselines ─────────────────────────────────────────
+    # ── Normal datasets ─────────────────────────────────────────
     for normal_log in NORMAL_LOGS:
         path = os.path.join(LOGS_DIR, normal_log)
         if not os.path.exists(path):
@@ -160,7 +160,7 @@ def main():
     md = "# Detection Mode Comparison\n\n"
     md += "## Setup\n"
     md += f"- 700 attack runs (100 each × 7 attack types)\n"
-    md += f"- 2 normal baselines (44,501 batches total)\n"
+    md += f"- 2 normal datasets (44,501 batches total)\n"
     md += f"- 4 detection modes evaluated per log\n"
     md += f"- Total pipeline runs: {len(df):,}\n"
     md += f"- Total time: {total_elapsed/60:.1f} minutes\n\n"
@@ -182,8 +182,8 @@ def main():
             row += f" {v:.0f}% |"
         md += row + "\n"
 
-    md += "\n## False Alerts on Normal Baselines\n\n"
-    md += "(Total alert count across both normal baseline logs combined; "
+    md += "\n## False Alerts on Normal Datasets\n\n"
+    md += "(Total alert count across both normal dataset logs combined; "
     md += "44,501 batches total. Any alert on normal data is a false positive.)\n\n"
     md += "| Mode | Total FP Alerts | Rule FPs | ML FPs |\n"
     md += "|---|---|---|---|\n"

@@ -148,7 +148,7 @@ def main():
             row += f" {r.get('rate', 0):.0f}% |"
         md += row + "\n"
 
-    md += "\n## False Positive Rate on Normal Baseline\n\n"
+    md += "\n## False Positive Rate on Normal Dataset\n\n"
     md += "| Contamination | FP count | Normal total | FP rate |\n"
     md += "|---|---|---|---|\n"
     for c in CONTAMINATION_VALUES:

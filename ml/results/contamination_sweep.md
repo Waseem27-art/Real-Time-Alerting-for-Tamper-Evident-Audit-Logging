@@ -18,7 +18,7 @@
 | nmap_recon | 100% | 100% | 50% |
 | kill_chain | 100% | 100% | 100% |
 
-## False Positive Rate on Normal Baseline
+## False Positive Rate on Normal Dataset
 
 | Contamination | FP count | Normal total | FP rate |
 |---|---|---|---|

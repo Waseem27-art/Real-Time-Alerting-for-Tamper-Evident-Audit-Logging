@@ -2,7 +2,7 @@
 
 ## Setup
 - 700 attack runs (100 each × 7 attack types)
-- 2 normal baselines (44,501 batches total)
+- 2 normal datasets (44,501 batches total)
 - 4 detection modes evaluated per log
 - Total pipeline runs: 2,808
 - Total time: 1390.0 minutes
@@ -19,9 +19,9 @@
 | nmap_recon | 100% | 100% | 100% | 100% |
 | kill_chain | 100% | 100% | 100% | 100% |
 
-## False Alerts on Normal Baselines
+## False Alerts on Normal Datasets
 
-(Total alert count across both normal baseline logs combined; 44,501 batches total. Any alert on normal data is a false positive.)
+(Total alert count across both normal dataset logs combined; 44,501 batches total. Any alert on normal data is a false positive.)
 
 | Mode | Total FP Alerts | Rule FPs | ML FPs |
 |---|---|---|---|
