@@ -46,3 +46,7 @@ logs/attack_privesc.txt
 logs/attack_ptrace.txt
 logs/live_attack.txt
 debug_detector.py
+
+# Generalization test datasets (large, kept locally only)
+logs/normal_dataset_fresh_30min.txt
+logs/normal_dataset_busy_30min.txt
