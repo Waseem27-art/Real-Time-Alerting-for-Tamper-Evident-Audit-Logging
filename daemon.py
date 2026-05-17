@@ -2,41 +2,47 @@
 daemon.py
 Real-time alerting daemon for Nitro audit logs.
 
-Tails the live Nitro output file and runs the detection pipeline
-as new batches arrive. Alerts are printed immediately.
+Tails the live Nitro output file and runs the detection pipeline as new
+batches arrive. Alerts are emitted to stdout (pretty, with colors) and
+to a JSONL file (machine-readable for post-experiment analysis).
 
 Usage:
     sudo python3 Nitro.py ... --output-file /tmp/nitro_live.txt &
-    python3 daemon.py /tmp/nitro_live.txt
+    python3 daemon.py /tmp/nitro_live.txt --mode tiered \\
+        --alerts-out /tmp/alerts.jsonl
 
-Architecture:
-    Nitro (kernel) → /tmp/nitro_live.txt → daemon.py → alerts
+Detection mode:
+    Default is 'tiered' (rules CRITICAL/HIGH + ML MEDIUM), matching the
+    architecture recommended at the April 24 supervisor meeting.
 
-Detection latency:
-    Nitro SGAP = 200ms (flush interval when idle)
-    Daemon poll = 100ms
+Latency budget:
+    Nitro SGAP   = 200ms (flush interval when idle)
+    Daemon poll  = 100ms
     Worst case end-to-end: ~300ms from syscall to alert
 """
 
 import sys
 import os
-import time
 import re
+import time
+import json
 import signal
-from collections import deque
+import argparse
 from datetime import datetime
+from dataclasses import asdict
 
 # Add our modules to path
+sys.path.insert(0, os.path.dirname(__file__))
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), 'parser'))
-sys.path.insert(0, os.path.join(os.path.dirname(__file__), 'rules'))
 
 from log_parser import _parse_single_batch
 from feature_extractor import extract_features
-from pipeline import DetectionPipeline, Alert
-from rule_detector import RuleBasedDetector
+from pipeline import Alert, load_detectors
 
 
-POLL_INTERVAL = 0.1       # seconds between file checks (100ms)
+POLL_INTERVAL = 0.1       # 100ms — fast enough to keep up with Nitro's 200ms sgap
+READ_CHUNK    = 131072    # 128KB per read
+
 SEVERITY_COLORS = {
     'CRITICAL': '\033[91m',  # red
     'HIGH':     '\033[93m',  # yellow
@@ -46,8 +52,8 @@ SEVERITY_COLORS = {
 RESET = '\033[0m'
 
 
-def print_alert(alert: Alert):
-    """Print a formatted alert to stdout."""
+def print_alert_pretty(alert: Alert):
+    """Print a formatted alert to stdout with colors."""
     color = SEVERITY_COLORS.get(alert.severity, '')
     ts_sec = alert.kernel_ts / 1e9
     wall = datetime.now().strftime('%H:%M:%S.%f')[:12]
@@ -59,42 +65,57 @@ def print_alert(alert: Alert):
     print(f"  Evidence    : {alert.evidence}")
 
 
-def tail_and_detect(log_filepath: str):
-    """
-    Tail a live Nitro log file and run detection on each new complete batch.
+def write_alert_jsonl(alert: Alert, fh):
+    """Append one alert as a JSON line to the output file."""
+    record = {
+        'wall_ts':     time.time(),
+        'kernel_ts':   alert.kernel_ts,
+        'severity':    alert.severity,
+        'rule_name':   alert.rule_name,
+        'batch_index': alert.batch_index,
+        'description': alert.description,
+        'evidence':    alert.evidence,
+    }
+    fh.write(json.dumps(record) + '\n')
+    fh.flush()  # critical: ensure each alert is on disk immediately
 
-    Strategy:
-    - Read new content into a buffer
-    - Split on LOG_MESSAGE boundaries
-    - Process all complete batches (all but the last fragment, which may be incomplete)
-    - Keep the last fragment for the next poll cycle
+
+def tail_and_detect(log_filepath, mode, alerts_out):
     """
-    detector = RuleBasedDetector()
+    Tail a live Nitro log file and run the configured detectors on each
+    complete batch. Stream alerts to stdout and (optionally) to a JSONL file.
+    """
+    detectors = load_detectors(mode)
+    print(f"[Daemon] Mode: {mode}")
+    print(f"[Daemon] Detectors: {[d.name for d in detectors]}")
+    print(f"[Daemon] Watching: {log_filepath}")
+    print(f"[Daemon] Poll interval: {POLL_INTERVAL*1000:.0f}ms")
+    if alerts_out:
+        print(f"[Daemon] Alerts JSONL: {alerts_out}")
+    print(f"[Daemon] Waiting for Nitro output... (Ctrl+C to stop)\n")
+
     batch_index = 0
     buffer = ""
     alert_count = 0
 
-    print(f"[Daemon] Starting. Watching: {log_filepath}")
-    print(f"[Daemon] Poll interval: {POLL_INTERVAL*1000:.0f}ms")
-    print(f"[Daemon] Waiting for Nitro output...\n")
+    jsonl_fh = open(alerts_out, 'a') if alerts_out else None
 
-    # Open file and seek to end (don't process historical data)
+    # Open log file and seek to end so we don't replay historical data
     with open(log_filepath, 'r', errors='replace') as f:
-        f.seek(0, 2)  # seek to end of file
+        f.seek(0, 2)
 
         while True:
-            chunk = f.read(131072)  # 128KB chunks
+            chunk = f.read(READ_CHUNK)
 
             if chunk:
                 buffer += chunk
 
-                # Split on LOG_MESSAGE boundaries
-                # All parts except the last are complete batches
+                # Split on LOG_MESSAGE boundaries.
+                # All parts except the last are complete batches; the last
+                # may be a partial batch still being written.
                 parts = re.split(r'(?=LOG_MESSAGE)', buffer)
-
-                # Process all complete batches (everything but the last fragment)
                 complete_parts = parts[:-1]
-                buffer = parts[-1]  # keep last (possibly incomplete) for next cycle
+                buffer = parts[-1]
 
                 for raw in complete_parts:
                     raw = raw.strip()
@@ -104,42 +125,49 @@ def tail_and_detect(log_filepath: str):
                     batch = _parse_single_batch(raw, batch_index)
                     if batch is None:
                         continue
-
                     batch_index += 1
+                    if batch_index % 100 == 0:
                     features = extract_features(batch)
-                    alerts = detector.detect(features, batch)
 
-                    for alert in alerts:
-                        alert_count += 1
-                        print_alert(alert)
+                    for detector in detectors:
+                        new_alerts = detector.detect(features, batch)
+                        for alert in new_alerts:
+                            alert_count += 1
+                            print_alert_pretty(alert)
+                            if jsonl_fh:
+                                write_alert_jsonl(alert, jsonl_fh)
 
             else:
+                # Reset Python text-mode EOF cache so next read sees appended data
+                f.seek(f.tell())
                 time.sleep(POLL_INTERVAL)
 
 
 def main():
-    if len(sys.argv) < 2:
-        print("Usage: python3 daemon.py <nitro_output_file>")
-        print("Example: python3 daemon.py /tmp/nitro_live.txt")
-        sys.exit(1)
+    ap = argparse.ArgumentParser(description='NitroWatch real-time daemon')
+    ap.add_argument('logfile', help='Live Nitro output file to tail')
+    ap.add_argument('--mode',
+                    choices=['tiered', 'ensemble', 'ml-only', 'rules'],
+                    default='tiered',
+                    help='Detection mode (default: tiered)')
+    ap.add_argument('--alerts-out',
+                    default=None,
+                    help='Path to append alerts as JSONL (e.g. /tmp/alerts.jsonl). '
+                         'Highly recommended for post-experiment analysis.')
+    args = ap.parse_args()
 
-    log_filepath = sys.argv[1]
-
-    # Wait for file to exist (Nitro may not have started yet)
-    if not os.path.exists(log_filepath):
-        print(f"[Daemon] Waiting for {log_filepath} to be created...")
-        while not os.path.exists(log_filepath):
+    if not os.path.exists(args.logfile):
+        print(f"[Daemon] Waiting for {args.logfile} to be created...")
+        while not os.path.exists(args.logfile):
             time.sleep(0.5)
         print(f"[Daemon] File found. Starting watch.")
 
-    # Graceful shutdown on Ctrl+C
     def handle_sigint(*_):
         print(f"\n[Daemon] Shutting down.")
         sys.exit(0)
-
     signal.signal(signal.SIGINT, handle_sigint)
 
-    tail_and_detect(log_filepath)
+    tail_and_detect(args.logfile, args.mode, args.alerts_out)
 
 
 if __name__ == '__main__':

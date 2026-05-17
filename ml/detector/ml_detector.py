@@ -100,6 +100,13 @@ class MLDetector(Detector):
         self.threshold_n = threshold_n
         self._anomaly_window: deque = deque()
         self._correlated_windows: set = set()
+        # FIFO eviction order for the correlated_windows set (long-running daemon
+        # safety — prevents unbounded memory growth). 1000 = ~16 hours of distinct
+        # 60s windows at one alert per window.
+        # TODO: verify the 1000 cap is appropriate in practice (revisit after the
+        # realistic mixed-traffic evaluation).
+        self._correlated_windows_order: deque = deque()
+        self._max_correlated_windows: int = 1000
         self._first_real_ts: int = 0  # anchor for ts==0 batches
 
     def _features_to_vector(self, features: Dict[str, Any]) -> np.ndarray:
@@ -150,10 +157,15 @@ class MLDetector(Detector):
             return []
 
         key = self._window_key(ts)
+        
         if key in self._correlated_windows:
             return []
+        # Bounded add — evict oldest if at capacity
+        if len(self._correlated_windows) >= self._max_correlated_windows:
+            old_key = self._correlated_windows_order.popleft()
+            self._correlated_windows.discard(old_key)
         self._correlated_windows.add(key)
-
+        self._correlated_windows_order.append(key)
         anomaly_count = len(self._anomaly_window)
         window_scores = [a[2] for a in self._anomaly_window]
         window_batch_indices = [a[1] for a in self._anomaly_window]
@@ -187,4 +199,5 @@ class MLDetector(Detector):
         """Reset windowing state — call between independent logs in batch evaluation."""
         self._anomaly_window.clear()
         self._correlated_windows.clear()
+        self._correlated_windows_order.clear()
         self._first_real_ts = 0
