@@ -1,0 +1,27 @@
+======================================================================
+REALISTIC EVALUATION — POST-EXPERIMENT ANALYSIS
+======================================================================
+Alerts file:       /tmp/alerts.jsonl  (1 alerts)
+Ground truth file: /tmp/ground_truth.jsonl  (2 events)
+
+Found 1 completed attack episode(s):
+
+----------------------------------------------------------------------
+Attack: nmap_recon
+  Window: 21:38:53 → 21:39:00  (6.8s)
+  ✓ DETECTED
+  First alert: 21:38:59.209
+  Time to detect: 5.57s
+  Total alerts during/after attack (1):
+    [HIGH] R03_SENSITIVE_ENUMERATION at +5.57s — Sensitive file enumeration: 11 recon-interesting /etc/ paths
+
+----------------------------------------------------------------------
+FALSE ALERTS (alerts outside any attack window + grace)
+----------------------------------------------------------------------
+None.
+
+======================================================================
+SUMMARY
+======================================================================
+Attacks detected: 1/1
+False alerts:     0
