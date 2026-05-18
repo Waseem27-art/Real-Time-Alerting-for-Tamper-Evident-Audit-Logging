@@ -1,0 +1,2 @@
+{"event":"attack_start","type":"mass_delete","wall_ts":1779067426.774140417,"host":"kali","victim_ip":"192.168.122.221"}
+{"event":"attack_end","type":"mass_delete","wall_ts":1779067427.731957719,"host":"kali","exit":0}

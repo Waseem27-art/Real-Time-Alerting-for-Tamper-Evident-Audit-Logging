@@ -1,0 +1,31 @@
+======================================================================
+REALISTIC EVALUATION — POST-EXPERIMENT ANALYSIS
+======================================================================
+Alerts file:       /tmp/alerts.jsonl  (5 alerts)
+Ground truth file: /tmp/ground_truth.jsonl  (2 events)
+
+Found 1 completed attack episode(s):
+
+----------------------------------------------------------------------
+Attack: mass_delete
+  Window: 03:23:46 → 03:23:47  (1.0s)
+  ✓ DETECTED
+  First alert: 03:23:47.506
+  Time to detect: 0.73s
+  Total alerts during/after attack (4):
+    [HIGH] R02_CREDENTIAL_ACCESS at +0.73s — Access to credential file: /etc/shadow
+    [HIGH] R03_SENSITIVE_ENUMERATION at +0.73s — Sensitive file enumeration: 11 recon-interesting /etc/ paths
+    [HIGH] R02_CREDENTIAL_ACCESS at +5.28s — Access to credential file: /etc/shadow
+    [CRITICAL] R01_MASS_DELETION at +6.06s — Mass file deletion: 50 unlink/unlinkat calls on non-benign p
+
+----------------------------------------------------------------------
+FALSE ALERTS (alerts outside any attack window + grace)
+----------------------------------------------------------------------
+Count: 1
+  03:37:42.502  [HIGH] R02_CREDENTIAL_ACCESS — Access to credential file: /etc/shadow
+
+======================================================================
+SUMMARY
+======================================================================
+Attacks detected: 1/1
+False alerts:     1
