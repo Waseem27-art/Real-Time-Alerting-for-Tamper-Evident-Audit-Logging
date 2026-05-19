@@ -126,7 +126,6 @@ def tail_and_detect(log_filepath, mode, alerts_out):
                     if batch is None:
                         continue
                     batch_index += 1
-                    if batch_index % 100 == 0:
                     features = extract_features(batch)
 
                     for detector in detectors:
