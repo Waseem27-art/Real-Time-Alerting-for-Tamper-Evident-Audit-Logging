@@ -36,7 +36,7 @@ nitro_detector/
 | R02_CREDENTIAL_ACCESS | Any access to /etc/shadow, /etc/sudoers | HIGH | T1003 |
 | R03_EXECVE_BURST | >5 execve in 2s window | HIGH | T1059 |
 | R04_MASS_CHMOD | >10 chmod on non-benign paths | MEDIUM | T1222 |
-| R06_PTRACE_DETECTED | Any ptrace call | LOW | T1055 |
+| R05_PTRACE_DETECTED | Any ptrace call | LOW | T1055 |
 
 ## Usage
 ```bash

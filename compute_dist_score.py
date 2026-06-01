@@ -18,7 +18,7 @@ THRESHOLDS = {
     'count_execve':           5,   # R03 trigger
     'count_chmod':           10,   # R04 trigger
     'sensitive_path_access':  0,   # R02 — any access counts
-    'count_ptrace':           0,   # R06 — any ptrace counts
+    'count_ptrace':           0,   # R05 — any ptrace counts
 }
 
 def get_binary_features(log_path):

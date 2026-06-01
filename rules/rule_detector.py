@@ -63,7 +63,15 @@ class RuleBasedDetector(Detector):
         '/etc/modules',
     )
     # ─────────────────────────────────────────────────────────────────
-    def __init__(self):
+    def __init__(self, enabled_rules=None):
+        """
+        enabled_rules: iterable of rule IDs to enable, e.g. ['R01', 'R02'].
+                       Default (None) enables all rules — backward compatible.
+        """
+        if enabled_rules is None:
+            self._enabled_rules = {'R01', 'R02', 'R03', 'R04', 'R05'}
+        else:
+            self._enabled_rules = set(enabled_rules)
         self._r02_seen_pids: set = set()
         self._r02_first_ts: int = 0
         self._unlink_window: deque = deque()
@@ -81,11 +89,16 @@ class RuleBasedDetector(Detector):
 
     def detect(self, features: dict, batch) -> List[Alert]:
         alerts: List[Alert] = []
-        alerts.extend(self._r01_mass_deletion(features, batch))
-        alerts.extend(self._r02_credential_access(features, batch))
-        alerts.extend(self._r03_sensitive_enumeration(features, batch))  
-        alerts.extend(self._r04_mass_chmod(features, batch))
-        alerts.extend(self._r06_ptrace(features, batch))
+        if 'R01' in self._enabled_rules:
+            alerts.extend(self._r01_mass_deletion(features, batch))
+        if 'R02' in self._enabled_rules:
+            alerts.extend(self._r02_credential_access(features, batch))
+        if 'R03' in self._enabled_rules:
+            alerts.extend(self._r03_sensitive_enumeration(features, batch))
+        if 'R04' in self._enabled_rules:
+            alerts.extend(self._r04_mass_chmod(features, batch))
+        if 'R05' in self._enabled_rules:
+            alerts.extend(self._r05_ptrace(features, batch))
         return alerts
 
     def reset(self):
@@ -318,7 +331,7 @@ class RuleBasedDetector(Detector):
     # R05 — Ptrace Detected  (MITRE T1055)
     # ─────────────────────────────────────────────────────────────────
 
-    def _r06_ptrace(self, features: dict, batch) -> List[Alert]:
+    def _r05_ptrace(self, features: dict, batch) -> List[Alert]:
         """
         Trigger: any ptrace syscall.
         ptrace is absent from all normal workloads. Any occurrence is notable.
@@ -329,7 +342,7 @@ class RuleBasedDetector(Detector):
             return []
 
         return [Alert(
-            rule_name   = 'R06_PTRACE_DETECTED',
+            rule_name   = 'R05_PTRACE_DETECTED',
             severity    = 'LOW',
             batch_index = batch.batch_index,
             kernel_ts   = batch.kernel_ts,

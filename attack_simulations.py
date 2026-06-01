@@ -14,7 +14,7 @@ Attack types:
     r02       — credential access
     r03       — sensitive file enumeration (replaces execve burst)
     r04       — mass chmod
-    r06       — ptrace
+    r05       — ptrace
     killchain — r02 + r01 combined
     all       — run all with delays
 """
@@ -136,18 +136,18 @@ def r04_mass_chmod():
     print("[R04] Done — 15 files chmod'd")
 
 
-def r06_ptrace():
+def r05_ptrace():
     """
-    R06 — Ptrace Detected (MITRE T1055)
+    R05 — Ptrace Detected (MITRE T1055)
     Uses strace to trigger ptrace syscall.
     """
-    print("[R06] Ptrace starting...")
+    print("[R05] Ptrace starting...")
     subprocess.run(
         ['strace', '-e', 'trace=read', '-c', 'ls', '/tmp'],
         capture_output=True,
         timeout=10
     )
-    print("[R06] Done")
+    print("[R05] Done")
 
 
 def killchain():
@@ -179,7 +179,7 @@ def run_all():
         ("R02 Credential Access",        r02_credential_access),
         ("R03 Sensitive Enumeration",    r03_sensitive_enumeration),
         ("R04 Mass Chmod",               r04_mass_chmod),
-        ("R06 Ptrace",                   r06_ptrace),
+        ("R05 Ptrace",                   r05_ptrace),
     ]
 
     for name, func in attacks:
@@ -204,7 +204,7 @@ if __name__ == '__main__':
         'r02':       r02_credential_access,
         'r03':       r03_sensitive_enumeration,
         'r04':       r04_mass_chmod,
-        'r06':       r06_ptrace,
+        'r05':       r05_ptrace,
         'killchain': killchain,
         'all':       run_all,
     }
