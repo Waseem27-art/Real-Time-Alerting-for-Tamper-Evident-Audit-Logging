@@ -6,9 +6,15 @@ End-to-end two-stage detection on captured runs:
   Stage 1 (Isolation Forest): is this run an attack?  (anomaly gate)
   Stage 2 (Random Forest)   : if attack, which type?  (or UNKNOWN below tau)
 
---subset selects a capture-invariant feature representation (sum / sum_max / all),
-loading classifier_random_forest_<subset>.joblib + classifier_meta_<subset>.json.
-Default (no --subset) uses the original 72-feature classifier_random_forest.joblib.
+--subset selects a capture-invariant feature representation, loading
+classifier_random_forest_<subset>.joblib + classifier_meta_<subset>.json
+(tau is read from that metadata).
+
+The locked default is --subset sum: the 24 capture-invariant sum features
+(tau=0.40). Choices are sum / sum_max / all / max_mean; because argparse
+defaults to 'sum' and does not accept None, the legacy 72-feature branch in
+load_stage2() (classifier_random_forest.joblib, tau=0.5) is not reachable from
+the CLI and is retained only for reference.
 
 Usage:
   python3 eval/two_stage_pipeline.py --dir eval/fresh_verify/mass_delete/ --true-type mass_delete
