@@ -243,6 +243,21 @@ def main():
     os.makedirs(os.path.dirname(MANIFEST), exist_ok=True)
     manifest_rows = []
 
+    # ── Report collected types that Option C deliberately excludes ──
+    # ATTACK_TYPES drives the loop below, so any type present in the raw dataset
+    # but absent from that list is silently never visited. Surface it instead:
+    # nmap_recon is excluded by design (network recon emits only ~6 syscalls over
+    # ~6s — too little activity to characterise in the aggregate-feature
+    # representation over an L=12s window; a documented structural limitation of
+    # syscall-only detection). Reporting only — nothing here is added to the
+    # manifest, so the built dataset is unchanged.
+    if os.path.isdir(ATTACK_DATA_DIR):
+        on_disk = {d for d in os.listdir(ATTACK_DATA_DIR)
+                   if os.path.isdir(os.path.join(ATTACK_DATA_DIR, d))}
+        excluded = sorted(on_disk - set(ATTACK_TYPES))
+        for atype in excluded:
+            print(f"  NOTE: skipping {atype} (collected, but not in the Option C type set)")
+
     # ── Process attack runs ─────────────────────────────────────
     print("\n=== Building compressed attack runs ===")
     for atype in ATTACK_TYPES:
