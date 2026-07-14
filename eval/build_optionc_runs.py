@@ -6,11 +6,11 @@ For each attack log:
   2. Grep the eBPF log for the anchor marker path; extract its kernel_ts
   3. Convert wall_ts → kernel_ts via the anchor
   4. Extract batches in [attack_start - 2s, attack_end + 2s]
-  5. Pad symmetrically with surrounding batches to L=30s
+  5. Pad symmetrically with surrounding batches to L=12s
   6. Write compressed run to optionc_data/<type>/run_<N>.txt
 
 For each normal log:
-  Split into non-overlapping 30s windows, write each as a normal run.
+  Split into non-overlapping 12s windows, write each as a normal run.
 
 Outputs:
   eval/optionc_data/<type>/run_<N>.txt          (compressed attack runs)
@@ -41,7 +41,7 @@ OUTPUT_DIR = os.path.join(HERE, 'optionc_data')
 MANIFEST = os.path.join(HERE, 'results', 'optionc_manifest.csv')
 
 # Option C parameters
-L_NS = 12_000_000_000          # 30 seconds in nanoseconds
+L_NS = 12_000_000_000          # 12 seconds in nanoseconds (Option C window length)
 PADDING_NS = 2_000_000_000     # 2 seconds attack envelope on each side
 
 ATTACK_TYPES = [
@@ -170,7 +170,7 @@ def build_compressed_attack_run(log_path, gt_path):
     win_start = attack_start_kts - PADDING_NS
     win_end = attack_end_kts + PADDING_NS
 
-    # Pad to L=30s symmetrically if shorter
+    # Pad to L=12s symmetrically if shorter
     current_duration = win_end - win_start
     if current_duration < L_NS:
         deficit = L_NS - current_duration
@@ -281,7 +281,7 @@ def main():
         print(f"  {atype}: {ok} ok, {fail} fail")
 
     # ── Split normal logs ───────────────────────────────────────
-    print("\n=== Splitting normal logs into 30s runs ===")
+    print("\n=== Splitting normal logs into 12s runs ===")
     normal_out = os.path.join(OUTPUT_DIR, 'normal')
     os.makedirs(normal_out, exist_ok=True)
     for npath in NORMAL_LOGS:
