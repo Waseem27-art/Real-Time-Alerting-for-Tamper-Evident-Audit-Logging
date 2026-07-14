@@ -28,6 +28,21 @@ Thumbs.db
 *.csv
 *.json
 
+# Production artifacts — required at runtime by MLDetector and daemon_two_stage.py.
+# These are deliberately un-ignored so a fresh clone can instantiate the detector
+# without retraining (the training data itself is 7.3GB and stays external).
+!ml/results/model_metadata_optionc.json
+!ml/results/classifier_meta_sum.json
+!eval/results/optionc_manifest.csv
+
+# Raw per-run telemetry dumps (~6GB total — regenerable from the collection
+# scripts; only the derived models/metadata/manifest are tracked, see above).
+eval/optionc_data/
+eval/ood_data/
+eval/fresh_verify/
+logs/ood_raw/
+logs/fresh_verify_raw/
+
 # Attack training dataset (7.3GB — stored externally at /mnt/host_storage)
 logs/attack_data/
 logs/verify_*.txt
