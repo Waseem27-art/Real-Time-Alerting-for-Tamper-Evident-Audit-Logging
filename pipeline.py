@@ -151,7 +151,7 @@ class DetectionPipeline:
         if ml_alerts:
             ml_alerts_sorted = sorted(
                 ml_alerts,
-                key=lambda x: x.evidence.get('anomaly_score', 0),
+                key=lambda x: x.evidence.get('max_anomaly_score', 0),
                 reverse=True
             )
             shown = 10
