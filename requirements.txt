@@ -1,0 +1,20 @@
+# nitro_detector — pinned dependencies
+#
+# These are the exact versions used to train the models and produce every
+# number reported in the thesis. Pinning matters here for a specific reason:
+# the detectors load pickled scikit-learn estimators via joblib.load()
+# (ml/detector/ml_detector.py, daemon_two_stage.py). A different scikit-learn
+# version can refuse to unpickle isolation_forest_optionc.joblib and
+# classifier_random_forest_sum.joblib, or unpickle them with altered
+# behaviour. Install with:
+#
+#     python3 -m pip install -r requirements.txt
+
+scikit-learn==1.7.2
+numpy==2.2.6
+joblib==1.5.3
+pandas==2.3.3
+
+# scipy is a transitive scikit-learn dependency; pinned so the solver cannot
+# drift the stack underneath the pickled models.
+scipy==1.15.3
