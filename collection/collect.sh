@@ -112,7 +112,7 @@ needs_grace() {
 }
 
 echo "============================================================"
-echo " NitroWatch Collection v2"
+echo " Attack Data Collection v2"
 echo " Attack  : $ATTACK_TYPE"
 echo " Runs    : $NUM_RUNS"
 echo " Victim  : $VICTIM_IP"

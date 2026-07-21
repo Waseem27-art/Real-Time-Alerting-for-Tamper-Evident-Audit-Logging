@@ -202,7 +202,7 @@ def load_detectors(mode: str) -> List[Detector]:
 # ── Entry point ────────────────────────────────────────────────────────────────
 
 def main():
-    ap = argparse.ArgumentParser(description='NitroWatch detection pipeline')
+    ap = argparse.ArgumentParser(description='Detection pipeline for Nitro audit logs')
     ap.add_argument('logfile', help='Nitro log file to analyse')
     ap.add_argument('--mode',
                     choices=['tiered', 'ensemble', 'ml-only', 'rules'],

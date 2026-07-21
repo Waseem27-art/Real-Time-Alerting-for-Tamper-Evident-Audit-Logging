@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 attack_simulations.py
-Attack simulations for NitroWatch detection validation.
+Attack simulations for detection validation.
 
 IMPORTANT: Run Nitro for at least 3 minutes before running any
 attack to allow R02 startup grace period to expire.

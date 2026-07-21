@@ -143,7 +143,7 @@ def tail_and_detect(log_filepath, mode, alerts_out):
 
 
 def main():
-    ap = argparse.ArgumentParser(description='NitroWatch real-time daemon')
+    ap = argparse.ArgumentParser(description='Real-time detection daemon for Nitro audit logs')
     ap.add_argument('logfile', help='Live Nitro output file to tail')
     ap.add_argument('--mode',
                     choices=['tiered', 'ensemble', 'ml-only', 'rules'],

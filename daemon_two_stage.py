@@ -124,7 +124,7 @@ def emit(episode, label, top_type, conf, top3, proba, n_summed, anom_at_trigger,
 
 
 def main():
-    ap = argparse.ArgumentParser(description='NitroWatch two-stage live daemon')
+    ap = argparse.ArgumentParser(description='Two-stage live detection daemon for Nitro audit logs')
     ap.add_argument('logfile')
     ap.add_argument('--alerts-out', default=None)
     ap.add_argument('--window', type=float, default=12.0,
