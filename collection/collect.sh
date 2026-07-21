@@ -10,8 +10,8 @@ VICTIM_USER="nitro"
 ORCH_KEY="$HOME/.ssh/orchestration_key"
 NITRO_DIR="/home/nitro/Nitro"
 REMOTE_LOG_DIR="/home/nitro/attack_logs/runs"
-COLLECTION_DIR="$HOME/nitrowatch_collection/collected"
-ATTACKS_DIR="$HOME/nitrowatch_collection/attacks"
+COLLECTION_DIR="$HOME/nitro_collection/collected"
+ATTACKS_DIR="$HOME/nitro_collection/attacks"
 
 NITRO_PARAMS="--full-fixed-len 3000 --full-flex 8000 \
 --flexsize 32 --ring-size 64 --total-max-flex 100 \

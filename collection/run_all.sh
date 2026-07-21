@@ -6,7 +6,7 @@ for type in "${TYPES[@]}"; do
     echo "================================================"
     echo "Starting: $type — $(date)"
     echo "================================================"
-    bash ~/nitrowatch_collection/collect.sh "$type" $RUNS \
+    bash ~/nitro_collection/collect.sh "$type" $RUNS \
         2>&1 | tee /mnt/host_storage/logs/${type}.log
     echo "Finished: $type — $(date)"
     sleep 30
