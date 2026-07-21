@@ -134,6 +134,25 @@ class MLDetector(Detector):
         if ts == 0:
             return 0   # implicit window 0
         return ts // self.window_ns
+    def is_batch_anomalous(self, features: Dict[str, Any]) -> bool:
+            """
+            Per-batch anomaly check — bypasses windowing/correlation/state.
+    
+            Returns True iff the underlying isolation forest classifies the
+            batch as anomalous, independent of detector state, sliding windows,
+            or correlation deduplication.
+    
+            Used by evaluation code (methodology_2_window_level) to count raw
+            anomalous batches at the eval layer, making ML and rule signals
+            unit-comparable: both become per-batch booleans, so an eval-layer
+            "N batches in 60s" threshold has the same meaning for each detector.
+    
+            Note: Does NOT mutate any state. The detector's deque and
+            correlated_windows are untouched. Safe to call independently of detect().
+            """
+            X = self._features_to_vector(features)
+            prediction = self.model.predict(X)[0]
+            return bool(prediction == -1)
 
     def detect(self, features: Dict[str, Any], batch) -> List[Alert]:
         X = self._features_to_vector(features)
