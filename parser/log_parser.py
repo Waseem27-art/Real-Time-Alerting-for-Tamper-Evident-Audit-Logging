@@ -1,8 +1,12 @@
 """
 log_parser.py
-Parses a Nitro audit log file into structured Python objects.
+Parser for Nitro batch audit logs.
 
-Log format (from Nitro source / Decoder.py):
+LOG FORMAT AND DECODING (important):
+Nitro records are DECODED TO SYSCALL NAMES at capture time by Nitro's own
+Decoder.py (its sys_map converts each syscall number to a name before writing),
+so a Nitro log line looks like:
+
   LOG_MESSAGE kernel_ts_time: <ts>, size: <size>, syscall_num: <n>, crypt_enc: <hex>
       SYSCALL: (name)
       PID : (pid)           ← note: space before colon
@@ -29,19 +33,31 @@ Log format (from Nitro source / Decoder.py):
       RUID/EUID/SUID/RGID/EGID/SGID: (num)  [optional — setresuid etc.]
       ARG: (...)            [optional — openat flags]
 
-Syscall → number mapping (from Nitro sys_map, 68 syscalls total):
-  execve=0, read=1, write=2, open=3, openat=4, close=5, stat=6, lstat=7,
-  fstat=8, mmap=9, mprotect=10, munmap=11, brk=12, ioctl=13, pread64=14,
-  pwrite64=15, readv=16, writev=17, socket=18, connect=19, accept=20,
-  sendto=21, recvfrom=22, sendmsg=23, recvmsg=24, socketpair=25, bind=26,
-  listen=27, getsockname=28, getpeername=29, setsockopt=30, getsockopt=31,
-  clone=32, fork=33, vfork=34, execveat=35, kill=36, tgkill=37, fcntl=38,
-  dup2=39, dup3=40, getdents=41, getdents64=42, mkdir=43, mkdirat=44,
-  unlink=45, unlinkat=46, rename=47, renameat=48, renameat2=49, link=50,
-  linkat=51, chmod=52, fchmod=53, fchmodat=54, chown=55, fchown=56,
-  fchownat=57, lchown=58, ptrace=59, setuid=60, setgid=61, setreuid=62,
-  setregid=63, setresuid=64, setresgid=65, setfsuid=66, setfsgid=67,
-  tee=68, splice=69, exit=70, exit_group=71, accept4=72, clone3=73
+This parser reads the syscall NAME directly from the "SYSCALL: (<name>)" field
+by regex (SYSCALL_LINE below). It does NOT map syscall numbers itself — the
+number->name mapping lives entirely in Nitro's Decoder.py and is applied before
+this parser ever sees the log. There is therefore no syscall-number table in
+this module; adding one would be misleading, since raw numbers never reach here.
+(The `syscall_num` field in the batch header is the COUNT of syscalls declared
+in that batch, not an index into any map.)
+
+SYSCALL COVERAGE:
+Nitro instruments 68 syscalls (68 enter-tracepoints in Nitro.c; a matching
+68-entry sys_map numbered 0-67 in Decoder.py). These span process/execution
+control (execve, execveat, fork, vfork, clone, clone3, kill, tgkill, ptrace,
+exit, exit_group), file/directory operations (open, openat, creat, truncate,
+ftruncate, unlink, unlinkat, mkdir, mkdirat, rmdir, chdir, fchdir, chmod,
+fchmod, fchmodat, mknod, mknodat, dup, dup2, dup3, fcntl, tee, splice,
+vmsplice, read, readv, pread64, preadv, preadv2, write, writev, pwrite64,
+pwritev, pwritev2), privilege changes (setuid, setgid, setresuid, setresgid,
+setregid, setfsuid, setfsgid), memory (mmap, mprotect), and network activity
+(socket, socketpair, connect, accept, accept4, sendto, sendmsg, sendmmsg,
+recvfrom, recvmsg, recvmmsg, getpeername, pipe, pipe2).
+
+NOTE: Nitro's set does NOT include the rename family (rename/renameat/
+renameat2); any rename-based feature downstream is therefore constant-zero.
+The authoritative syscall list is Decoder.py's sys_map; consult it rather than
+duplicating it here.
 """
 
 import re

@@ -3,11 +3,20 @@ feature_extractor.py
 Converts a list of Batch objects into a feature dict per batch.
 These features are what every detector (rule-based or ML) will consume.
 
-Key fixes vs initial version (grounded in Nitro sys_map from Decoder.py):
-  - count_unlink  now includes unlinkat  (syscalls 45 + 46)
-  - count_execve  now includes execveat  (syscalls  0 + 35)
-  - count_chmod   now includes fchmod + fchmodat  (syscalls 52 + 53 + 54)
-  - count_clone   now includes clone3   (syscalls 32 + 73)
+Syscall-variant aggregation (names per Nitro's Decoder.py sys_map; this module
+matches on NAMES, not numbers):
+  - count_unlink  aggregates unlink + unlinkat
+  - count_execve  aggregates execve + execveat
+  - count_chmod   aggregates chmod + fchmod + fchmodat
+  - count_clone   aggregates clone + clone3
+  - count_kill    aggregates kill + tgkill
+  - count_setuid  aggregates setuid + setresuid + setreuid + setfsuid
+  - count_setgid  aggregates setgid + setresgid + setregid + setfsgid
+  - count_rename  aggregates rename + renameat + renameat2 — see NOTE
+NOTE: Nitro does not hook the rename family, so count_rename is constant-zero
+in this deployment. It is retained deliberately (see the inline comment on the
+count_rename feature) as an additional feature that will become active if
+Nitro's syscall coverage is extended.
 """
 
 import sys
@@ -58,11 +67,11 @@ def extract_features(batch: Batch) -> Dict[str, Any]:
         'count_unlink'     : (syscall_counts.get('unlink', 0) +
                               syscall_counts.get('unlinkat', 0)),
 
-        # FIX: count both execve (0) and execveat (35)
+        # Aggregates both execve and execveat
         'count_execve'     : (syscall_counts.get('execve', 0) +
                               syscall_counts.get('execveat', 0)),
 
-        # FIX: count chmod (52), fchmod (53), and fchmodat (54)
+        # Aggregates chmod, fchmod, and fchmodat
         'count_chmod'      : (syscall_counts.get('chmod', 0) +
                               syscall_counts.get('fchmod', 0) +
                               syscall_counts.get('fchmodat', 0)),
@@ -82,6 +91,10 @@ def extract_features(batch: Batch) -> Dict[str, Any]:
         'count_mprotect'   : syscall_counts.get('mprotect', 0),
         'count_connect'    : syscall_counts.get('connect', 0),
         'count_socket'     : syscall_counts.get('socket', 0),
+        # count_rename aggregates rename/renameat/renameat2. Nitro does not
+        # currently hook the rename family, so this is constant-zero in this
+        # deployment. Retained as an additional feature that activates if Nitro's
+        # syscall coverage is extended; contributes no discriminative signal now.
         'count_rename'     : (syscall_counts.get('rename', 0) +
                               syscall_counts.get('renameat', 0) +
                               syscall_counts.get('renameat2', 0)),

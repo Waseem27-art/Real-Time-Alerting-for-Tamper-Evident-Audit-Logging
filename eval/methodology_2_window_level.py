@@ -28,7 +28,7 @@ sys.path.insert(0, str(PROJECT_ROOT))
 from parser.log_parser import parse_log
 from parser.feature_extractor import extract_features
 from rules.rule_detector import RuleBasedDetector
-from ml.detector.ml_detector import MLDetector
+from ml.detector.ml_detector import MLDetector, STRICT_MODEL_PATH, LEGACY_META_PATH
 
 WINDOW_NS  = 60 * 1_000_000_000   # 60 seconds
 THRESHOLDS = [1, 10]              # evaluated at both
@@ -222,7 +222,11 @@ def main():
 
     print("Initialising detectors...")
     rule_det = RuleBasedDetector()
-    ml_det   = MLDetector(severity='MEDIUM')
+    # Pinned explicitly: this script's committed results were produced with the
+    # strict model. Kept explicit so it stays reproducible regardless of the
+    # module-level default.
+    ml_det   = MLDetector(model_path=STRICT_MODEL_PATH,
+                          meta_path=LEGACY_META_PATH, severity='MEDIUM')
     print(f"  Rules: {type(rule_det).__name__}")
     print(f"  ML:    {type(ml_det).__name__}")
 

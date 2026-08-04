@@ -8,9 +8,14 @@ Two-stage detection:
      >= N anomalous batches occur. Mirrors the rule-based detector's
      windowed design (e.g. R01 unlink burst in a 2-second window).
 
-Default parameters (calibrated on May 5 meeting evaluation):
-  window_ns = 60 seconds
-  threshold_n = 10
+Two distinct thresholds exist in this project — do not confuse them:
+  * This class (live daemon, windowed alert correlation): DEFAULT_THRESHOLD_N = 10
+    anomalous batches within a 60s window collapse into ONE alert. This is an
+    operator-facing alerting default, not the detection metric.
+  * Run-level detection (eval/two_stage_pipeline.py): THRESHOLD_N = 7. A run is
+    classified as an attack when it contains >= 7 anomalous batches. THIS is the
+    threshold behind all reported detection results (MCC 0.983, the Stage-1
+    confusion matrix). The thesis cites 7.
 
 Alert correlation rationale:
   Without correlation, a single attack producing 25 anomalous batches
@@ -42,9 +47,14 @@ sys.path.insert(0, os.path.join(HERE, '..', '..'))
 from pipeline import Alert, Detector
 
 
-DEFAULT_MODEL_PATH = os.path.join(HERE, '..', 'results', 'isolation_forest.joblib')
+# Production Stage-1 model: a no-arg MLDetector() loads this.
+DEFAULT_MODEL_PATH = os.path.join(HERE, '..', 'results', 'isolation_forest_optionc.joblib')
+DEFAULT_META_PATH  = os.path.join(HERE, '..', 'results', 'model_metadata_optionc.json')
+# Legacy models, retained: callers whose committed results were produced with
+# them pass these explicitly (see eval/methodology_*.py, pipeline.py).
 STRICT_MODEL_PATH  = os.path.join(HERE, '..', 'results', 'isolation_forest_strict.joblib')
-DEFAULT_META_PATH  = os.path.join(HERE, '..', 'results', 'model_metadata.json')
+LEGACY_MODEL_PATH  = os.path.join(HERE, '..', 'results', 'isolation_forest.joblib')
+LEGACY_META_PATH   = os.path.join(HERE, '..', 'results', 'model_metadata.json')
 
 DEFAULT_WINDOW_NS    = 60 * 1_000_000_000
 DEFAULT_THRESHOLD_N  = 10
@@ -77,7 +87,7 @@ class MLDetector(Detector):
     name = "ML_AnomalyDetector"
 
     def __init__(self,
-                 model_path: str = STRICT_MODEL_PATH,
+                 model_path: str = DEFAULT_MODEL_PATH,
                  meta_path:  str = DEFAULT_META_PATH,
                  severity:   str = 'MEDIUM',
                  window_ns:  int = DEFAULT_WINDOW_NS,
@@ -134,25 +144,26 @@ class MLDetector(Detector):
         if ts == 0:
             return 0   # implicit window 0
         return ts // self.window_ns
+
     def is_batch_anomalous(self, features: Dict[str, Any]) -> bool:
-            """
-            Per-batch anomaly check — bypasses windowing/correlation/state.
-    
-            Returns True iff the underlying isolation forest classifies the
-            batch as anomalous, independent of detector state, sliding windows,
-            or correlation deduplication.
-    
-            Used by evaluation code (methodology_2_window_level) to count raw
-            anomalous batches at the eval layer, making ML and rule signals
-            unit-comparable: both become per-batch booleans, so an eval-layer
-            "N batches in 60s" threshold has the same meaning for each detector.
-    
-            Note: Does NOT mutate any state. The detector's deque and
-            correlated_windows are untouched. Safe to call independently of detect().
-            """
-            X = self._features_to_vector(features)
-            prediction = self.model.predict(X)[0]
-            return bool(prediction == -1)
+        """
+        Per-batch anomaly check — bypasses windowing/correlation/state.
+
+        Returns True iff the underlying isolation forest classifies the
+        batch as anomalous, independent of detector state, sliding windows,
+        or correlation deduplication.
+
+        Used by evaluation code (methodology_2_window_level) to count raw
+        anomalous batches at the eval layer, making ML and rule signals
+        unit-comparable: both become per-batch booleans, so an eval-layer
+        "N batches in 60s" threshold has the same meaning for each detector.
+
+        Note: Does NOT mutate any state. The detector's deque and
+        correlated_windows are untouched. Safe to call independently of detect().
+        """
+        X = self._features_to_vector(features)
+        prediction = self.model.predict(X)[0]
+        return bool(prediction == -1)
 
     def detect(self, features: Dict[str, Any], batch) -> List[Alert]:
         X = self._features_to_vector(features)

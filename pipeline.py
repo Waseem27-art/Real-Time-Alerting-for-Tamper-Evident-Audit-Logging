@@ -10,8 +10,8 @@ Detection modes:
   --mode ml-only   ML only, at HIGH (option A)
   --mode rules     Rules only, original behaviour (baseline reference)
 
-Per professor's guidance (April 24): experiment with all options in order
-c → b → a so we can compare them empirically.
+Detection modes let the rule-based and ML detectors be combined in different
+ways (tiered / ensemble / ml-only / rules) for empirical comparison.
 """
 
 import sys
@@ -189,12 +189,17 @@ def load_detectors(mode: str) -> List[Detector]:
 
     if mode in ('tiered', 'ensemble', 'ml-only'):
         sys.path.insert(0, os.path.join(os.path.dirname(__file__), 'ml', 'detector'))
-        from ml_detector import MLDetector
+        from ml_detector import MLDetector, STRICT_MODEL_PATH, LEGACY_META_PATH
 
         # In tiered mode → MEDIUM (separates from rule alerts)
         # In ensemble/ml-only → HIGH (treated as primary signal)
         ml_severity = 'MEDIUM' if mode == 'tiered' else 'HIGH'
-        detectors.append(MLDetector(severity=ml_severity))
+        # Pinned explicitly to the strict model, which is what this pipeline's
+        # mode-comparison results were produced with. Kept explicit so behaviour
+        # is independent of the module-level default.
+        detectors.append(MLDetector(model_path=STRICT_MODEL_PATH,
+                                    meta_path=LEGACY_META_PATH,
+                                    severity=ml_severity))
 
     return detectors
 

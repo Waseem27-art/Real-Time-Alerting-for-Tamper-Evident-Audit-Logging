@@ -37,7 +37,7 @@ sys.path.insert(0, str(REPO_ROOT / 'ml' / 'detector'))
 from log_parser import parse_log
 from feature_extractor import extract_features
 from rule_detector import RuleBasedDetector
-from ml_detector import MLDetector
+from ml_detector import MLDetector, STRICT_MODEL_PATH, LEGACY_META_PATH
 
 
 def evaluate_batches(batches, rule_det, ml_det):
@@ -149,7 +149,11 @@ def main():
 
     print("Initialising detectors...")
     rule_det = RuleBasedDetector()
-    ml_det = MLDetector(severity='MEDIUM')
+    # Pinned explicitly: this script's committed results were produced with the
+    # strict model (see eval/results/methodology_1_run_level.md). Kept explicit so
+    # it stays reproducible regardless of the module-level default.
+    ml_det = MLDetector(model_path=STRICT_MODEL_PATH,
+                        meta_path=LEGACY_META_PATH, severity='MEDIUM')
     print(f"  Rules: {rule_det.name}")
     print(f"  ML:    {ml_det.name} (model={Path(ml_det.model_path).name})")
     print()

@@ -50,7 +50,7 @@ sys.path.insert(0, str(REPO_ROOT / 'ml' / 'detector'))
 from log_parser import parse_log
 from feature_extractor import extract_features
 from rule_detector import RuleBasedDetector
-from ml_detector import MLDetector
+from ml_detector import MLDetector, STRICT_MODEL_PATH, LEGACY_META_PATH
 
 CHUNK_DURATION_NS = 60 * 1_000_000_000  # 60 seconds
 
@@ -209,7 +209,11 @@ def main():
     # Detectors
     print("Initialising detectors...")
     rule_det = RuleBasedDetector()
-    ml_det = MLDetector(severity='MEDIUM')
+    # Pinned explicitly: this script's committed results were produced with the
+    # strict model. Kept explicit so it stays reproducible regardless of the
+    # module-level default.
+    ml_det = MLDetector(model_path=STRICT_MODEL_PATH,
+                        meta_path=LEGACY_META_PATH, severity='MEDIUM')
     print(f"  Rules: {type(rule_det).__name__}")
     print(f"  ML:    {type(ml_det).__name__}")
 
