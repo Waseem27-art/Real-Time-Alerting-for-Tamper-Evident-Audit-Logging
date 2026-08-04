@@ -7,6 +7,8 @@ Usage:
     python3 compute_dist_score.py
 """
 
+# NOTE: legacy early-phase script. Run from the repo root so the relative
+# 'parser' import and 'logs/...' paths resolve: python3 legacy/early_rule_phase/compute_dist_score.py
 import sys
 sys.path.insert(0, 'parser')
 from log_parser import parse_log as parse_log_file

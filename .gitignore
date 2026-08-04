@@ -68,3 +68,7 @@ logs/normal_dataset_busy_30min.txt
 
 # Thesis rationale — kept LOCAL only, never on GitHub
 docs/
+
+# Tooling output and build artifacts (not part of the thesis system)
+graphify-out/
+thesis_export.tar.gz
