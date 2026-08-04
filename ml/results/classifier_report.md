@@ -1,3 +1,13 @@
+> **⚠️ SUPERSEDED — historical comparison only.**
+> This report reflects the initial 72-feature (24 base × {sum,max,mean}),
+> same-session classifier comparison. The 72-feature model scored higher on
+> same-session held-out data (0.944) but COLLAPSED on freshly-captured attacks
+> (cross-session), because per-batch mean features drift with Nitro's batching.
+> **The final locked configuration is the 24-feature SUM-ONLY Random Forest at
+> τ = 0.40 (accuracy 0.900, macro-F1 0.899).** The "0.944 (best)" figure below is
+> the same-session number that does not generalize; it is retained for the
+> historical drift comparison and must NOT be cited as the system's result.
+
 # Stage 2: Attack Type Classification (run-level)
 
 Supervised multi-class classification of attack runs into their type. This is the second stage of the two-stage pipeline: Stage 1 (Isolation Forest) decides anomaly vs normal; Stage 2 (this) identifies the attack type of a flagged run.

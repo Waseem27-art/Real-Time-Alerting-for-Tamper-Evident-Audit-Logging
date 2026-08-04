@@ -12,13 +12,21 @@ sys.path.insert(0, 'parser')
 from log_parser import parse_log as parse_log_file
 from feature_extractor import extract_features
 
-# Detection thresholds — must match rule_detector.py exactly
+# Detection thresholds AS USED IN THE RULE-BASED DISTINGUISHABILITY ANALYSIS.
+# NOTE: this analysis was run during the early rule phase. At that time R03 was
+# an "excessive execve burst" rule (count_execve > 5). R03 was subsequently
+# redesigned into sensitive-path enumeration (>5 recon /etc/ paths per batch,
+# see rule_detector.py::_r03_sensitive_enumeration). These thresholds therefore
+# reflect the rule definitions in force when the distinguishability scores were
+# computed, and are retained for reproducibility of that analysis — they are NOT
+# the current rule triggers.
+
 THRESHOLDS = {
-    'count_unlink':          15,   # R01 trigger
-    'count_execve':           5,   # R03 trigger
-    'count_chmod':           10,   # R04 trigger
-    'sensitive_path_access':  0,   # R02 — any access counts
-    'count_ptrace':           0,   # R05 — any ptrace counts
+    'count_unlink':          15,   # R01 (mass deletion) — unchanged, still current
+    'count_execve':           5,   # R03 AT THE TIME (execve burst; later redesigned)
+    'count_chmod':           10,   # R04 (mass chmod)
+    'sensitive_path_access':  0,   # R02 (credential access) — any access counts
+    'count_ptrace':           0,   # R05 (ptrace) — any ptrace counts
 }
 
 def get_binary_features(log_path):

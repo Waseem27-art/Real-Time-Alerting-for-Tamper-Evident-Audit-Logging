@@ -66,6 +66,11 @@ def aggregate_full(batches):
 
 def load_stage2(subset):
     """Return (model, columns, tau). columns=None means use all 72."""
+    # LEGACY / UNREACHABLE from the CLI. argparse defaults --subset to 'sum' and
+    # does not accept None, so this branch never executes in normal use. It loads
+    # the superseded 72-feature model (τ=0.5) and is retained only for reference.
+    # The production path is the 'sum' branch below: 24 sum features, τ from
+    # classifier_meta_sum.json (0.40).
     if subset is None:
         model = joblib.load(RES / 'classifier_random_forest.joblib')
         return model, None, 0.5
