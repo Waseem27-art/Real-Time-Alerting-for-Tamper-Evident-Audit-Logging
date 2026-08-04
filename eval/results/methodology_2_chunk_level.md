@@ -1,3 +1,19 @@
+> **⚠️ SUPERSEDED AND WITHDRAWN — invalid methodology. Never cite these figures.**
+> **The chunk-level methodology was rejected by Dr. Le on 8 June 2026 as
+> methodologically invalid.** Splitting an attack run into fixed 60s chunks
+> reintroduces the labeling problem the evaluation was meant to avoid: the
+> preamble and postamble chunks of an attack run contain no attack activity but
+> are labelled "attack" anyway. This report's own Setup section concedes the
+> labels are **"TEMPORARY (rule-derived)"** — i.e. derived from detector output
+> rather than ground truth, which is circular.
+> **The headline MCC 0.917 is therefore inflated by construction** and is not a
+> valid measurement of anything. It is retained solely as the record of a
+> methodology that was tried and withdrawn; that withdrawal is itself part of the
+> thesis narrative (it is what motivated the Option C ground-truth recollection).
+> This report also predates Option C: 700 runs over **7 attack types**, strict
+> Stage-1 model. The valid final result is **MCC 0.983** — see
+> `stage1_confusion_matrix.md`.
+
 # Methodology 2 (corrected): Chunk-Level Detection
 
 Each run/slice is split into discrete non-overlapping 60s chunks. Tails shorter than 60s are kept as sub-60s chunks. Each chunk is classified independently; run-level rollup is 'attack if any chunk fired'.

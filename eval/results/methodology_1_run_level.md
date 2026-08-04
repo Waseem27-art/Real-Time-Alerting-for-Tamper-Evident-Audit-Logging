@@ -1,3 +1,15 @@
+> **⚠️ SUPERSEDED — Generation 1, pre-Option-C. Historical record only.**
+> This report predates the Option C recollection. It uses a **different dataset**
+> (700 attack runs over **7 attack types** + 700 duration-matched normal slices,
+> before r04_mass_chmod / r05_ptrace existed), the **strict** Stage-1 model
+> (`isolation_forest_strict.joblib`), and the daemon's alert-correlation setting
+> (60s window, N=10) rather than the run-level detection threshold.
+> **Its MCC 0.962 is NOT comparable to, and does not supersede, the final
+> Generation-2 result of MCC 0.983** (Option C: 800 attack runs over 8 types +
+> 468 normal runs at L=12s, `isolation_forest_optionc.joblib`, threshold_n = 7 —
+> see `stage1_confusion_matrix.md`). Retained as the experimental record of the
+> pre-Option-C evaluation; do not cite these figures as the system's results.
+
 # Methodology 1: Run-Level Detection — Tiered Pipeline
 
 A run is flagged 'attack' if any alert fires anywhere within it.
