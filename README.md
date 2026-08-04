@@ -1,7 +1,7 @@
 # **Real-Time Alerting for Tamper-Evident Audit Logging**
 
 Master's thesis — University of Luxembourg
-Student: Muhammed Waseem Villan | Supervisor: Domeninco Bianculli
+Student: Muhammed Waseem Villan | Supervisor: Domenico Bianculli
 
 ## Overview
 
@@ -87,4 +87,9 @@ python3 daemon.py /tmp/nitro_live.txt
 - [x] Two-stage pipeline — Stage 1 Isolation Forest gate → Stage 2 Random Forest
       attack-type classifier (UNKNOWN below tau=0.40), live in `daemon_two_stage.py`
 - [x] Evaluation at run / window / chunk level, reported with MCC
-- [ ] Deployment comparison (userspace vs in-kernel) — Month 3
+
+## Future Work (out of scope for this thesis)
+
+- Deployment comparison: userspace tail-based detection (this work) vs in-kernel
+  eBPF/LSM detection — deferred, as it requires modifying Nitro's kernel-side
+  probe and was not needed to answer the thesis's research questions.
