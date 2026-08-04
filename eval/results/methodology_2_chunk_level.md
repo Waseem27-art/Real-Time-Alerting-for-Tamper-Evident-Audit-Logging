@@ -4,8 +4,11 @@
 > reintroduces the labeling problem the evaluation was meant to avoid: the
 > preamble and postamble chunks of an attack run contain no attack activity but
 > are labelled "attack" anyway. This report's own Setup section concedes the
-> labels are **"TEMPORARY (rule-derived)"** — i.e. derived from detector output
-> rather than ground truth, which is circular.
+> labels are **"TEMPORARY (rule-derived)"**, and its Notes state the scheme
+> explicitly: *"all chunks of attack runs marked 'attack', all chunks of normal
+> slices marked 'normal'"* — i.e. the run-level label is propagated to every
+> chunk, so an attack run's preamble and postamble chunks are mislabelled by
+> construction rather than being derived from ground truth.
 > **The headline MCC 0.917 is therefore inflated by construction** and is not a
 > valid measurement of anything. It is retained solely as the record of a
 > methodology that was tried and withdrawn; that withdrawal is itself part of the
