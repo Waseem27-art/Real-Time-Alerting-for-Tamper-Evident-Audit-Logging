@@ -1,7 +1,7 @@
 # **Real-Time Alerting for Tamper-Evident Audit Logging**
 
-Master's thesis — University of Luxembourg
-Student: Muhammed Waseem Villan | Supervisor: Domenico Bianculli
+Master's thesis — Master in Cybersecurity and Cyber Defence (MCYSD), University of Luxembourg
+Author: Muhammed Waseem Villan
 
 ## Overview
 
@@ -93,3 +93,12 @@ python3 daemon.py /tmp/nitro_live.txt
 - Deployment comparison: userspace tail-based detection (this work) vs in-kernel
   eBPF/LSM detection — deferred, as it requires modifying Nitro's kernel-side
   probe and was not needed to answer the thesis's research questions.
+
+## License
+
+This project is licensed under the GNU General Public License v3.0. See
+[LICENSE](LICENSE) for the full text.
+
+The underlying [Nitro](https://github.com/DART-Laboratory/Nitro.git) logging
+framework is a separate project, also licensed under GPLv3, and is not
+redistributed here.
